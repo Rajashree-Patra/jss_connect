@@ -6,6 +6,7 @@ import '../widgets/jss_geometric_background.dart';
 import '../widgets/jss_recruiter_marquee.dart';
 import '../widgets/jss_editorial_badges_row.dart';
 import '../models/announcement_model.dart';
+import 'facilities_page.dart';
 
 class HomeScreen extends StatelessWidget {
   final Function(int) onNavigateTab;
@@ -109,6 +110,169 @@ class HomeScreen extends StatelessWidget {
                             fontWeight: FontWeight.w600,
                             color: JSSColors.textDark,
                             height: 1.5,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+
+                  const SizedBox(height: 28),
+
+                  // 3.5. CAMPUS LIFE & INFRASTRUCTURE Section (Mockup Match)
+                  Row(
+                    children: [
+                      Container(
+                        width: 24,
+                        height: 2.5,
+                        color: JSSColors.primaryMaroon,
+                      ),
+                      const SizedBox(width: 8),
+                      const Text(
+                        'CAMPUS LIFE & INFRASTRUCTURE',
+                        style: TextStyle(
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w900,
+                          color: JSSColors.primaryMaroon,
+                          letterSpacing: 1.2,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+
+                  Container(
+                    padding: const EdgeInsets.all(20),
+                    decoration: BoxDecoration(
+                      color: Colors.white.withValues(alpha: 0.95),
+                      borderRadius: BorderRadius.circular(16),
+                      border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                      boxShadow: [
+                        BoxShadow(
+                          color: Colors.black.withValues(alpha: 0.08),
+                          blurRadius: 10,
+                          offset: const Offset(0, 4),
+                        ),
+                      ],
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        // Header row: Maroon-tinted circle icon, bold title, subtitle, right arrow
+                        InkWell(
+                          onTap: () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => const FacilitiesPage(),
+                              ),
+                            );
+                          },
+                          child: Row(
+                            children: [
+                              Container(
+                                width: 52,
+                                height: 52,
+                                decoration: const BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  color: Color(0xFFFCDAC9),
+                                ),
+                                child: const Icon(
+                                  Icons.apartment,
+                                  color: JSSColors.primaryMaroon,
+                                  size: 28,
+                                ),
+                              ),
+                              const SizedBox(width: 14),
+                              const Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      'Explore Campus Facilities',
+                                      style: TextStyle(
+                                        fontSize: 18,
+                                        fontWeight: FontWeight.w900,
+                                        color: JSSColors.primaryMaroon,
+                                      ),
+                                    ),
+                                    SizedBox(height: 4),
+                                    Text(
+                                      '21.17-acre campus • 300 Mbps Wi-Fi • 3 Academic Blocks',
+                                      style: TextStyle(
+                                        fontSize: 12,
+                                        fontWeight: FontWeight.w600,
+                                        color: JSSColors.textMuted,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              const SizedBox(width: 8),
+                              const Icon(
+                                Icons.chevron_right,
+                                color: JSSColors.primaryMaroon,
+                                size: 24,
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(height: 18),
+
+                        // 6 Pill Chips in Wrap layout
+                        Wrap(
+                          spacing: 10,
+                          runSpacing: 10,
+                          children: [
+                            _buildFacilityChip(context, Icons.menu_book_outlined, 'Library'),
+                            _buildFacilityChip(context, Icons.home_outlined, 'Hostel'),
+                            _buildFacilityChip(context, Icons.directions_bus_outlined, 'Transport'),
+                            _buildFacilityChip(context, Icons.science_outlined, 'Labs'),
+                            _buildFacilityChip(context, Icons.sports_soccer_outlined, 'Sports'),
+                            _buildFacilityChip(context, Icons.local_cafe_outlined, 'Cafeteria'),
+                          ],
+                        ),
+                        const SizedBox(height: 18),
+
+                        // Full-width Gold CTA Button
+                        SizedBox(
+                          width: double.infinity,
+                          child: ElevatedButton(
+                            onPressed: () {
+                              Navigator.push(
+                                context,
+                                MaterialPageRoute(
+                                  builder: (context) => const FacilitiesPage(),
+                                ),
+                              );
+                            },
+                            style: ElevatedButton.styleFrom(
+                              backgroundColor: JSSColors.goldenAccent,
+                              foregroundColor: JSSColors.primaryMaroon,
+                              elevation: 0,
+                              padding: const EdgeInsets.symmetric(vertical: 14),
+                              shape: RoundedRectangleBorder(
+                                borderRadius: BorderRadius.circular(10),
+                              ),
+                            ),
+                            child: const Row(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              children: [
+                                Text(
+                                  'View All Campus Facilities',
+                                  style: TextStyle(
+                                    fontWeight: FontWeight.bold,
+                                    fontSize: 14,
+                                    color: JSSColors.primaryMaroon,
+                                  ),
+                                ),
+                                SizedBox(width: 8),
+                                Icon(
+                                  Icons.arrow_forward,
+                                  size: 18,
+                                  color: JSSColors.primaryMaroon,
+                                ),
+                              ],
+                            ),
                           ),
                         ),
                       ],
@@ -289,6 +453,46 @@ class HomeScreen extends StatelessWidget {
                 color: JSSColors.textMuted,
                 fontSize: 11.5,
                 fontWeight: FontWeight.w600,
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildFacilityChip(BuildContext context, IconData icon, String label) {
+    return InkWell(
+      onTap: () {
+        Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (context) => FacilitiesPage(initialCategory: label),
+          ),
+        );
+      },
+      borderRadius: BorderRadius.circular(20),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(
+            color: JSSColors.primaryMaroon.withValues(alpha: 0.8),
+            width: 1.2,
+          ),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(icon, size: 18, color: JSSColors.primaryMaroon),
+            const SizedBox(width: 6),
+            Text(
+              label,
+              style: const TextStyle(
+                fontSize: 13.5,
+                fontWeight: FontWeight.bold,
+                color: JSSColors.primaryMaroon,
               ),
             ),
           ],
