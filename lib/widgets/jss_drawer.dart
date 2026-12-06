@@ -3,6 +3,11 @@ import '../theme/jss_theme.dart';
 import 'jss_logo_emblem.dart';
 import 'jss_social_media_section.dart';
 import 'jss_footer.dart';
+import '../screens/facilities_page.dart';
+import '../screens/student_support_page.dart';
+import '../screens/research_page.dart';
+import '../screens/naac_page.dart';
+import '../screens/placements_page.dart';
 
 class JSSDrawer extends StatelessWidget {
   final int selectedIndex;
@@ -61,6 +66,11 @@ class JSSDrawer extends StatelessWidget {
             // Navigation Items
             _buildDrawerItem(context, Icons.home_outlined, Icons.home, 'Home', 0),
             _buildDrawerItem(context, Icons.assignment_outlined, Icons.assignment, 'Admissions', 1),
+            _buildFacilitiesDrawerItem(context),
+            _buildStudentSupportDrawerItem(context),
+            _buildResearchDrawerItem(context),
+            _buildNaacDrawerItem(context),
+            _buildPlacementsDrawerItem(context),
             _buildDrawerItem(context, Icons.campaign_outlined, Icons.campaign, 'Updates & Circulars', 2),
             _buildDrawerItem(context, Icons.info_outline, Icons.info, 'About & Contact', 3),
 
@@ -79,6 +89,171 @@ class JSSDrawer extends StatelessWidget {
             const JSSFooter(),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildFacilitiesDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: ListTile(
+        leading: const Icon(
+          Icons.apartment_outlined,
+          color: Colors.white70,
+        ),
+        title: const Text(
+          'Facilities',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 14,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const FacilitiesPage(),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildStudentSupportDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: ListTile(
+        leading: const Icon(
+          Icons.support_agent_outlined,
+          color: Colors.white70,
+        ),
+        title: const Text(
+          'Student Support',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 14,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const StudentSupportPage(),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildResearchDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: ListTile(
+        leading: const Icon(
+          Icons.biotech_outlined,
+          color: Colors.white70,
+        ),
+        title: const Text(
+          'Research',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 14,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const ResearchPage(),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildNaacDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: ListTile(
+        leading: const Icon(
+          Icons.verified_outlined,
+          color: Colors.white70,
+        ),
+        title: const Text(
+          'NAAC',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 14,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const NaacPage(),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildPlacementsDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: ListTile(
+        leading: const Icon(
+          Icons.work_outline,
+          color: Colors.white70,
+        ),
+        title: const Text(
+          'Training & Placements',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 14,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const PlacementsPage(),
+            ),
+          );
+        },
       ),
     );
   }
