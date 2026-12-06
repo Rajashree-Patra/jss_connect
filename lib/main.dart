@@ -4,6 +4,8 @@ import 'screens/home_screen.dart';
 import 'screens/admissions_screen.dart';
 import 'screens/updates_screen.dart';
 import 'screens/about_contact_screen.dart';
+import 'screens/external_links_screen.dart';
+import 'screens/more_screen.dart';
 import 'widgets/jss_drawer.dart';
 
 void main() {
@@ -39,6 +41,8 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
     const AdmissionsScreen(),
     const UpdatesScreen(),
     const AboutContactScreen(),
+    const ExternalLinksScreen(),
+    const MoreScreen(),
   ];
 
   void _onItemTapped(int index) {
@@ -139,7 +143,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
             ),
       body: _screens[selectedIndex],
       bottomNavigationBar: NavigationBar(
-        selectedIndex: selectedIndex,
+        selectedIndex: selectedIndex < 4 ? selectedIndex : 0,
         onDestinationSelected: _onItemTapped,
         destinations: const [
           NavigationDestination(
@@ -175,6 +179,10 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
         return 'Circulars & Updates';
       case 3:
         return 'About & Social Media';
+      case 4:
+        return 'External Links';
+      case 5:
+        return 'More Sections';
       default:
         return 'JSS Connect';
     }

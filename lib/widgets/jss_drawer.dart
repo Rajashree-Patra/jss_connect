@@ -63,6 +63,8 @@ class JSSDrawer extends StatelessWidget {
             _buildDrawerItem(context, Icons.assignment_outlined, Icons.assignment, 'Admissions', 1),
             _buildDrawerItem(context, Icons.campaign_outlined, Icons.campaign, 'Updates & Circulars', 2),
             _buildDrawerItem(context, Icons.info_outline, Icons.info, 'About & Contact', 3),
+            _buildDrawerItem(context, Icons.link_outlined, Icons.link, 'External Links', 4),
+            _buildDrawerItem(context, Icons.widgets_outlined, Icons.widgets, 'More', 5),
 
             const SizedBox(height: 24),
             Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
