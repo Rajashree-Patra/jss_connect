@@ -57,76 +57,6 @@ class HomeScreen extends StatelessWidget {
       'Wipro',
     ];
 
-    final coursesOffered = [
-      {
-        'title': 'Under Graduate Programs',
-        'description':
-        'JSSATEB offers BE courses in 8 branches of engineering namely Civil, CSE, CSE(AI&ML), ECE, EIE, ISE, RA and Mechanical Engineering. Six disciplines are accredited from the National Board of Accreditation (NBA), New Delhi.',
-        'image': 'assets/images/ug.jpeg',
-        'icon': Icons.school_rounded,
-      },
-      {
-        'title': 'Post Graduate Programs',
-        'description':
-        'The college also offers 5 PG courses, namely, Master of Business Administration, M.Tech. in VLSI Design & Embedded Systems, M.Tech. in Thermal Engineering, M.Tech. in Data Science & MCA.',
-        'image': 'assets/images/pg.jpeg',
-        'icon': Icons.workspace_premium_rounded,
-      },
-      {
-        'title': 'Research Programs',
-        'description':
-        'VTU recognized research centers in CSE, ME, IEM, ECE, EIE, CIVIL, MBA, Mathematics, Physics and Chemistry leading to the award of Ph.D. and M.S. (Engg). Till date 32 Research Scholars have been awarded Ph.D.',
-        'image': 'assets/images/rs.jpeg',
-        'icon': Icons.biotech_rounded,
-      },
-    ];
-
-    final facilities = [
-      {
-        'title': 'Classrooms',
-        'description': 'Lecture halls equipped with LED projectors and high-speed internet.',
-        'image': 'assets/images/facility_classrooms.jpeg',
-        'icon': Icons.meeting_room_rounded,
-      },
-      {
-        'title': 'Library & Info Center',
-        'description': 'Extensive print volumes and digital e-learning resources for students and staff.',
-        'image': 'assets/images/facility_library.jpeg',
-        'icon': Icons.local_library_rounded,
-      },
-      {
-        'title': 'Auditorium',
-        'description': 'Four modern auditoriums fitted with full audio-visual infrastructure.',
-        'image': 'assets/images/facility_auditorium.jpg',
-        'icon': Icons.theater_comedy_rounded,
-      },
-      {
-        'title': 'Sports',
-        'description': 'Dedicated indoor and outdoor sports facilities for holistic student growth.',
-        'image': 'assets/images/facility_sports.jpg',
-        'icon': Icons.sports_cricket_rounded,
-      },
-      {
-        'title': 'Hostel & Transport',
-        'description': 'Comfortable campus hostels and bus connectivity across key city routes.',
-        'image': 'assets/images/facility_hostel.jpg',
-        'icon': Icons.directions_bus_rounded,
-      },
-      {
-        'title': 'Laboratories',
-        'description': 'Spacious, well-equipped department labs for hands-on experimentation.',
-        'image': 'assets/images/facility_labs.jpg',
-        'icon': Icons.science_rounded,
-      },
-    ];
-
-    final highlights = [
-      'Highly dedicated social service-oriented management.',
-      'Rich pool of Qualified & Competent Faculty with 78 Ph.Ds. Average Experience of faculty is more than 15 years.',
-      'Good infrastructure, Well-Stocked library, laboratories, computing facility and 300 Mbps internet connectivity.',
-      'Spacious classrooms and laboratory facilities housed in three Academic blocks.',
-    ];
-
     return JSSGeometricBackground(
       child: SingleChildScrollView(
         child: Column(
@@ -145,12 +75,12 @@ class HomeScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // 2. Accreditations & Recognitions Collage Container
+                  // 2. Accreditations & Recognitions Collage Container (AICTE, NAAC, NIRF, SJY, The Week)
                   const JSSEditorialBadgesCollage(),
 
                   const SizedBox(height: 16),
 
-                  // 3. Institutional Introduction
+                  // 3. Institutional Introduction (Crisp White Card with Dark High-Contrast Text)
                   Container(
                     padding: const EdgeInsets.all(20),
                     decoration: BoxDecoration(
@@ -362,7 +292,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.assignment_outlined,
                           'Admissions 2026-27',
                           'UG, PG & Ph.D',
-                              () => onNavigateTab(1),
+                          () => onNavigateTab(1),
                         ),
                       ),
                       const SizedBox(width: 12),
@@ -372,7 +302,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.campaign_outlined,
                           'Circulars & Notices',
                           'VTU & Examination',
-                              () => onNavigateTab(2),
+                          () => onNavigateTab(2),
                         ),
                       ),
                     ],
@@ -386,7 +316,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.business_center_outlined,
                           'Placements',
                           'Recruiters & Stats',
-                              () => onNavigateTab(3),
+                          () => onNavigateTab(3),
                         ),
                       ),
                       const SizedBox(width: 12),
@@ -396,7 +326,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.info_outline,
                           'About & Campus',
                           'Vision, Mission & Map',
-                              () => onNavigateTab(3),
+                          () => onNavigateTab(3),
                         ),
                       ),
                     ],
@@ -404,7 +334,7 @@ class HomeScreen extends StatelessWidget {
 
                   const SizedBox(height: 36),
 
-                  // 5. Latest Announcements
+                  // 5. Latest Announcements (Crisp White Card)
                   Container(
                     padding: const EdgeInsets.all(20),
                     decoration: BoxDecoration(
@@ -429,267 +359,62 @@ class HomeScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 12),
                         ...announcements.map((item) => Padding(
-                          padding: const EdgeInsets.only(bottom: 14),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Row(
-                                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                              padding: const EdgeInsets.only(bottom: 14),
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  Expanded(
-                                    child: Text(
-                                      item.title,
-                                      style: JSSTypography.cardTitle,
-                                    ),
+                                  Row(
+                                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                    children: [
+                                      Expanded(
+                                        child: Text(
+                                          item.title,
+                                          style: JSSTypography.cardTitle,
+                                        ),
+                                      ),
+                                      const SizedBox(width: 8),
+                                      Text(
+                                        item.date,
+                                        style: const TextStyle(
+                                          fontSize: 11.5,
+                                          fontWeight: FontWeight.w700,
+                                          color: Color(0xFF8A650D),
+                                        ),
+                                      ),
+                                    ],
                                   ),
-                                  const SizedBox(width: 8),
+                                  const SizedBox(height: 4),
                                   Text(
-                                    item.date,
+                                    item.description,
                                     style: const TextStyle(
-                                      fontSize: 11.5,
-                                      fontWeight: FontWeight.w700,
-                                      color: Color(0xFF8A650D),
+                                      fontSize: 13,
+                                      fontWeight: FontWeight.w600,
+                                      color: JSSColors.textDark,
+                                      height: 1.45,
                                     ),
                                   ),
+                                  const SizedBox(height: 8),
+                                  Divider(color: JSSColors.primaryMaroon.withValues(alpha: 0.2)),
                                 ],
                               ),
-                              const SizedBox(height: 4),
-                              Text(
-                                item.description,
-                                style: const TextStyle(
-                                  fontSize: 13,
-                                  fontWeight: FontWeight.w600,
-                                  color: JSSColors.textDark,
-                                  height: 1.45,
-                                ),
-                              ),
-                              const SizedBox(height: 8),
-                              Divider(color: JSSColors.primaryMaroon.withValues(alpha: 0.2)),
-                            ],
-                          ),
-                        )),
+                            )),
                       ],
                     ),
                   ),
 
                   const SizedBox(height: 32),
 
-                  // 6. Courses Offered (Stacked Vertically, Right Above Facilities)
-                  const JSSSectionHeader(title: 'Courses Offered'),
-                  const SizedBox(height: 12),
-                  _buildVerticalInfoCards(coursesOffered),
-
-                  const SizedBox(height: 24),
-
-                  // 7. Campus Facilities (Stacked Vertically)
-                  const JSSSectionHeader(title: 'Campus Facilities'),
-                  const SizedBox(height: 12),
-                  _buildVerticalInfoCards(facilities),
-
-                  const SizedBox(height: 24),
-
-                  // 8. Top Recruiters Auto-Scrolling Marquee / Roller
+                  // 6. Top Recruiters Auto-Scrolling Marquee / Roller
                   const JSSSectionHeader(title: 'Top Recruiters'),
                   const SizedBox(height: 12),
                   JSSRecruiterMarquee(recruiters: recruiters),
 
-                  const SizedBox(height: 32),
+                  const SizedBox(height: 40),
                 ],
               ),
             ),
-
-            // 9. Full-Width Campus Highlights Footer Banner
-            _buildHighlightsFooter(highlights),
           ],
         ),
-      ),
-    );
-  }
-
-  Widget _buildVerticalInfoCards(List items) {
-    return Column(
-      children: items.map((item) {
-        return Container(
-          margin: const EdgeInsets.only(bottom: 12),
-          padding: const EdgeInsets.all(14),
-          decoration: BoxDecoration(
-            color: Colors.white.withValues(alpha: 0.95),
-            borderRadius: BorderRadius.circular(14),
-            border: Border.all(
-              color: JSSColors.goldenAccent.withValues(alpha: 0.5),
-            ),
-            boxShadow: [
-              BoxShadow(
-                color: Colors.black.withValues(alpha: 0.05),
-                blurRadius: 8,
-                offset: const Offset(0, 3),
-              ),
-            ],
-          ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              Container(
-                width: 52,
-                height: 52,
-                padding: const EdgeInsets.all(2),
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  border: Border.all(
-                    color: JSSColors.primaryMaroon.withValues(alpha: 0.45),
-                    width: 1.3,
-                  ),
-                ),
-                child: ClipOval(
-                  child: Image.asset(
-                    item['image'] as String,
-                    fit: BoxFit.cover,
-                    errorBuilder: (context, error, stackTrace) {
-                      return Container(
-                        color: JSSColors.primaryMaroon.withValues(alpha: 0.08),
-                        alignment: Alignment.center,
-                        child: Icon(
-                          item['icon'] as IconData,
-                          color: JSSColors.primaryMaroon,
-                          size: 24,
-                        ),
-                      );
-                    },
-                  ),
-                ),
-              ),
-              const SizedBox(width: 14),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      item['title'] as String,
-                      style: JSSTypography.cardTitle,
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      item['description'] as String,
-                      style: const TextStyle(
-                        color: JSSColors.textDark,
-                        fontSize: 13,
-                        fontWeight: FontWeight.w500,
-                        height: 1.4,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        );
-      }).toList(),
-    );
-  }
-
-  Widget _buildHighlightsFooter(List highlights) {
-    return Container(
-      width: double.infinity,
-      decoration: const BoxDecoration(
-        border: Border(
-          top: BorderSide(color: JSSColors.primaryMaroon, width: 3),
-          bottom: BorderSide(color: JSSColors.primaryMaroon, width: 3),
-        ),
-      ),
-      child: Stack(
-        children: [
-          Positioned.fill(
-            child: Image.asset(
-              'assets/images/JSSATE.jpeg',
-              fit: BoxFit.cover,
-              alignment: Alignment.topCenter,
-              errorBuilder: (context, error, stackTrace) {
-                return Container(color: JSSColors.primaryMaroon);
-              },
-            ),
-          ),
-          Positioned.fill(
-            child: Container(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  colors: [
-                    Colors.black.withValues(alpha: 0.72),
-                    Colors.black.withValues(alpha: 0.62),
-                    Colors.black.withValues(alpha: 0.78),
-                  ],
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                ),
-              ),
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                const Center(
-                  child: Text(
-                    'HIGHLIGHTS',
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 18,
-                      fontWeight: FontWeight.w900,
-                      fontStyle: FontStyle.italic,
-                      letterSpacing: 1.0,
-                      shadows: [
-                        Shadow(
-                          offset: Offset(0, 1),
-                          blurRadius: 4,
-                          color: Colors.black,
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-                const SizedBox(height: 16),
-                ...List.generate(
-                  highlights.length,
-                      (index) => Padding(
-                    padding: const EdgeInsets.only(bottom: 10),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          '${index + 1}. ',
-                          style: const TextStyle(
-                            color: JSSColors.goldenAccent,
-                            fontSize: 13.5,
-                            fontWeight: FontWeight.bold,
-                            height: 1.45,
-                          ),
-                        ),
-                        Expanded(
-                          child: Text(
-                            highlights[index],
-                            style: const TextStyle(
-                              color: Colors.white,
-                              fontSize: 13.5,
-                              fontWeight: FontWeight.bold,
-                              height: 1.45,
-                              shadows: [
-                                Shadow(
-                                  offset: Offset(0, 1),
-                                  blurRadius: 3,
-                                  color: Colors.black87,
-                                ),
-                              ],
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-        ],
       ),
     );
   }
