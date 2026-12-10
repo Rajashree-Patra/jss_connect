@@ -114,44 +114,60 @@ class ExternalLinksScreen extends StatelessWidget {
       ),
     ];
 
-    return JSSGeometricBackground(
-      child: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          const Text(
-            'External Portals & Links',
-            style: TextStyle(
-              fontSize: 22,
-              fontWeight: FontWeight.w900,
-              color: JSSColors.primaryMaroon,
-              letterSpacing: 0.5,
-            ),
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: JSSColors.surfaceWhite,
+        elevation: 1,
+        titleSpacing: 0,
+        title: const Text(
+          'External Portals & Links',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            color: JSSColors.primaryMaroon,
+            fontSize: 16,
           ),
-          const SizedBox(height: 4),
-          const Text(
-            'Official web portals, university affiliations, regulatory bodies, and scholarship portals.',
-            style: TextStyle(
-              color: JSSColors.textMuted,
-              fontSize: 12.5,
-              fontWeight: FontWeight.w500,
+        ),
+        iconTheme: const IconThemeData(color: JSSColors.primaryMaroon),
+      ),
+      body: JSSGeometricBackground(
+        child: ListView(
+          padding: const EdgeInsets.all(16),
+          children: [
+            const Text(
+              'External Portals & Links',
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.w900,
+                color: JSSColors.primaryMaroon,
+                letterSpacing: 0.5,
+              ),
             ),
-          ),
-          const SizedBox(height: 20),
+            const SizedBox(height: 4),
+            const Text(
+              'Official web portals, university affiliations, regulatory bodies, and scholarship portals.',
+              style: TextStyle(
+                color: JSSColors.textMuted,
+                fontSize: 12.5,
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+            const SizedBox(height: 20),
 
-          // 1. JSS Mahavidyapeetha & Campus Portals Header
-          _buildCategoryHeader('JSS Mahavidyapeetha & Campus Portals'),
-          const SizedBox(height: 12),
-          ...jssLinks.map((item) => _buildLinkCard(context, item)),
+            // 1. JSS Mahavidyapeetha & Campus Portals Header
+            _buildCategoryHeader('JSS Mahavidyapeetha & Campus Portals'),
+            const SizedBox(height: 12),
+            ...jssLinks.map((item) => _buildLinkCard(context, item)),
 
-          const SizedBox(height: 24),
+            const SizedBox(height: 24),
 
-          // 2. University, Accreditations & Govt Portals Header
-          _buildCategoryHeader('Affiliations, Accreditations & Government'),
-          const SizedBox(height: 12),
-          ...regulatoryLinks.map((item) => _buildLinkCard(context, item)),
+            // 2. University, Accreditations & Govt Portals Header
+            _buildCategoryHeader('Affiliations, Accreditations & Government'),
+            const SizedBox(height: 12),
+            ...regulatoryLinks.map((item) => _buildLinkCard(context, item)),
 
-          const SizedBox(height: 30),
-        ],
+            const SizedBox(height: 30),
+          ],
+        ),
       ),
     );
   }
@@ -168,13 +184,15 @@ class ExternalLinksScreen extends StatelessWidget {
           ),
         ),
         const SizedBox(width: 8),
-        Text(
-          title,
-          style: const TextStyle(
-            fontSize: 15,
-            fontWeight: FontWeight.w900,
-            color: JSSColors.primaryMaroon,
-            letterSpacing: 0.4,
+        Expanded(
+          child: Text(
+            title,
+            style: const TextStyle(
+              fontSize: 15,
+              fontWeight: FontWeight.w900,
+              color: JSSColors.primaryMaroon,
+              letterSpacing: 0.4,
+            ),
           ),
         ),
       ],

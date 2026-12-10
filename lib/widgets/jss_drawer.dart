@@ -8,6 +8,8 @@ import '../screens/student_support_page.dart';
 import '../screens/research_page.dart';
 import '../screens/naac_page.dart';
 import '../screens/placements_page.dart';
+import '../screens/external_links_screen.dart';
+import '../screens/more_screen.dart';
 
 class JSSDrawer extends StatelessWidget {
   final int selectedIndex;
@@ -73,8 +75,8 @@ class JSSDrawer extends StatelessWidget {
             _buildPlacementsDrawerItem(context),
             _buildDrawerItem(context, Icons.campaign_outlined, Icons.campaign, 'Updates & Circulars', 2),
             _buildDrawerItem(context, Icons.info_outline, Icons.info, 'About & Contact', 3),
-            _buildDrawerItem(context, Icons.link_outlined, Icons.link, 'External Links', 4),
-            _buildDrawerItem(context, Icons.widgets_outlined, Icons.widgets, 'More', 5),
+            _buildExternalLinksDrawerItem(context),
+            _buildMoreDrawerItem(context),
 
             const SizedBox(height: 24),
             Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
@@ -253,6 +255,72 @@ class JSSDrawer extends StatelessWidget {
             context,
             MaterialPageRoute(
               builder: (context) => const PlacementsPage(),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildExternalLinksDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: ListTile(
+        leading: const Icon(
+          Icons.link_outlined,
+          color: Colors.white70,
+        ),
+        title: const Text(
+          'External Links',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 14,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const ExternalLinksScreen(),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildMoreDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 8),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(10),
+      ),
+      child: ListTile(
+        leading: const Icon(
+          Icons.widgets_outlined,
+          color: Colors.white70,
+        ),
+        title: const Text(
+          'More',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 14,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const MoreScreen(),
             ),
           );
         },
