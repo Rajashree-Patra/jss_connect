@@ -1,92 +1,11 @@
-import 'dart:io';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:open_filex/open_filex.dart';
-import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
-import 'grievance_general_screen.dart';
-import 'grievance_scst_screen.dart';
-import 'grievance_eoc_screen.dart';
 
 class GrievanceSupportScreen extends StatelessWidget {
   const GrievanceSupportScreen({super.key});
 
-  Future<void> _launchUrl(BuildContext context, String urlString) async {
-    final uri = Uri.tryParse(urlString);
-    if (uri == null || !uri.hasScheme) return;
-    try {
-      final launched = await launchUrl(uri, mode: LaunchMode.externalApplication);
-      if (!launched && context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('Opening $urlString...'), behavior: SnackBarBehavior.floating),
-        );
-      }
-    } catch (e) {
-      debugPrint('Error launching URL: $e');
-    }
-  }
-
-  Future<void> _openPdfAsset(BuildContext context, String label, String fileName) async {
-    try {
-      final byteData = await rootBundle.load('assets/pdf/$fileName');
-      final tempDir = Directory.systemTemp;
-      final tempFile = File('${tempDir.path}/$fileName');
-      await tempFile.writeAsBytes(
-          byteData.buffer.asUint8List(byteData.offsetInBytes, byteData.lengthInBytes));
-
-      final result = await OpenFilex.open(tempFile.path);
-      if (result.type != ResultType.done && context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('Could not open PDF ($label): ${result.message}'),
-            behavior: SnackBarBehavior.floating,
-          ),
-        );
-      }
-    } catch (e) {
-      debugPrint('PDF OPEN ERROR: $e');
-      if (context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('Unable to open $fileName. Please ensure the file exists in assets/pdf/'),
-            behavior: SnackBarBehavior.floating,
-          ),
-        );
-      }
-    }
-  }
-
   void _onOptionTap(BuildContext context, String title) {
-    if (title == 'General') {
-      Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => const GrievanceGeneralScreen()),
-      );
-      return;
-    }
-    if (title == 'SC/ST/OBC') {
-      Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => const GrievanceScstScreen()),
-      );
-      return;
-    }
-    if (title == 'Equal Opportunity Cell') {
-      Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => const GrievanceEocScreen()),
-      );
-      return;
-    }
-    if (title == 'JSSATEB-CICC Link') {
-      _launchUrl(context, 'https://docs.google.com/forms/d/e/1FAIpQLSeIVv2-KlN6M5do3SbdK3vKzER70Wj7Ayu96SANDI-tLYJfkA/viewform');
-      return;
-    }
-    if (title == 'Sexual Harassment at Workplace-Act') {
-      _openPdfAsset(context, 'Sexual Harassment at Workplace Act', 'Sexual-Harassment-at-Workplace-Act.pdf');
-      return;
-    }
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text('$title grievance option selected'),
