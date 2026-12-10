@@ -9,6 +9,9 @@ import 'ariia_screen.dart';
 import 'rti_screen.dart';
 import 'grievance_support_screen.dart';
 import 'alumni_screen.dart';
+import 'media_coverage_screen.dart';
+import 'career_opportunity_screen.dart';
+import 'atal_fdp_screen.dart';
 
 class MoreScreen extends StatelessWidget {
   const MoreScreen({super.key});
@@ -58,6 +61,13 @@ class MoreScreen extends StatelessWidget {
       _openPdfAsset(context, 'AICTE SPICES Sanction Letter', 'Sanctioned-Letter-from-AICTE.pdf');
       return;
     }
+    if (title == 'ATAL FDP CSE') {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (context) => const AtalFdpScreen()),
+      );
+      return;
+    }
     if (title == 'JSSATEB-BLOG') {
       _launchExternalUrl(context, 'https://jssatebengaluru.blogspot.com/');
       return;
@@ -87,6 +97,20 @@ class MoreScreen extends StatelessWidget {
       Navigator.push(
         context,
         MaterialPageRoute(builder: (context) => const GrievanceSupportScreen()),
+      );
+      return;
+    }
+    if (title == 'Media Coverage') {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (context) => const MediaCoverageScreen()),
+      );
+      return;
+    }
+    if (title == 'Career Opportunity') {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (context) => const CareerOpportunityScreen()),
       );
       return;
     }
