@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:open_filex/open_filex.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
 
@@ -15,13 +15,12 @@ class AdmissionsScreen extends StatelessWidget {
       final tempFile = File('${tempDir.path}/$fileName');
       await tempFile.writeAsBytes(byteData.buffer.asUint8List(byteData.offsetInBytes, byteData.lengthInBytes));
 
-      final result = await OpenFilex.open(tempFile.path);
-      if (result.type != ResultType.done && context.mounted) {
+      final uri = Uri.file(tempFile.path);
+      final launched = await launchUrl(uri, mode: LaunchMode.externalApplication);
+
+      if (!launched && context.mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(
-            content: Text('Could not open $label: ${result.message}'),
-            behavior: SnackBarBehavior.floating,
-          ),
+          SnackBar(content: Text('Opening $label...'), behavior: SnackBarBehavior.floating),
         );
       }
     } catch (e) {
