@@ -4,9 +4,9 @@ import 'screens/home_screen.dart';
 import 'screens/admissions_screen.dart';
 import 'screens/updates_screen.dart';
 import 'screens/about_contact_screen.dart';
-import 'screens/external_links_screen.dart';
-import 'screens/more_screen.dart';
 import 'widgets/jss_drawer.dart';
+import 'widgets/jss_contact_modal.dart';
+import 'widgets/jss_search_helper.dart';
 
 void main() {
   runApp(const JSSConnectApp());
@@ -41,8 +41,6 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
     const AdmissionsScreen(),
     const UpdatesScreen(),
     const AboutContactScreen(),
-    const ExternalLinksScreen(),
-    const MoreScreen(),
   ];
 
   void _onItemTapped(int index) {
@@ -59,7 +57,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
         onSelectTab: _onItemTapped,
       ),
       // Only home page blends with top (appBar: null); other sections have a clean, visible AppBar with menu button
-      appBar: selectedIndex == 00
+      appBar: selectedIndex == 0
           ? null
           : AppBar(
               backgroundColor: JSSColors.surfaceWhite,
@@ -125,25 +123,21 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
               ),
               actions: [
                 IconButton(
-                  onPressed: () {
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text('Search feature'), behavior: SnackBarBehavior.floating),
-                    );
-                  },
+                  onPressed: () => showJssSearchDialog(context, _onItemTapped),
                   icon: const Icon(Icons.search, color: JSSColors.primaryMaroon),
                   tooltip: 'Search',
                 ),
                 IconButton(
-                  onPressed: () => _onItemTapped(2), // Updates tab
-                  icon: const Icon(Icons.notifications_outlined, color: JSSColors.primaryMaroon),
-                  tooltip: 'Notifications',
+                  onPressed: () => showJssContactModal(context),
+                  icon: const Icon(Icons.info_outline, color: JSSColors.primaryMaroon),
+                  tooltip: 'Contact Us',
                 ),
                 const SizedBox(width: 4),
               ],
             ),
       body: _screens[selectedIndex],
       bottomNavigationBar: NavigationBar(
-        selectedIndex: selectedIndex < 4 ? selectedIndex : 0,
+        selectedIndex: selectedIndex,
         onDestinationSelected: _onItemTapped,
         destinations: const [
           NavigationDestination(
@@ -179,10 +173,6 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
         return 'Circulars & Updates';
       case 3:
         return 'About & Social Media';
-      case 4:
-        return 'External Links';
-      case 5:
-        return 'More Sections';
       default:
         return 'JSS Connect';
     }

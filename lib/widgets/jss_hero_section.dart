@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import '../theme/jss_theme.dart';
+import 'jss_contact_modal.dart';
+import 'jss_search_helper.dart';
 
 class JSSHeroSection extends StatelessWidget {
   final VoidCallback onExplorePressed;
@@ -51,7 +53,7 @@ class JSSHeroSection extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Organic Header: Menu icon leftmost -> Logo + Name -> Search & Notifications rightmost
+                  // Organic Header: Menu icon leftmost -> Logo + Name -> Search & "i" (Contact Us) rightmost
                   Row(
                     children: [
                       IconButton(
@@ -122,21 +124,17 @@ class JSSHeroSection extends StatelessWidget {
                       ),
                       const Spacer(),
                       IconButton(
-                        onPressed: () {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(content: Text('Search feature'), behavior: SnackBarBehavior.floating),
-                          );
-                        },
+                        onPressed: () => showJssSearchDialog(context, onNavigateTab),
                         icon: const Icon(Icons.search, color: Colors.white, size: 22),
                         tooltip: 'Search',
                         padding: EdgeInsets.zero,
                         constraints: const BoxConstraints(),
                       ),
-                      const SizedBox(width: 12),
+                      const SizedBox(width: 16),
                       IconButton(
-                        onPressed: () => onNavigateTab(2), // Updates tab
-                        icon: const Icon(Icons.notifications_outlined, color: Colors.white, size: 22),
-                        tooltip: 'Notifications',
+                        onPressed: () => showJssContactModal(context),
+                        icon: const Icon(Icons.info_outline, color: Colors.white, size: 22),
+                        tooltip: 'Contact Us',
                         padding: EdgeInsets.zero,
                         constraints: const BoxConstraints(),
                       ),
