@@ -129,7 +129,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
                 ),
                 IconButton(
                   onPressed: () => showJssContactModal(context),
-                  icon: const Icon(Icons.info_outline, color: JSSColors.primaryMaroon),
+                  icon: const Icon(Icons.phone_in_talk_rounded, color: JSSColors.primaryMaroon),
                   tooltip: 'Contact Us',
                 ),
                 const SizedBox(width: 4),
@@ -156,9 +156,9 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
             label: 'Updates',
           ),
           NavigationDestination(
-            icon: Icon(Icons.info_outline),
-            selectedIcon: Icon(Icons.info),
-            label: 'About & Social',
+            icon: Icon(Icons.business_outlined),
+            selectedIcon: Icon(Icons.business),
+            label: 'About Us',
           ),
         ],
       ),
@@ -172,7 +172,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
       case 2:
         return 'Circulars & Updates';
       case 3:
-        return 'About & Social Media';
+        return 'About Us';
       default:
         return 'JSS Connect';
     }

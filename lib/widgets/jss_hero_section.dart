@@ -53,7 +53,7 @@ class JSSHeroSection extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Organic Header: Menu icon leftmost -> Logo + Name -> Search & "i" (Contact Us) rightmost
+                  // Organic Header: Menu icon leftmost -> Logo + Name -> Search & Contact Us rightmost
                   Row(
                     children: [
                       IconButton(
@@ -133,7 +133,7 @@ class JSSHeroSection extends StatelessWidget {
                       const SizedBox(width: 16),
                       IconButton(
                         onPressed: () => showJssContactModal(context),
-                        icon: const Icon(Icons.info_outline, color: Colors.white, size: 22),
+                        icon: const Icon(Icons.phone_in_talk_rounded, color: Colors.white, size: 22),
                         tooltip: 'Contact Us',
                         padding: EdgeInsets.zero,
                         constraints: const BoxConstraints(),

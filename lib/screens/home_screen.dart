@@ -7,6 +7,7 @@ import '../widgets/jss_recruiter_marquee.dart';
 import '../widgets/jss_editorial_badges_row.dart';
 import '../models/announcement_model.dart';
 import 'facilities_page.dart';
+import 'placements_page.dart';
 
 class HomeScreen extends StatelessWidget {
   final Function(int) onNavigateTab;
@@ -277,12 +278,6 @@ class HomeScreen extends StatelessWidget {
                                   ],
                                 ),
                               ),
-                              const SizedBox(width: 8),
-                              const Icon(
-                                Icons.chevron_right,
-                                color: JSSColors.primaryMaroon,
-                                size: 24,
-                              ),
                             ],
                           ),
                         ),
@@ -362,7 +357,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.assignment_outlined,
                           'Admissions 2026-27',
                           'UG, PG & Ph.D',
-                              () => onNavigateTab(1),
+                          () => onNavigateTab(1),
                         ),
                       ),
                       const SizedBox(width: 12),
@@ -372,7 +367,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.campaign_outlined,
                           'Circulars & Notices',
                           'VTU & Examination',
-                              () => onNavigateTab(2),
+                          () => onNavigateTab(2),
                         ),
                       ),
                     ],
@@ -386,17 +381,24 @@ class HomeScreen extends StatelessWidget {
                           Icons.business_center_outlined,
                           'Placements',
                           'Recruiters & Stats',
-                              () => onNavigateTab(3),
+                          () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => const PlacementsPage(),
+                              ),
+                            );
+                          },
                         ),
                       ),
                       const SizedBox(width: 12),
                       Expanded(
                         child: _buildEditorialLink(
                           context,
-                          Icons.info_outline,
-                          'About & Campus',
+                          Icons.business_outlined,
+                          'About Us',
                           'Vision, Mission & Map',
-                              () => onNavigateTab(3),
+                          () => onNavigateTab(3),
                         ),
                       ),
                     ],
@@ -722,9 +724,9 @@ class HomeScreen extends StatelessWidget {
               style: JSSTypography.cardTitle,
             ),
             const SizedBox(height: 2),
-            const Text(
-              'View Details',
-              style: TextStyle(
+            Text(
+              subtitle,
+              style: const TextStyle(
                 color: JSSColors.textMuted,
                 fontSize: 11.5,
                 fontWeight: FontWeight.w600,

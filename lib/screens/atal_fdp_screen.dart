@@ -522,7 +522,7 @@ class AtalFdpScreen extends StatelessWidget {
     height: 42,
     width: 42,
     fit: BoxFit.contain,
-    errorBuilder: (_, __, ___) => const Icon(
+    errorBuilder: (context, error, stackTrace) => const Icon(
     Icons.school_rounded,
     color: JSSColors.primaryMaroon,
     size: 32,
@@ -725,7 +725,7 @@ class AtalFdpScreen extends StatelessWidget {
         height: 76,
         width: 76,
         fit: BoxFit.contain,
-        errorBuilder: (_, __, ___) => SizedBox(
+        errorBuilder: (context, error, stackTrace) => SizedBox(
           height: 76,
           width: 76,
           child: Center(

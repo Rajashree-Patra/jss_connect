@@ -3,6 +3,7 @@ import '../theme/jss_theme.dart';
 import 'jss_logo_emblem.dart';
 import 'jss_social_media_section.dart';
 import 'jss_footer.dart';
+import '../screens/academics_screen.dart';
 import '../screens/facilities_page.dart';
 import '../screens/student_support_page.dart';
 import '../screens/research_page.dart';
@@ -27,13 +28,13 @@ class JSSDrawer extends StatelessWidget {
       backgroundColor: JSSColors.primaryMaroon,
       child: SafeArea(
         child: ListView(
-          padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 16),
+          padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 16),
           children: [
             // Drawer Header
             Row(
               children: [
-                const JSSLogoEmblem(size: 44),
-                const SizedBox(width: 14),
+                const JSSLogoEmblem(size: 40),
+                const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -43,11 +44,11 @@ class JSSDrawer extends StatelessWidget {
                         style: TextStyle(
                           color: JSSColors.goldenAccent,
                           fontWeight: FontWeight.bold,
-                          fontSize: 16,
+                          fontSize: 15,
                           letterSpacing: 1.2,
                         ),
                       ),
-                      const SizedBox(height: 2),
+                      const SizedBox(height: 1),
                       Text(
                         'JSSATE Bengaluru',
                         style: TextStyle(
@@ -61,33 +62,34 @@ class JSSDrawer extends StatelessWidget {
                 ),
               ],
             ),
-            const SizedBox(height: 20),
+            const SizedBox(height: 12),
             Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
-            const SizedBox(height: 10),
+            const SizedBox(height: 6),
 
-            // Navigation Items
+            // Navigation Items (Home, Admissions, Academics, Facilities, etc. in logical order)
             _buildDrawerItem(context, Icons.home_outlined, Icons.home, 'Home', 0),
             _buildDrawerItem(context, Icons.assignment_outlined, Icons.assignment, 'Admissions', 1),
+            _buildAcademicsDrawerItem(context),
             _buildFacilitiesDrawerItem(context),
             _buildStudentSupportDrawerItem(context),
             _buildResearchDrawerItem(context),
             _buildNaacDrawerItem(context),
             _buildPlacementsDrawerItem(context),
-            _buildDrawerItem(context, Icons.campaign_outlined, Icons.campaign, 'Updates & Circulars', 2),
-            _buildDrawerItem(context, Icons.info_outline, Icons.info, 'About & Contact', 3),
+            _buildDrawerItem(context, Icons.campaign_outlined, Icons.campaign, 'Updates', 2),
+            _buildDrawerItem(context, Icons.business_outlined, Icons.business, 'About Us', 3),
             _buildExternalLinksDrawerItem(context),
             _buildMoreDrawerItem(context),
 
-            const SizedBox(height: 24),
-            Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
             const SizedBox(height: 16),
+            Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
+            const SizedBox(height: 12),
 
             // Social Media Section inside Drawer
             const JSSSocialMediaSection(),
 
-            const SizedBox(height: 24),
-            Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
             const SizedBox(height: 16),
+            Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
+            const SizedBox(height: 12),
 
             // Footer inside Drawer
             const JSSFooter(),
@@ -97,24 +99,65 @@ class JSSDrawer extends StatelessWidget {
     );
   }
 
-  Widget _buildFacilitiesDrawerItem(BuildContext context) {
+  Widget _buildAcademicsDrawerItem(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
+        leading: const Icon(
+          Icons.school_outlined,
+          color: Colors.white70,
+          size: 20,
+        ),
+        title: const Text(
+          'Academics',
+          style: TextStyle(
+            color: Colors.white70,
+            fontWeight: FontWeight.w500,
+            fontSize: 13.5,
+          ),
+        ),
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const AcademicsScreen(),
+            ),
+          );
+        },
+      ),
+    );
+  }
+
+  Widget _buildFacilitiesDrawerItem(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 3),
+      decoration: BoxDecoration(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(8),
+      ),
+      child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
           Icons.apartment_outlined,
           color: Colors.white70,
+          size: 20,
         ),
         title: const Text(
           'Facilities',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {
@@ -132,22 +175,26 @@ class JSSDrawer extends StatelessWidget {
 
   Widget _buildStudentSupportDrawerItem(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
           Icons.support_agent_outlined,
           color: Colors.white70,
+          size: 20,
         ),
         title: const Text(
           'Student Support',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {
@@ -165,22 +212,26 @@ class JSSDrawer extends StatelessWidget {
 
   Widget _buildResearchDrawerItem(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
           Icons.biotech_outlined,
           color: Colors.white70,
+          size: 20,
         ),
         title: const Text(
           'Research',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {
@@ -198,22 +249,26 @@ class JSSDrawer extends StatelessWidget {
 
   Widget _buildNaacDrawerItem(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
           Icons.verified_outlined,
           color: Colors.white70,
+          size: 20,
         ),
         title: const Text(
           'NAAC',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {
@@ -231,22 +286,26 @@ class JSSDrawer extends StatelessWidget {
 
   Widget _buildPlacementsDrawerItem(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
           Icons.work_outline,
           color: Colors.white70,
+          size: 20,
         ),
         title: const Text(
           'Training & Placements',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {
@@ -264,22 +323,26 @@ class JSSDrawer extends StatelessWidget {
 
   Widget _buildExternalLinksDrawerItem(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
           Icons.link_outlined,
           color: Colors.white70,
+          size: 20,
         ),
         title: const Text(
           'External Links',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {
@@ -297,22 +360,26 @@ class JSSDrawer extends StatelessWidget {
 
   Widget _buildMoreDrawerItem(BuildContext context) {
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
           Icons.widgets_outlined,
           color: Colors.white70,
+          size: 20,
         ),
         title: const Text(
           'More',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {
@@ -331,22 +398,26 @@ class JSSDrawer extends StatelessWidget {
   Widget _buildDrawerItem(BuildContext context, IconData icon, IconData selectedIcon, String label, int index) {
     final isSelected = selectedIndex == index;
     return Container(
-      margin: const EdgeInsets.only(bottom: 8),
+      margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: isSelected ? JSSColors.goldenAccent.withValues(alpha: 0.25) : Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: Icon(
           isSelected ? selectedIcon : icon,
           color: isSelected ? JSSColors.goldenAccent : Colors.white70,
+          size: 20,
         ),
         title: Text(
           label,
           style: TextStyle(
             color: isSelected ? Colors.white : Colors.white70,
             fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
-            fontSize: 14,
+            fontSize: 13.5,
           ),
         ),
         onTap: () {

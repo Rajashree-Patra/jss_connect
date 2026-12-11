@@ -25,7 +25,7 @@ void showJssContactModal(BuildContext context) {
     builder: (context) => Container(
       height: MediaQuery.of(context).size.height * 0.90,
       decoration: BoxDecoration(
-        color: JSSColors.primaryMaroon,
+        color: JSSColors.background,
         borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
         border: Border.all(color: JSSColors.goldenAccent, width: 1.5),
       ),
@@ -42,19 +42,29 @@ void showJssContactModal(BuildContext context) {
                   const Text(
                     'Contact Us & Campus Location',
                     style: TextStyle(
-                      color: JSSColors.goldenAccent,
+                      color: JSSColors.primaryMaroon,
                       fontSize: 18,
                       fontWeight: FontWeight.w900,
                     ),
                   ),
-                  IconButton(
-                    onPressed: () => Navigator.pop(context),
-                    icon: const Icon(Icons.close, color: Colors.white),
+                  Container(
+                    decoration: BoxDecoration(
+                      color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                      shape: BoxShape.circle,
+                      border: Border.all(color: JSSColors.goldenAccent, width: 1.2),
+                    ),
+                    child: IconButton(
+                      onPressed: () => Navigator.pop(context),
+                      icon: const Icon(Icons.close, color: JSSColors.primaryMaroon, size: 20),
+                      tooltip: 'Close',
+                      constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+                      padding: EdgeInsets.zero,
+                    ),
                   ),
                 ],
               ),
             ),
-            const Divider(height: 1),
+            const Divider(color: JSSColors.goldenAccent, height: 1),
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.all(20),
@@ -68,10 +78,15 @@ void showJssContactModal(BuildContext context) {
                         children: [
                           const Icon(Icons.location_on, color: JSSColors.goldenAccent, size: 28),
                           const SizedBox(height: 8),
-                          const Text('CAMPUS ADDRESS', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 13, color: JSSColors.goldenAccent, letterSpacing: 0.8)),
+                          const Text('ADDRESS', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 13, color: JSSColors.goldenAccent, letterSpacing: 0.8)),
                           const SizedBox(height: 6),
                           const Text(
-                            'JSS Academy of Technical Education\nJSSATE-B Campus, Dr. Vishnuvardhan Road,\nUttarahalli-Kengeri Main Road,\nSrinivasapura-Post, Bengaluru – 560 060,\nKarnataka, India\nPlus Code: WG33+6W Bengaluru',
+                            'JSS Academy of Technical Education\n'
+                            'JSSATE-B Campus,\n'
+                            'Dr. Vishnuvardhan Road,\n'
+                            'Uttarahalli - Kengeri Main Road,\n'
+                            'Srinivaspura-Post, Bengaluru – 560 060,\n'
+                            'Karnataka, India',
                             style: TextStyle(color: Colors.white, fontSize: 12.5, height: 1.45, fontWeight: FontWeight.w500),
                             textAlign: TextAlign.center,
                           ),
@@ -89,7 +104,12 @@ void showJssContactModal(BuildContext context) {
                           const SizedBox(height: 6),
                           const Text('E-MAIL', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 12, color: JSSColors.goldenAccent, letterSpacing: 0.8)),
                           const SizedBox(height: 6),
-                          const Text('info@jssateb.ac.in\nprincipal@jssateb.ac.in', style: TextStyle(color: Colors.white, fontSize: 12, height: 1.4, fontWeight: FontWeight.w500), textAlign: TextAlign.center),
+                          const Text(
+                            'info@jssateb.ac.in\n'
+                            'principal@jssateb.ac.in',
+                            style: TextStyle(color: Colors.white, fontSize: 12, height: 1.4, fontWeight: FontWeight.w500),
+                            textAlign: TextAlign.center,
+                          ),
                         ],
                       ),
                     ),
@@ -104,7 +124,13 @@ void showJssContactModal(BuildContext context) {
                           const SizedBox(height: 6),
                           const Text('PHONE', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 12, color: JSSColors.goldenAccent, letterSpacing: 0.8)),
                           const SizedBox(height: 6),
-                          const Text('Ph: 080-28612565 / 28611702\nFax: 080-28612706\nMob: 6364771945', style: TextStyle(color: Colors.white, fontSize: 12, height: 1.4, fontWeight: FontWeight.w500), textAlign: TextAlign.center),
+                          const Text(
+                            'Ph: 080-28612565 / 28611702\n'
+                            'Fax: 080-28612706 / 28612646\n'
+                            'MOB: 6364771945 / 9916253458 / 9900928583',
+                            style: TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4, fontWeight: FontWeight.w500),
+                            textAlign: TextAlign.center,
+                          ),
                         ],
                       ),
                     ),
@@ -148,7 +174,7 @@ void showJssContactModal(BuildContext context) {
                     ),
                     const SizedBox(height: 14),
 
-                    // 5. Campus Map Card
+                    // 5. Campus Map Card (Maroon Card)
                     _buildMaroonCard(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
