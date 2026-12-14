@@ -5,6 +5,8 @@ import 'screens/admissions_screen.dart';
 import 'screens/updates_screen.dart';
 import 'screens/about_contact_screen.dart';
 import 'widgets/jss_drawer.dart';
+import 'widgets/jss_contact_modal.dart';
+import 'widgets/jss_search_helper.dart';
 
 void main() {
   runApp(const JSSConnectApp());
@@ -55,7 +57,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
         onSelectTab: _onItemTapped,
       ),
       // Only home page blends with top (appBar: null); other sections have a clean, visible AppBar with menu button
-      appBar: selectedIndex == 00
+      appBar: selectedIndex == 0
           ? null
           : AppBar(
               backgroundColor: JSSColors.surfaceWhite,
@@ -113,18 +115,14 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
               ),
               actions: [
                 IconButton(
-                  onPressed: () {
-                    ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text('Search feature'), behavior: SnackBarBehavior.floating),
-                    );
-                  },
+                  onPressed: () => showJssSearchDialog(context, _onItemTapped),
                   icon: const Icon(Icons.search, color: JSSColors.primaryMaroon),
                   tooltip: 'Search',
                 ),
                 IconButton(
-                  onPressed: () => _onItemTapped(2), // Updates tab
-                  icon: const Icon(Icons.notifications_outlined, color: JSSColors.primaryMaroon),
-                  tooltip: 'Notifications',
+                  onPressed: () => showJssContactModal(context),
+                  icon: const Icon(Icons.phone_in_talk_rounded, color: JSSColors.primaryMaroon),
+                  tooltip: 'Contact Us',
                 ),
                 const SizedBox(width: 4),
               ],
@@ -150,9 +148,9 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
             label: 'Updates',
           ),
           NavigationDestination(
-            icon: Icon(Icons.info_outline),
-            selectedIcon: Icon(Icons.info),
-            label: 'About & Social',
+            icon: Icon(Icons.business_outlined),
+            selectedIcon: Icon(Icons.business),
+            label: 'About Us',
           ),
         ],
       ),
@@ -166,7 +164,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
       case 2:
         return 'Circulars & Updates';
       case 3:
-        return 'About & Social Media';
+        return 'About Us';
       default:
         return 'JSS Connect';
     }
