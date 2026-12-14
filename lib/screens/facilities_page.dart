@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
+import 'pdf_viewer_page.dart';
 
 class StaffMember {
   final String name;
@@ -106,6 +107,18 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
         );
       }
     }
+  }
+
+  void _openPdf(BuildContext context, String title, String pdfUrl) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => PdfViewerPage(
+          title: title,
+          pdfUrl: pdfUrl,
+        ),
+      ),
+    );
   }
 
   final List<DetailedFacilityItem> _facilities = const [
@@ -698,97 +711,10 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
           url: 'https://jssateb.ac.in/assets/Audit Report 2025-26.pdf',
           type: 'pdf',
         ),
-        ResourceLink(
-          title: 'Financial Audit Report 2024-25 (PDF)',
-          url: 'https://jssateb.ac.in/assets/Audit Report 2024-25.pdf',
-          type: 'pdf',
-        ),
-        ResourceLink(
-          title: 'Financial Audit Report 2023-24 (PDF)',
-          url: 'https://jssateb.ac.in/assets/Audit Report-2023-24.pdf',
-          type: 'pdf',
-        ),
-        ResourceLink(
-          title: 'Financial Audit Report 2022-23 (PDF)',
-          url: 'https://jssateb.ac.in/assets/Audit-Report-2022-23.pdf',
-          type: 'pdf',
-        ),
       ],
       rulesAndTimings: [
-        'Lab hours: 9:00 AM to 5:00 PM as per department schedule.',
-        'Lab coats and safety gear mandatory for Chemistry, Workshop, and Heavy Machinery labs.',
-      ],
-    ),
-
-    // 6. AUDITORIUMS & SEMINAR HALLS
-    DetailedFacilityItem(
-      id: 'infrastructure',
-      title: 'Auditoriums & Seminar Halls',
-      category: 'Infrastructure',
-      subtitle: '4 Air-Conditioned Auditoriums • High-Def AV Systems • 1000+ Total Capacity',
-      icon: Icons.domain_outlined,
-      location: 'Central Academic Complex',
-      overview:
-          'JSSATEB features 4 state-of-the-art auditoriums and seminar halls equipped with modern acoustic engineering, high-definition projectors, motorized projection screens, and surround sound systems.',
-      quickStats: {
-        'Auditoriums': '4 AC Halls',
-        'Total Capacity': '1000+ Attendees',
-        'AV Projection': 'HD Projectors & Sound',
-        'Events Hosted': 'Conferences, Fests, IEEE',
-      },
-      sections: [
-        DetailSection(
-          sectionTitle: 'Technical Specifications & Usage',
-          icon: Icons.event_seat_outlined,
-          bulletPoints: [
-            '4 fully air-conditioned auditoriums and seminar halls with modern acoustic design.',
-            'High-definition multimedia projectors, motorized screens, and surround sound audio systems.',
-            'Host venue for national IEEE conferences, VTU symposiums, guest lectures, placement pre-talks, and cultural fests.',
-            'Flexible seating configurations accommodating up to 1000+ attendees collectively.',
-          ],
-        ),
-      ],
-      staffDirectory: [],
-      digitalLinks: [],
-      rulesAndTimings: [
-        'Booking requires prior permission from Principal / Dean Academics.',
-        'Food and beverages are strictly prohibited inside the auditoriums.',
-      ],
-    ),
-
-    // 7. TRANSPORT SERVICES
-    DetailedFacilityItem(
-      id: 'transport',
-      title: 'Transport Services',
-      category: 'Transport',
-      subtitle: 'Fleet of Buses • Major Bengaluru Routes • Metro Connectivity',
-      icon: Icons.directions_bus_outlined,
-      location: 'Campus Bus Depot & Kengeri Metro Station',
-      overview:
-          'JSSATEB operates a fleet of buses ensuring safe, comfortable, and punctual commuting for students and staff across key residential areas of Bengaluru city.',
-      quickStats: {
-        'Routes Covered': 'All Major City Areas',
-        'Bus Fleet': 'GPS-Enabled Fleet',
-        'Metro Connection': 'Near Kengeri Metro',
-        'Parking': 'Student & Staff Parking',
-      },
-      sections: [
-        DetailSection(
-          sectionTitle: 'Bus Routes & Metro Connectivity',
-          icon: Icons.map_outlined,
-          bulletPoints: [
-            'Buses service routes across Vijayanagar, Rajajinagar, Jayanagar, Banashankari, Electronic City, Yeshwanthpur, and Kengeri.',
-            'Equipped with safety features, experienced drivers, and real-time route monitoring.',
-            'Conveniently located near Kengeri Metro Station with frequent BMTC feeder bus services.',
-            'Ample dedicated parking space for student two-wheelers and staff automobiles.',
-          ],
-        ),
-      ],
-      staffDirectory: [],
-      digitalLinks: [],
-      rulesAndTimings: [
-        'Bus pass mandatory for commuting on college buses.',
-        'Buses depart campus at 4:30 PM sharp after academic sessions.',
+        'Lab coats and safety goggles mandatory in Chemistry & Materials Testing Labs.',
+        'Proper footwear required in Mechanical Workshop & Civil Labs.',
       ],
     ),
   ];
@@ -801,15 +727,18 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
 
   @override
   Widget build(BuildContext context) {
-    final categories = ['All', 'Library', 'Hostel', 'Labs', 'Sports', 'Cafeteria', 'Transport'];
+    final categories = [
+      'All',
+      'Library',
+      'Hostel',
+      'Sports',
+      'Cafeteria',
+      'Labs',
+    ];
 
     final filteredList = _selectedCategory == 'All'
         ? _facilities
-        : _facilities
-            .where((f) =>
-                f.category.toLowerCase() == _selectedCategory.toLowerCase() ||
-                (f.category == 'Infrastructure' && _selectedCategory == 'Labs'))
-            .toList();
+        : _facilities.where((f) => f.category.toLowerCase() == _selectedCategory.toLowerCase()).toList();
 
     return Scaffold(
       appBar: AppBar(
@@ -824,7 +753,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              'Campus Facilities & Infrastructure',
+              'Campus Infrastructure',
               style: TextStyle(
                 fontWeight: FontWeight.bold,
                 color: JSSColors.primaryMaroon,
@@ -832,7 +761,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
               ),
             ),
             Text(
-              'JSSATE Bengaluru • Official Website Portal Data',
+              'JSSATE Bengaluru • Facilities & Amenities',
               style: TextStyle(
                 fontSize: 11,
                 color: JSSColors.textMuted,
@@ -886,17 +815,17 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
               ),
             ),
 
-            // Facilities List
+            // Items List
             Expanded(
               child: ListView.builder(
                 padding: const EdgeInsets.all(16),
                 itemCount: filteredList.length + 1,
                 itemBuilder: (context, index) {
                   if (index == 0) {
-                    return _buildCampusOverviewCard();
+                    return _buildOverviewCard();
                   }
                   final item = filteredList[index - 1];
-                  return _buildDetailedFacilityCard(item);
+                  return _buildFacilityCard(item);
                 },
               ),
             ),
@@ -906,7 +835,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
     );
   }
 
-  Widget _buildCampusOverviewCard() {
+  Widget _buildOverviewCard() {
     return Container(
       margin: const EdgeInsets.only(bottom: 20),
       padding: const EdgeInsets.all(18),
@@ -942,12 +871,12 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'JSSATEB Infrastructure Hub',
+                      'JSSATEB Infrastructure & Facilities',
                       style: JSSTypography.cardTitle,
                     ),
                     SizedBox(height: 2),
                     Text(
-                      'Official website records, PDF documents & portals',
+                      'Campus Amenities & Learning Resources',
                       style: TextStyle(
                         fontSize: 12,
                         color: JSSColors.textMuted,
@@ -961,7 +890,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
           ),
           const SizedBox(height: 14),
           const Text(
-            'Comprehensive database containing 100% of official records extracted directly from jssateb.ac.in—including floor layouts, e-resource portals, staff directories, hostel mess timings, wardens, sports achievements, AICTE/VTU compliance reports, and direct PDF document access.',
+            'Comprehensive guide to campus infrastructure, high-tech libraries, residential hostels, sports complexes, cafeterias, and state-of-the-art laboratories at JSS Academy of Technical Education, Bengaluru.',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.w500,
@@ -974,11 +903,10 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
             spacing: 10,
             runSpacing: 8,
             children: [
-              _buildOverviewBadge(Icons.local_library, '48,727 Books'),
-              _buildOverviewBadge(Icons.hotel, '768 Hostel Beds'),
-              _buildOverviewBadge(Icons.sports_cricket, 'KSCA Turf Ground'),
-              _buildOverviewBadge(Icons.restaurant, '1,000 sq.ft Canteen'),
-              _buildOverviewBadge(Icons.picture_as_pdf, '35+ Official PDFs'),
+              _buildOverviewBadge(Icons.local_library, '48,727+ Volumes'),
+              _buildOverviewBadge(Icons.hotel, '768 Boarders Capacity'),
+              _buildOverviewBadge(Icons.sports_soccer, 'KSCA Turf Ground'),
+              _buildOverviewBadge(Icons.science, '60+ Tech Labs'),
             ],
           ),
         ],
@@ -1012,7 +940,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
     );
   }
 
-  Widget _buildDetailedFacilityCard(DetailedFacilityItem item) {
+  Widget _buildFacilityCard(DetailedFacilityItem item) {
     final isExpanded = _expandedFacilityIds.contains(item.id);
 
     return Container(
@@ -1126,9 +1054,8 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
               }).toList(),
             ),
           ),
-          const SizedBox(height: 14),
+          const SizedBox(height: 12),
 
-          // Location Tag
           Row(
             children: [
               const Icon(Icons.location_on_outlined, size: 16, color: JSSColors.primaryMaroon),
@@ -1147,7 +1074,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
           ),
           const SizedBox(height: 12),
 
-          // Expandable Full Content Sections
+          // Expandable Content
           if (isExpanded) ...[
             Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
             const SizedBox(height: 10),
@@ -1227,7 +1154,6 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                                       fontSize: 11.5,
                                       fontWeight: FontWeight.bold,
                                       color: JSSColors.primaryMaroon,
-                                      decoration: TextDecoration.underline,
                                     ),
                                   ),
                                 ],
@@ -1248,7 +1174,6 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                                           style: const TextStyle(
                                             fontSize: 11,
                                             color: JSSColors.primaryMaroon,
-                                            decoration: TextDecoration.underline,
                                           ),
                                           overflow: TextOverflow.ellipsis,
                                         ),
@@ -1265,11 +1190,11 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                   )),
             ],
 
-            // Digital Resources & Portals & PDFs
+            // Digital Links & Resources
             if (item.digitalLinks.isNotEmpty) ...[
               const SizedBox(height: 14),
               const Text(
-                'Digital Resources & Document Links (Tap to Open)',
+                'Digital Resources & Documents (Tap to Open)',
                 style: TextStyle(
                   fontSize: 14,
                   fontWeight: FontWeight.bold,
@@ -1280,7 +1205,13 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
               ...item.digitalLinks.map((link) => Padding(
                     padding: const EdgeInsets.only(bottom: 8),
                     child: InkWell(
-                      onTap: () => _launchURL(context, link.url),
+                      onTap: () {
+                        if (link.type == 'pdf' || link.url.toLowerCase().contains('.pdf')) {
+                          _openPdf(context, link.title, link.url);
+                        } else {
+                          _launchURL(context, link.url);
+                        }
+                      },
                       borderRadius: BorderRadius.circular(8),
                       child: Container(
                         padding: const EdgeInsets.all(12),
@@ -1309,9 +1240,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                               child: Icon(
                                 link.type == 'pdf'
                                     ? Icons.picture_as_pdf
-                                    : link.type == 'tool'
-                                        ? Icons.build_circle_outlined
-                                        : Icons.open_in_new,
+                                    : Icons.open_in_new,
                                 size: 18,
                                 color: JSSColors.primaryMaroon,
                               ),
@@ -1365,7 +1294,11 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            const Icon(Icons.open_in_new, size: 16, color: JSSColors.primaryMaroon),
+                            Icon(
+                              link.type == 'pdf' ? Icons.remove_red_eye : Icons.open_in_new,
+                              size: 16,
+                              color: JSSColors.primaryMaroon,
+                            ),
                           ],
                         ),
                       ),
@@ -1373,11 +1306,11 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                   )),
             ],
 
-            // Rules & Timings
+            // Rules & Guidelines
             if (item.rulesAndTimings.isNotEmpty) ...[
               const SizedBox(height: 14),
               const Text(
-                'Rules & Regulations',
+                'Important Rules & Guidelines',
                 style: TextStyle(
                   fontSize: 14,
                   fontWeight: FontWeight.bold,
@@ -1437,7 +1370,7 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
                 size: 20,
               ),
               label: Text(
-                isExpanded ? 'Hide Detailed Record & Staff' : 'View Full Details, Staff & PDFs',
+                isExpanded ? 'Hide Sub-Section Details' : 'View Full Details & PDFs',
                 style: const TextStyle(
                   fontSize: 12.5,
                   fontWeight: FontWeight.bold,
@@ -1474,47 +1407,48 @@ class _FacilitiesPageState extends State<FacilitiesPage> {
 
           if (sec.keyValues.isNotEmpty) ...[
             Container(
-              padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
                 color: JSSColors.background,
                 borderRadius: BorderRadius.circular(8),
-                border: Border.all(color: JSSColors.borderGrey),
+                border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
               ),
-              child: Column(
+              child: Table(
+                border: TableBorder.all(
+                  color: JSSColors.goldenAccent.withValues(alpha: 0.5),
+                  width: 1.0,
+                ),
+                columnWidths: const {
+                  0: FlexColumnWidth(5),
+                  1: FlexColumnWidth(6),
+                },
                 children: sec.keyValues.map((kv) {
                   final entry = kv.entries.first;
-                  return Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 4),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        Expanded(
-                          flex: 5,
-                          child: Text(
-                            entry.key,
-                            style: const TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                              color: JSSColors.textMuted,
-                            ),
+                  return TableRow(
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.all(8.0),
+                        child: Text(
+                          entry.key,
+                          style: const TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.w600,
+                            color: JSSColors.textMuted,
                           ),
                         ),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          flex: 6,
-                          child: Text(
-                            entry.value,
-                            style: const TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.bold,
-                              color: JSSColors.primaryMaroon,
-                            ),
-                            textAlign: TextAlign.right,
+                      ),
+                      Padding(
+                        padding: const EdgeInsets.all(8.0),
+                        child: Text(
+                          entry.value,
+                          style: const TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.bold,
+                            color: JSSColors.primaryMaroon,
                           ),
+                          textAlign: TextAlign.right,
                         ),
-                      ],
-                    ),
+                      ),
+                    ],
                   );
                 }).toList(),
               ),

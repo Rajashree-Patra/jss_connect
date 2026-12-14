@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
+import 'pdf_viewer_page.dart';
 
 class ResearchStaff {
   final String name;
@@ -106,8 +107,20 @@ class _ResearchPageState extends State<ResearchPage> {
     }
   }
 
+  void _openPdf(BuildContext context, String title, String pdfUrl) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => PdfViewerPage(
+          title: title,
+          pdfUrl: pdfUrl,
+        ),
+      ),
+    );
+  }
+
   final List<ResearchItem> _items = const [
-    // 1. RESEARCH CENTER (Redone with exact requested headings)
+    // 1. RESEARCH CENTER
     ResearchItem(
       id: 'research_center',
       title: 'Research Center & R&D Cell',
@@ -190,15 +203,10 @@ class _ResearchPageState extends State<ResearchPage> {
           url: 'https://jssateb.ac.in/assets/Research-ethics.pdf',
           type: 'pdf',
         ),
-        ResearchLink(
-          title: 'Official JSSATEB Research Center Page',
-          url: 'https://jssateb.ac.in/pview/research_center',
-          type: 'portal',
-        ),
       ],
     ),
 
-    // 2. PUBLICATIONS (Exact website IRINS H-Index & Year-Wise Tables)
+    // 2. PUBLICATIONS
     ResearchItem(
       id: 'publications',
       title: 'Publications & IRINS Research Metrics',
@@ -207,7 +215,7 @@ class _ResearchPageState extends State<ResearchPage> {
       icon: Icons.article_outlined,
       location: 'Central Library & IRINS Portal',
       overview:
-          'JSSATEB tracks faculty research publications and citations via the Indian Research Information Network System (IRINS). Below is the exact department-wise IRINS H-Index and citation data from the official website.',
+          'JSSATEB tracks faculty research publications and citations via the Indian Research Information Network System (IRINS). Below is the department-wise IRINS H-Index and citation data.',
       quickStats: {
         'Top H-Index': 'ECE (16) & Mech (15)',
         'Highest Citations': 'ECE (1218 Citations)',
@@ -254,15 +262,10 @@ class _ResearchPageState extends State<ResearchPage> {
           url: 'https://jssateb.irins.org',
           type: 'portal',
         ),
-        ResearchLink(
-          title: 'Official JSSATEB Publications Page',
-          url: 'https://jssateb.ac.in/pview/publications',
-          type: 'portal',
-        ),
       ],
     ),
 
-    // 3. NISP POLICY (With explicit side headings, short/long-term plans & provided text)
+    // 3. NISP POLICY
     ResearchItem(
       id: 'nisp',
       title: 'National Innovation and Startup Policy (NISP)',
@@ -349,15 +352,10 @@ class _ResearchPageState extends State<ResearchPage> {
           url: 'https://jssateb.ac.in/assets/NationalInnovationPolicy.pdf',
           type: 'pdf',
         ),
-        ResearchLink(
-          title: 'Activities Conducted under NISP Cell Page',
-          url: 'https://jssateb.ac.in/pview/startup_develop',
-          type: 'portal',
-        ),
       ],
     ),
 
-    // 4. GRANTS & CONSULTANCY (Overflow glitch-free)
+    // 4. GRANTS & CONSULTANCY
     ResearchItem(
       id: 'grants_consultancy',
       title: 'Research Grants & Consultancy Services',
@@ -404,16 +402,6 @@ class _ResearchPageState extends State<ResearchPage> {
           url: 'https://jssateb.ac.in/assets/Consultancy details 2026.pdf',
           type: 'pdf',
         ),
-        ResearchLink(
-          title: 'Official JSSATEB Research Grants Page',
-          url: 'https://jssateb.ac.in/pview/grants',
-          type: 'portal',
-        ),
-        ResearchLink(
-          title: 'Official JSSATEB Consultancy Page',
-          url: 'https://jssateb.ac.in/pview/consultancy',
-          type: 'portal',
-        ),
       ],
     ),
 
@@ -458,11 +446,6 @@ class _ResearchPageState extends State<ResearchPage> {
           url: 'https://jssateb.ac.in/assets/images/IPR-financial-support.pdf',
           type: 'pdf',
         ),
-        ResearchLink(
-          title: 'Official JSSATEB IPR Cell Page',
-          url: 'https://jssateb.ac.in/pview/IPR',
-          type: 'portal',
-        ),
       ],
     ),
 
@@ -497,11 +480,6 @@ class _ResearchPageState extends State<ResearchPage> {
           title: 'Application Form (Full Time Scholars) (PDF)',
           url: 'https://jssateb.ac.in/assets/Full-time research scholars application form.pdf',
           type: 'pdf',
-        ),
-        ResearchLink(
-          title: 'Official JSSATEB IIC Innovation Portal',
-          url: 'https://jssateb.ac.in/pview/IIC',
-          type: 'portal',
         ),
       ],
     ),
@@ -550,7 +528,7 @@ class _ResearchPageState extends State<ResearchPage> {
               ),
             ),
             Text(
-              'JSSATE Bengaluru • Official R&D Portal Data',
+              'JSSATE Bengaluru • Research & Development Cell',
               style: TextStyle(
                 fontSize: 11,
                 color: JSSColors.textMuted,
@@ -665,7 +643,7 @@ class _ResearchPageState extends State<ResearchPage> {
                     ),
                     SizedBox(height: 2),
                     Text(
-                      'Official website records, publications & patents',
+                      'Research Initiatives, Innovation & Patents',
                       style: TextStyle(
                         fontSize: 12,
                         color: JSSColors.textMuted,
@@ -679,7 +657,7 @@ class _ResearchPageState extends State<ResearchPage> {
           ),
           const SizedBox(height: 14),
           const Text(
-            'Centralized R&D repository extracted directly from jssateb.ac.in—covering 11 VTU Recognized Research Centers, IRINS Departmental Publication Metrics, NISP Startup Policy, Funded Grants, Consultancy Services, Research Ethics PDF, IPR Cell Committee & Invention Guidelines, IIC Innovation Council, and Doctoral Application Form PDF.',
+            'Centralized repository of research initiatives, VTU recognized research centers, publication analytics, startup policies, funded grants, consultancy, and patent filings at JSSATEB.',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.w500,
@@ -946,7 +924,6 @@ class _ResearchPageState extends State<ResearchPage> {
                                       fontSize: 11.5,
                                       fontWeight: FontWeight.bold,
                                       color: JSSColors.primaryMaroon,
-                                      decoration: TextDecoration.underline,
                                     ),
                                   ),
                                 ],
@@ -967,7 +944,6 @@ class _ResearchPageState extends State<ResearchPage> {
                                           style: const TextStyle(
                                             fontSize: 11,
                                             color: JSSColors.primaryMaroon,
-                                            decoration: TextDecoration.underline,
                                           ),
                                           overflow: TextOverflow.ellipsis,
                                         ),
@@ -999,7 +975,13 @@ class _ResearchPageState extends State<ResearchPage> {
               ...item.links.map((link) => Padding(
                     padding: const EdgeInsets.only(bottom: 8),
                     child: InkWell(
-                      onTap: () => _launchURL(context, link.url),
+                      onTap: () {
+                        if (link.type == 'pdf' || link.url.toLowerCase().contains('.pdf')) {
+                          _openPdf(context, link.title, link.url);
+                        } else {
+                          _launchURL(context, link.url);
+                        }
+                      },
                       borderRadius: BorderRadius.circular(8),
                       child: Container(
                         padding: const EdgeInsets.all(12),
@@ -1082,7 +1064,11 @@ class _ResearchPageState extends State<ResearchPage> {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            const Icon(Icons.open_in_new, size: 16, color: JSSColors.primaryMaroon),
+                            Icon(
+                              link.type == 'pdf' ? Icons.remove_red_eye : Icons.open_in_new,
+                              size: 16,
+                              color: JSSColors.primaryMaroon,
+                            ),
                           ],
                         ),
                       ),

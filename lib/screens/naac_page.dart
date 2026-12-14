@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
+import 'pdf_viewer_page.dart';
 
 class NaacStaff {
   final String name;
@@ -136,6 +137,18 @@ class _NaacPageState extends State<NaacPage> {
         );
       }
     }
+  }
+
+  void _openPdf(BuildContext context, String title, String pdfUrl) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => PdfViewerPage(
+          title: title,
+          pdfUrl: pdfUrl,
+        ),
+      ),
+    );
   }
 
   final List<MeetingRow> _meetingRows = const [
@@ -342,11 +355,6 @@ class _NaacPageState extends State<NaacPage> {
           url: 'https://jssateb.ac.in/assets/College_Distinctivness.pdf',
           type: 'pdf',
         ),
-        NaacLink(
-          title: 'Official JSSATEB NAAC Page',
-          url: 'https://jssateb.ac.in/pview/naac',
-          type: 'portal',
-        ),
       ],
     ),
 
@@ -399,11 +407,6 @@ class _NaacPageState extends State<NaacPage> {
           title: 'Strategic Plan 2021-2026 Document (PDF)',
           url: 'https://jssateb.ac.in/assets/Strategic-Plan-2021-26.pdf',
           type: 'pdf',
-        ),
-        NaacLink(
-          title: 'Official JSSATEB IQAC Page',
-          url: 'https://jssateb.ac.in/pview/iqac',
-          type: 'portal',
         ),
       ],
     ),
@@ -489,11 +492,6 @@ class _NaacPageState extends State<NaacPage> {
           url: 'https://jssateb.ac.in/assets/IQAC-CALENDER-2023.pdf',
           type: 'pdf',
         ),
-        NaacLink(
-          title: 'Official JSSATEB Chairman Message Page',
-          url: 'https://jssateb.ac.in/pview/chairman_msg',
-          type: 'portal',
-        ),
       ],
     ),
 
@@ -506,7 +504,7 @@ class _NaacPageState extends State<NaacPage> {
       icon: Icons.assignment_outlined,
       location: 'IQAC Conference Room, JSSATEB',
       overview:
-          'IQAC conducts regular quarterly review meetings with internal and external committee members. Summary reports and meeting proceedings are published annually as per official website records.',
+          'IQAC conducts regular quarterly review meetings with internal and external committee members. Summary reports and meeting proceedings are published annually.',
       quickStats: {
         'Meetings Conducted': 'Quarterly Review Meetings',
         'Proceedings': 'Published Circulars & Minutes',
@@ -529,11 +527,6 @@ class _NaacPageState extends State<NaacPage> {
           title: 'IQAC Summary Report 2021-2022 (PDF)',
           url: 'https://jssateb.ac.in/assets/IQAC-Summary.pdf',
           type: 'pdf',
-        ),
-        NaacLink(
-          title: 'Official JSSATEB Meeting Proceedings Page',
-          url: 'https://jssateb.ac.in/pview/meeting',
-          type: 'portal',
         ),
       ],
     ),
@@ -601,7 +594,7 @@ class _NaacPageState extends State<NaacPage> {
               ),
             ),
             Text(
-              'JSSATE Bengaluru • Official NAAC Portal Data',
+              'JSSATE Bengaluru • Quality Assurance Cell',
               style: TextStyle(
                 fontSize: 11,
                 color: JSSColors.textMuted,
@@ -716,7 +709,7 @@ class _NaacPageState extends State<NaacPage> {
                     ),
                     SizedBox(height: 2),
                     Text(
-                      'Official NAAC & IQAC records & reports',
+                      'Official Quality Records & Guidelines',
                       style: TextStyle(
                         fontSize: 12,
                         color: JSSColors.textMuted,
@@ -730,7 +723,7 @@ class _NaacPageState extends State<NaacPage> {
           ),
           const SizedBox(height: 14),
           const Text(
-            'Centralized NAAC & IQAC repository extracted directly from jssateb.ac.in—covering NAAC Committee Composition, IQAC Action Plans, Strategic Plan 2021-2026, Institutional Declaration, Meeting Proceedings, AQAR Reports, Student Satisfaction Surveys, and Green Campus Policy.',
+            'Comprehensive guide to NAAC Accreditation, IQAC Steering Committees, Strategic Plan 2021-2026, Institutional Declaration, Meeting Proceedings, AQAR Reports, Student Satisfaction Surveys, and Green Campus Policy at JSSATEB.',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.w500,
@@ -943,7 +936,13 @@ class _NaacPageState extends State<NaacPage> {
               ...item.links.map((link) => Padding(
                     padding: const EdgeInsets.only(bottom: 8),
                     child: InkWell(
-                      onTap: () => _launchURL(context, link.url),
+                      onTap: () {
+                        if (link.type == 'pdf' || link.url.contains('.pdf')) {
+                          _openPdf(context, link.title, link.url);
+                        } else {
+                          _launchURL(context, link.url);
+                        }
+                      },
                       borderRadius: BorderRadius.circular(8),
                       child: Container(
                         padding: const EdgeInsets.all(12),
@@ -1026,7 +1025,11 @@ class _NaacPageState extends State<NaacPage> {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            const Icon(Icons.open_in_new, size: 16, color: JSSColors.primaryMaroon),
+                            Icon(
+                              link.type == 'pdf' ? Icons.remove_red_eye : Icons.open_in_new,
+                              size: 16,
+                              color: JSSColors.primaryMaroon,
+                            ),
                           ],
                         ),
                       ),
@@ -1134,7 +1137,7 @@ class _NaacPageState extends State<NaacPage> {
                     Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: InkWell(
-                        onTap: () => _launchURL(context, row.circularUrl),
+                        onTap: () => _openPdf(context, 'Meeting Circular (${row.date})', row.circularUrl),
                         child: Text(
                           row.circularTitle,
                           style: const TextStyle(
@@ -1148,7 +1151,7 @@ class _NaacPageState extends State<NaacPage> {
                     Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: InkWell(
-                        onTap: () => _launchURL(context, row.minutesUrl),
+                        onTap: () => _openPdf(context, 'Minutes of Meeting (${row.date})', row.minutesUrl),
                         child: Text(
                           row.minutesTitle,
                           style: const TextStyle(
@@ -1220,7 +1223,7 @@ class _NaacPageState extends State<NaacPage> {
                     Padding(
                       padding: const EdgeInsets.all(8.0),
                       child: InkWell(
-                        onTap: () => _launchURL(context, row.pdfUrl),
+                        onTap: () => _openPdf(context, row.description, row.pdfUrl),
                         child: Text(
                           row.linkTitle,
                           style: const TextStyle(
@@ -1317,7 +1320,13 @@ class _NaacPageState extends State<NaacPage> {
                                 return Padding(
                                   padding: const EdgeInsets.only(bottom: 4.0),
                                   child: InkWell(
-                                    onTap: () => _launchURL(context, urlStr),
+                                    onTap: () {
+                                      if (urlStr.contains('.pdf')) {
+                                        _openPdf(context, titleText.isNotEmpty ? titleText : entry.key, urlStr);
+                                      } else {
+                                        _launchURL(context, urlStr);
+                                      }
+                                    },
                                     child: Text(
                                       titleText.isNotEmpty ? titleText : urlStr,
                                       style: const TextStyle(

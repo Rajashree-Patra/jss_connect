@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
+import 'pdf_viewer_page.dart';
 
 class SupportStaff {
   final String name;
@@ -108,8 +109,20 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
     }
   }
 
+  void _openPdf(BuildContext context, String title, String pdfUrl) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => PdfViewerPage(
+          title: title,
+          pdfUrl: pdfUrl,
+        ),
+      ),
+    );
+  }
+
   final List<SupportItem> _items = const [
-    // 1. SCHOLARSHIPS (Exact website links matching website screenshot)
+    // 1. SCHOLARSHIPS
     SupportItem(
       id: 'scholarship',
       title: 'Scholarships & Financial Aid',
@@ -118,7 +131,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
       icon: Icons.school_outlined,
       location: 'Accounts Section, JSSATEB',
       overview:
-          'Scholarship facilities are available at JSSATEB for students under various schemes depending on merit and category. Refer to the official website links below for pre-matric/post-matric applications, AICTE Yashasvi, National Overseas, JSSMVP Datti reports, and student payment lists.',
+          'Scholarship facilities are available at JSSATEB for students under various schemes depending on merit and category. Students can access pre-matric/post-matric applications, AICTE Yashasvi, National Overseas, JSSMVP Datti reports, and student payment lists below.',
       quickStats: {
         'SSP Portal': 'Post-Matric SC/ST/OBC/EWS',
         'NSP Portal': 'Central & Minority Schemes',
@@ -128,7 +141,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
       },
       sections: [
         SupportDetailSection(
-          sectionTitle: 'Official Website Scholarship Schemes',
+          sectionTitle: 'Scholarship Schemes Overview',
           icon: Icons.card_giftcard_outlined,
           bulletPoints: [
             'State Scholarship Portal (SSP): Post-Matric schemes for SC, ST, OBC, Brahmin EWS, Minority, and Disabled students.',
@@ -188,7 +201,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           type: 'pdf',
         ),
         SupportLink(
-          title: 'AICTE Scholarship/Fellowship Schemes',
+          title: 'AICTE Scholarship/Fellowship Schemes Portal',
           url: 'https://www.aicte.gov.in/schemes/students-development-schemes',
           type: 'portal',
         ),
@@ -278,13 +291,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
         ),
       ],
       staffDirectory: [],
-      links: [
-        SupportLink(
-          title: 'Official JSSATEB Mentoring Scheme Page',
-          url: 'https://jssateb.ac.in/pview/mentoring_scheme',
-          type: 'portal',
-        ),
-      ],
+      links: [],
       rulesAndGuidelines: [
         'Students must attend all 3 scheduled mentoring review sessions per semester.',
         'Academic or personal difficulties should be communicated promptly to the assigned mentor.',
@@ -361,13 +368,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           email: 'examcell@jssateb.ac.in',
         ),
       ],
-      links: [
-        SupportLink(
-          title: 'Official JSSATEB Examination Page',
-          url: 'https://jssateb.ac.in/pview/exam',
-          type: 'portal',
-        ),
-      ],
+      links: [],
       rulesAndGuidelines: [
         'Hall tickets are issued only upon maintaining 85% mandatory VTU attendance.',
         'Mobile phones and electronic gadgets are strictly prohibited inside examination halls.',
@@ -377,13 +378,13 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
     // 4. ONLINE FEE PAYMENT
     SupportItem(
       id: 'fee_payment',
-      title: 'Online Fee Payment Portal',
+      title: 'Online Fee Payment Portals',
       category: 'Exams & Fees',
       subtitle: 'JSS Group DHI Portal • Razorpay • SBI Collect • Payment Guidelines',
       icon: Icons.payments_outlined,
       location: 'Accounts Section, JSSATEB',
       overview:
-          'JSSATEB provides three official direct online payment portals for student tuition fees, college fees, and university examination fees as listed on jssateb.ac.in/pview/fee_payment.',
+          'JSSATEB provides three direct online payment portals for student tuition fees, college fees, and university examination fees.',
       quickStats: {
         'JSS Group DHI': 'Online Student Fee Portal',
         'Razorpay Link': 'Direct Razorpay Payment',
@@ -424,11 +425,6 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
         SupportLink(
           title: 'SBI Collect Online Fee Payment Portal',
           url: 'https://www.onlinesbi.sbi/sbicollect/icollecthome.htm?corpID=5786614',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'Official JSSATEB Fee Payment Information Page',
-          url: 'https://jssateb.ac.in/pview/fee_payment',
           type: 'portal',
         ),
       ],
@@ -493,16 +489,6 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           url: 'https://www.coursera.org',
           type: 'portal',
         ),
-        SupportLink(
-          title: 'Official JSSATEB NPTEL Page',
-          url: 'https://jssateb.ac.in/pview/nptel',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'Official JSSATEB Coursera Page',
-          url: 'https://jssateb.ac.in/pview/coursera',
-          type: 'portal',
-        ),
       ],
       rulesAndGuidelines: [
         'Proctored NPTEL exam registrations must be completed on SWAYAM before term deadline.',
@@ -555,11 +541,6 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           title: 'TECHNO Cultural Fest VERVE-21 Report (PDF)',
           url: 'https://jssateb.ac.in/assets/VERVE-21.pdf',
           type: 'pdf',
-        ),
-        SupportLink(
-          title: 'Official JSSATEB Cultural Crew Page',
-          url: 'https://jssateb.ac.in/pview/cultural_crew',
-          type: 'portal',
         ),
       ],
       rulesAndGuidelines: [
@@ -637,26 +618,6 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           url: 'https://jssateb.ac.in/assets/images/Youth-Red-Cross.pdf',
           type: 'pdf',
         ),
-        SupportLink(
-          title: 'Official NSS Unit Page',
-          url: 'https://jssateb.ac.in/pview/nss',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'AICTE Activity Points Guidelines Page',
-          url: 'https://jssateb.ac.in/pview/AICTE_Activity_Points',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'Unnat Bharat Abhiyan (UBA) Page',
-          url: 'https://jssateb.ac.in/pview/uba',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'Youth Red Cross Society Page',
-          url: 'https://jssateb.ac.in/pview/red_cross',
-          type: 'portal',
-        ),
       ],
       rulesAndGuidelines: [
         'NSS volunteers receive official activity certificates for 240 hours of community service.',
@@ -718,18 +679,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           email: 'nagendran@jssateb.ac.in',
         ),
       ],
-      links: [
-        SupportLink(
-          title: 'Official Datti Awards Page',
-          url: 'https://jssateb.ac.in/pview/datti_awards',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'Official Accidental Insurance Scheme Page',
-          url: 'https://jssateb.ac.in/pview/accidental',
-          type: 'portal',
-        ),
-      ],
+      links: [],
       rulesAndGuidelines: [
         'Accident claims must be submitted to the Accounts Section within 14 days of incident with hospital bills.',
       ],
@@ -765,38 +715,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
         ),
       ],
       staffDirectory: [],
-      links: [
-        SupportLink(
-          title: 'IEEE Student Branch Page',
-          url: 'https://jssateb.ac.in/pview/ieee',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'CSI Computer Society of India Page',
-          url: 'https://jssateb.ac.in/pview/csi',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'SAE Society of Automotive Engineers Page',
-          url: 'https://jssateb.ac.in/pview/sae',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'IETE Electronics Chapter Page',
-          url: 'https://jssateb.ac.in/pview/iete',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'ISTE Technical Education Chapter Page',
-          url: 'https://jssateb.ac.in/pview/iste',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'Official JSSATEB Student Club Main Portal',
-          url: 'https://jssateb.ac.in/pview/student_club',
-          type: 'portal',
-        ),
-      ],
+      links: [],
       rulesAndGuidelines: [
         'New student club proposals must be submitted through HOD to Dean DSW for approval.',
       ],
@@ -867,16 +786,6 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           url: 'https://jssateb.ac.in/assets/Sexual-Harassment-at-Workplace-Act.pdf',
           type: 'pdf',
         ),
-        SupportLink(
-          title: 'Online Grievance Support (General)',
-          url: 'https://jssateb.ac.in/pview/general',
-          type: 'portal',
-        ),
-        SupportLink(
-          title: 'Online Grievance Support (SC/ST/OBC)',
-          url: 'https://jssateb.ac.in/pview/sc_st_obc',
-          type: 'portal',
-        ),
       ],
       rulesAndGuidelines: [
         'Student grievances submitted via form are treated with utmost confidentiality.',
@@ -931,7 +840,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
               ),
             ),
             Text(
-              'JSSATE Bengaluru • Official Website Portal Data',
+              'JSSATE Bengaluru • Student Welfare Services',
               style: TextStyle(
                 fontSize: 11,
                 color: JSSColors.textMuted,
@@ -1046,7 +955,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
                     ),
                     SizedBox(height: 2),
                     Text(
-                      'Official website records, PDF documents & portals',
+                      'Official Student Welfare Services & Guidelines',
                       style: TextStyle(
                         fontSize: 12,
                         color: JSSColors.textMuted,
@@ -1060,7 +969,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
           ),
           const SizedBox(height: 14),
           const Text(
-            'Comprehensive database containing 100% of official records extracted directly from jssateb.ac.in—including Scholarships (13 exact website links & PDFs), 1:20 Mentoring, VTU Academic Rules & CBCS, Direct Online Fee Payment Portals (DHI, Razorpay, SBI Collect), MOOCs (NPTEL & Coursera), VERVE Cultural Fest (VERVE-24/23/21 Report PDFs), Social Outreach (NSS Annual Reports, AICTE SPICES PDF, UBA, Red Cross PDF), Datti Awards, Accidental Insurance, Grievances Forms, and Parent Stress Advisory PDF.',
+            'Comprehensive guide to student welfare services, scholarships, mentoring, co-curricular clubs, MOOCs, insurance, and grievance redressal at JSS Academy of Technical Education, Bengaluru.',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.w500,
@@ -1073,11 +982,11 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
             spacing: 10,
             runSpacing: 8,
             children: [
-              _buildOverviewBadge(Icons.school, '13 Scholarship Links'),
+              _buildOverviewBadge(Icons.school, '7 Scholarship Schemes'),
               _buildOverviewBadge(Icons.people, '1:20 Mentoring'),
               _buildOverviewBadge(Icons.grade, 'VTU CBCS Rules'),
-              _buildOverviewBadge(Icons.festival, 'VERVE Reports (PDF)'),
-              _buildOverviewBadge(Icons.assignment, 'Grievance Google Forms'),
+              _buildOverviewBadge(Icons.festival, 'VERVE Reports'),
+              _buildOverviewBadge(Icons.assignment, 'Grievance Forms'),
             ],
           ),
         ],
@@ -1327,7 +1236,6 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
                                       fontSize: 11.5,
                                       fontWeight: FontWeight.bold,
                                       color: JSSColors.primaryMaroon,
-                                      decoration: TextDecoration.underline,
                                     ),
                                   ),
                                 ],
@@ -1348,7 +1256,6 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
                                           style: const TextStyle(
                                             fontSize: 11,
                                             color: JSSColors.primaryMaroon,
-                                            decoration: TextDecoration.underline,
                                           ),
                                           overflow: TextOverflow.ellipsis,
                                         ),
@@ -1380,7 +1287,13 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
               ...item.links.map((link) => Padding(
                     padding: const EdgeInsets.only(bottom: 8),
                     child: InkWell(
-                      onTap: () => _launchURL(context, link.url),
+                      onTap: () {
+                        if (link.type == 'pdf' || link.url.toLowerCase().contains('.pdf')) {
+                          _openPdf(context, link.title, link.url);
+                        } else {
+                          _launchURL(context, link.url);
+                        }
+                      },
                       borderRadius: BorderRadius.circular(8),
                       child: Container(
                         padding: const EdgeInsets.all(12),
@@ -1471,45 +1384,14 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            Icon(Icons.open_in_new, size: 16, color: link.type == 'form' ? const Color(0xFF15803D) : JSSColors.primaryMaroon),
+                            Icon(
+                              link.type == 'pdf' ? Icons.remove_red_eye : Icons.open_in_new,
+                              size: 16,
+                              color: link.type == 'form' ? const Color(0xFF15803D) : JSSColors.primaryMaroon,
+                            ),
                           ],
                         ),
                       ),
-                    ),
-                  )),
-            ],
-
-            // Rules & Guidelines
-            if (item.rulesAndGuidelines.isNotEmpty) ...[
-              const SizedBox(height: 14),
-              const Text(
-                'Important Rules & Guidelines',
-                style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.bold,
-                  color: JSSColors.primaryMaroon,
-                ),
-              ),
-              const SizedBox(height: 8),
-              ...item.rulesAndGuidelines.map((rule) => Padding(
-                    padding: const EdgeInsets.only(bottom: 6),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        const Icon(Icons.gavel_outlined, size: 14, color: JSSColors.goldenAccent),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          child: Text(
-                            rule,
-                            style: const TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w500,
-                              color: JSSColors.textDark,
-                              height: 1.4,
-                            ),
-                          ),
-                        ),
-                      ],
                     ),
                   )),
             ],
@@ -1543,7 +1425,7 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
                 size: 20,
               ),
               label: Text(
-                isExpanded ? 'Hide Sub-Section Details' : 'View Full Details, Staff & PDFs',
+                isExpanded ? 'Hide Sub-Section Details' : 'View Full Details & PDFs',
                 style: const TextStyle(
                   fontSize: 12.5,
                   fontWeight: FontWeight.bold,
@@ -1566,12 +1448,14 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
             children: [
               Icon(sec.icon, size: 18, color: JSSColors.primaryMaroon),
               const SizedBox(width: 8),
-              Text(
-                sec.sectionTitle,
-                style: const TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.bold,
-                  color: JSSColors.primaryMaroon,
+              Expanded(
+                child: Text(
+                  sec.sectionTitle,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.bold,
+                    color: JSSColors.primaryMaroon,
+                  ),
                 ),
               ),
             ],
@@ -1580,47 +1464,48 @@ class _StudentSupportPageState extends State<StudentSupportPage> {
 
           if (sec.keyValues.isNotEmpty) ...[
             Container(
-              padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
                 color: JSSColors.background,
                 borderRadius: BorderRadius.circular(8),
-                border: Border.all(color: JSSColors.borderGrey),
+                border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
               ),
-              child: Column(
+              child: Table(
+                border: TableBorder.all(
+                  color: JSSColors.goldenAccent.withValues(alpha: 0.5),
+                  width: 1.0,
+                ),
+                columnWidths: const {
+                  0: FlexColumnWidth(5),
+                  1: FlexColumnWidth(6),
+                },
                 children: sec.keyValues.map((kv) {
                   final entry = kv.entries.first;
-                  return Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 4),
-                    child: Row(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      children: [
-                        Expanded(
-                          flex: 5,
-                          child: Text(
-                            entry.key,
-                            style: const TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                              color: JSSColors.textMuted,
-                            ),
+                  return TableRow(
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.all(8.0),
+                        child: Text(
+                          entry.key,
+                          style: const TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.w600,
+                            color: JSSColors.textMuted,
                           ),
                         ),
-                        const SizedBox(width: 8),
-                        Expanded(
-                          flex: 6,
-                          child: Text(
-                            entry.value,
-                            style: const TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.bold,
-                              color: JSSColors.primaryMaroon,
-                            ),
-                            textAlign: TextAlign.right,
+                      ),
+                      Padding(
+                        padding: const EdgeInsets.all(8.0),
+                        child: Text(
+                          entry.value,
+                          style: const TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.bold,
+                            color: JSSColors.primaryMaroon,
                           ),
+                          textAlign: TextAlign.right,
                         ),
-                      ],
-                    ),
+                      ),
+                    ],
                   );
                 }).toList(),
               ),

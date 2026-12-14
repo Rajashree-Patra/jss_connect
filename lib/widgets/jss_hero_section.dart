@@ -80,21 +80,13 @@ class JSSHeroSection extends StatelessWidget {
                           ],
                         ),
                         clipBehavior: Clip.antiAlias,
-                        child: Image.asset(
-                          'assets/images/logo.png',
-                          fit: BoxFit.cover,
-                          errorBuilder: (context, error, stackTrace) => Image.asset(
-                            'assets/images/logo.jpeg',
+                        child: ClipOval(
+                          child: Image.asset(
+                            'assets/images/custom_icon.png',
                             fit: BoxFit.cover,
-                            errorBuilder: (context, error2, stackTrace2) => const Center(
-                              child: Text(
-                                'JSS',
-                                style: TextStyle(
-                                  color: JSSColors.primaryMaroon,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 11,
-                                ),
-                              ),
+                            errorBuilder: (context, error, stackTrace) => Image.asset(
+                              'assets/images/logo.png',
+                              fit: BoxFit.cover,
                             ),
                           ),
                         ),
