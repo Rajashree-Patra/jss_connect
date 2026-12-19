@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import 'jss_geometric_background.dart';
@@ -67,81 +68,101 @@ void showJssContactModal(BuildContext context) {
             const Divider(color: JSSColors.goldenAccent, height: 1),
             Expanded(
               child: SingleChildScrollView(
-                padding: const EdgeInsets.all(20),
+                padding: const EdgeInsets.all(16),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    // 1. Address Card (Maroon Card)
-                    _buildMaroonCard(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.center,
-                        children: [
-                          const Icon(Icons.location_on, color: JSSColors.goldenAccent, size: 28),
-                          const SizedBox(height: 8),
-                          const Text('ADDRESS', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 13, color: JSSColors.goldenAccent, letterSpacing: 0.8)),
-                          const SizedBox(height: 6),
-                          const Text(
-                            'JSS Academy of Technical Education\n'
-                            'JSSATE-B Campus,\n'
-                            'Dr. Vishnuvardhan Road,\n'
-                            'Uttarahalli - Kengeri Main Road,\n'
-                            'Srinivaspura-Post, Bengaluru – 560 060,\n'
-                            'Karnataka, India',
-                            style: TextStyle(color: Colors.white, fontSize: 12.5, height: 1.45, fontWeight: FontWeight.w500),
-                            textAlign: TextAlign.center,
+                    // Category 1 Header
+                    _buildCategoryHeader('Address'),
+                    const SizedBox(height: 12),
+                    // Address Card
+                    _buildPortalCard(
+                      iconWidget: const Icon(Icons.location_on_rounded, color: JSSColors.primaryMaroon, size: 24),
+                      category: 'Address',
+                      title: 'JSS Academy of Technical Education',
+                      subtitle: 'JSSATE-B Campus,\nDr. Vishnuvardhan Road,\nUttarahalli - Kengeri Main Road,\nSrinivaspura-Post, Bengaluru – 560 060,\nKarnataka, India',
+                    ),
+                    const SizedBox(height: 20),
+
+                    // Category 2 Header
+                    _buildCategoryHeader('Official Email Contacts'),
+                    const SizedBox(height: 12),
+                    // Email Cards
+                    _buildPortalCard(
+                      iconWidget: const Icon(Icons.email_rounded, color: JSSColors.primaryMaroon, size: 24),
+                      category: 'Principal Office',
+                      title: 'principal@jssateb.ac.in',
+                      subtitle: 'Official correspondence with the Principal & Administration',
+                    ),
+                    const SizedBox(height: 10),
+                    _buildPortalCard(
+                      iconWidget: const Icon(Icons.alternate_email_rounded, color: JSSColors.primaryMaroon, size: 24),
+                      category: 'General Enquiries',
+                      title: 'info@jssateb.ac.in',
+                      subtitle: 'General academic, admission & campus information',
+                    ),
+                    const SizedBox(height: 20),
+
+                    // Category 3 Header
+                    _buildCategoryHeader('Telephone, Fax & Mobiles'),
+                    const SizedBox(height: 12),
+                    // Phone Card
+                    _buildPortalCard(
+                      iconWidget: const Icon(Icons.phone_rounded, color: JSSColors.primaryMaroon, size: 24),
+                      category: 'Helpline Numbers',
+                      title: 'Ph: 080-28612565 / 28611702',
+                      subtitle: 'Fax: 080-28612706 / 28612646\nMOB: 6364771945 / 9916253458 / 9900928583',
+                    ),
+                    const SizedBox(height: 20),
+
+                    // Category: WhatsApp Us
+                    _buildCategoryHeader('WhatsApp Us'),
+                    const SizedBox(height: 12),
+                    InkWell(
+                      onTap: () {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          const SnackBar(content: Text('WhatsApp support integration coming soon!'), behavior: SnackBarBehavior.floating),
+                        );
+                      },
+                      borderRadius: BorderRadius.circular(14),
+                      child: _buildPortalCard(
+                        iconWidget: const FaIcon(FontAwesomeIcons.whatsapp, color: Color(0xFF25D366), size: 22),
+                        category: 'Instant Chat',
+                        title: 'WhatsApp Us',
+                        subtitle: 'Connect with JSSATEB support desk on WhatsApp',
+                      ),
+                    ),
+                    const SizedBox(height: 20),
+
+                    // Category 4 Header
+                    _buildCategoryHeader('Send Us a Message'),
+                    const SizedBox(height: 12),
+                    // Contact Form Card
+                    Container(
+                      padding: const EdgeInsets.all(16),
+                      decoration: BoxDecoration(
+                        color: Colors.white.withValues(alpha: 0.95),
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                        boxShadow: [
+                          BoxShadow(
+                            color: Colors.black.withValues(alpha: 0.05),
+                            blurRadius: 8,
+                            offset: const Offset(0, 3),
                           ),
                         ],
                       ),
-                    ),
-                    const SizedBox(height: 14),
-
-                    // 2. Email Card (Maroon Card)
-                    _buildMaroonCard(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.center,
-                        children: [
-                          const Icon(Icons.email, color: JSSColors.goldenAccent, size: 26),
-                          const SizedBox(height: 6),
-                          const Text('E-MAIL', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 12, color: JSSColors.goldenAccent, letterSpacing: 0.8)),
-                          const SizedBox(height: 6),
-                          const Text(
-                            'info@jssateb.ac.in\n'
-                            'principal@jssateb.ac.in',
-                            style: TextStyle(color: Colors.white, fontSize: 12, height: 1.4, fontWeight: FontWeight.w500),
-                            textAlign: TextAlign.center,
-                          ),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(height: 14),
-
-                    // 3. Phone Card (Maroon Card)
-                    _buildMaroonCard(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.center,
-                        children: [
-                          const Icon(Icons.phone, color: JSSColors.goldenAccent, size: 26),
-                          const SizedBox(height: 6),
-                          const Text('PHONE', style: TextStyle(fontWeight: FontWeight.w900, fontSize: 12, color: JSSColors.goldenAccent, letterSpacing: 0.8)),
-                          const SizedBox(height: 6),
-                          const Text(
-                            'Ph: 080-28612565 / 28611702\n'
-                            'Fax: 080-28612706 / 28612646\n'
-                            'MOB: 6364771945 / 9916253458 / 9900928583',
-                            style: TextStyle(color: Colors.white, fontSize: 11.5, height: 1.4, fontWeight: FontWeight.w500),
-                            textAlign: TextAlign.center,
-                          ),
-                        ],
-                      ),
-                    ),
-                    const SizedBox(height: 14),
-
-                    // 4. Contact Form Card (Maroon Card)
-                    _buildMaroonCard(
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          const Text('Send Us a Message', style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 15)),
+                          const Text(
+                            'Enquiry / Feedback Form',
+                            style: TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w900,
+                              color: JSSColors.primaryMaroon,
+                            ),
+                          ),
                           const SizedBox(height: 12),
                           _buildTextField('Name :', nameController),
                           const SizedBox(height: 10),
@@ -161,8 +182,8 @@ void showJssContactModal(BuildContext context) {
                                 );
                               },
                               style: ElevatedButton.styleFrom(
-                                backgroundColor: JSSColors.goldenAccent,
-                                foregroundColor: JSSColors.primaryMaroon,
+                                backgroundColor: JSSColors.primaryMaroon,
+                                foregroundColor: Colors.white,
                                 padding: const EdgeInsets.symmetric(vertical: 12),
                                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
                               ),
@@ -172,17 +193,40 @@ void showJssContactModal(BuildContext context) {
                         ],
                       ),
                     ),
-                    const SizedBox(height: 14),
+                    const SizedBox(height: 20),
 
-                    // 5. Campus Map Card (Maroon Card)
-                    _buildMaroonCard(
+                    // Category 5 Header
+                    _buildCategoryHeader('Campus Location & Map'),
+                    const SizedBox(height: 12),
+                    // Map Card
+                    Container(
+                      padding: const EdgeInsets.all(16),
+                      decoration: BoxDecoration(
+                        color: Colors.white.withValues(alpha: 0.95),
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                        boxShadow: [
+                          BoxShadow(
+                            color: Colors.black.withValues(alpha: 0.05),
+                            blurRadius: 8,
+                            offset: const Offset(0, 3),
+                          ),
+                        ],
+                      ),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          const Text('Campus Location & Directions', style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 15)),
+                          const Text(
+                            'JSSATEB Campus Map',
+                            style: TextStyle(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w900,
+                              color: JSSColors.primaryMaroon,
+                            ),
+                          ),
                           const SizedBox(height: 10),
                           Container(
-                            height: 170,
+                            height: 160,
                             decoration: BoxDecoration(
                               color: const Color(0xFF1A2A3A),
                               borderRadius: BorderRadius.circular(10),
@@ -191,34 +235,34 @@ void showJssContactModal(BuildContext context) {
                             child: Stack(
                               fit: StackFit.expand,
                               children: [
-                                Center(
+                                const Center(
                                   child: Column(
                                     mainAxisAlignment: MainAxisAlignment.center,
                                     children: [
-                                      const Icon(Icons.place, color: Colors.redAccent, size: 42),
-                                      const SizedBox(height: 6),
-                                      const Text(
+                                      Icon(Icons.place, color: Colors.redAccent, size: 38),
+                                      SizedBox(height: 4),
+                                      Text(
                                         'JSS Academy of Technical Education\nBengaluru, Karnataka',
-                                        style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 12.5),
+                                        style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 12),
                                         textAlign: TextAlign.center,
                                       ),
                                     ],
                                   ),
                                 ),
                                 Positioned(
-                                  bottom: 12,
-                                  left: 12,
-                                  right: 12,
+                                  bottom: 10,
+                                  left: 10,
+                                  right: 10,
                                   child: ElevatedButton.icon(
                                     onPressed: openMap,
                                     style: ElevatedButton.styleFrom(
                                       backgroundColor: JSSColors.goldenAccent,
                                       foregroundColor: JSSColors.primaryMaroon,
-                                      padding: const EdgeInsets.symmetric(vertical: 10),
+                                      padding: const EdgeInsets.symmetric(vertical: 9),
                                       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
                                     ),
-                                    icon: const Icon(Icons.map, size: 18),
-                                    label: const Text('Open Official Map in Google Maps', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+                                    icon: const Icon(Icons.map, size: 16),
+                                    label: const Text('Open Official Map in Google Maps', style: TextStyle(fontWeight: FontWeight.bold, fontSize: 12.5)),
                                   ),
                                 ),
                               ],
@@ -227,7 +271,7 @@ void showJssContactModal(BuildContext context) {
                         ],
                       ),
                     ),
-                    const SizedBox(height: 20),
+                    const SizedBox(height: 30),
                   ],
                 ),
               ),
@@ -239,23 +283,110 @@ void showJssContactModal(BuildContext context) {
   );
 }
 
-Widget _buildMaroonCard({required Widget child}) {
+Widget _buildCategoryHeader(String title) {
+  return Row(
+    children: [
+      Container(
+        width: 4,
+        height: 18,
+        decoration: BoxDecoration(
+          color: JSSColors.goldenAccent,
+          borderRadius: BorderRadius.circular(2),
+        ),
+      ),
+      const SizedBox(width: 8),
+      Expanded(
+        child: Text(
+          title,
+          style: const TextStyle(
+            fontSize: 15,
+            fontWeight: FontWeight.w900,
+            color: JSSColors.primaryMaroon,
+            letterSpacing: 0.4,
+          ),
+        ),
+      ),
+    ],
+  );
+}
+
+Widget _buildPortalCard({required Widget iconWidget, required String category, required String title, required String subtitle}) {
   return Container(
-    width: double.infinity,
     padding: const EdgeInsets.all(16),
     decoration: BoxDecoration(
-      color: JSSColors.primaryMaroon.withValues(alpha: 0.90),
+      color: Colors.white.withValues(alpha: 0.95),
       borderRadius: BorderRadius.circular(14),
-      border: Border.all(color: JSSColors.goldenAccent, width: 1.2),
+      border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
       boxShadow: [
         BoxShadow(
-          color: Colors.black.withValues(alpha: 0.15),
+          color: Colors.black.withValues(alpha: 0.05),
           blurRadius: 8,
           offset: const Offset(0, 3),
         ),
       ],
     ),
-    child: child,
+    child: Row(
+      children: [
+        Container(
+          width: 44,
+          height: 44,
+          decoration: BoxDecoration(
+            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+          ),
+          child: Center(child: iconWidget),
+        ),
+        const SizedBox(width: 14),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                    decoration: BoxDecoration(
+                      color: JSSColors.goldenAccent.withValues(alpha: 0.2),
+                      borderRadius: BorderRadius.circular(4),
+                    ),
+                    child: Text(
+                      category,
+                      style: const TextStyle(
+                        color: JSSColors.primaryMaroon,
+                        fontSize: 9.5,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+              const SizedBox(height: 5),
+              Text(
+                title,
+                style: const TextStyle(
+                  fontSize: 14.5,
+                  fontWeight: FontWeight.w800,
+                  color: JSSColors.primaryMaroon,
+                ),
+              ),
+              if (subtitle.isNotEmpty) ...[
+                const SizedBox(height: 2),
+                Text(
+                  subtitle,
+                  style: const TextStyle(
+                    color: JSSColors.textDark,
+                    fontSize: 12,
+                    fontWeight: FontWeight.w500,
+                    height: 1.35,
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ],
+    ),
   );
 }
 
@@ -263,7 +394,7 @@ Widget _buildTextField(String label, TextEditingController controller, {int maxL
   return Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text(label, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12.5)),
+      Text(label, style: const TextStyle(color: JSSColors.textDark, fontWeight: FontWeight.w700, fontSize: 12.5)),
       const SizedBox(height: 4),
       TextField(
         controller: controller,
@@ -271,9 +402,10 @@ Widget _buildTextField(String label, TextEditingController controller, {int maxL
         style: const TextStyle(color: JSSColors.textDark, fontSize: 13),
         decoration: InputDecoration(
           filled: true,
-          fillColor: Colors.white,
+          fillColor: const Color(0xFFFAF8F3),
           contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: BorderSide.none),
+          border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: JSSColors.borderGrey)),
+          enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: JSSColors.borderGrey)),
         ),
       ),
     ],
