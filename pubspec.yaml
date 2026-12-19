@@ -5,7 +5,7 @@ publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.13.5
+  sdk: ^3.14.0
 
 dependencies:
   flutter:
@@ -14,6 +14,8 @@ dependencies:
   url_launcher: ^6.3.3
   font_awesome_flutter: ^11.0.0
   open_filex: ^5.0.0
+  pdfrx: ^3.7.0
+  webview_flutter: ^4.14.1
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -23,4 +25,18 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/
+    - assets/images/faculty/bsc_honours/
+    - assets/images/faculty/chemistry/
+    - assets/images/faculty/civil_engineering/
+    - assets/images/faculty/computer_science_engineering/
+    - assets/images/faculty/cse_ai_ml/
+    - assets/images/faculty/electronics_communication_engineering/
+    - assets/images/faculty/information_science_engineering/
+    - assets/images/faculty/mba/
+    - assets/images/faculty/mathematics/
+    - assets/images/faculty/mechanical_engineering/
+    - assets/images/faculty/physics/
+    - assets/images/faculty/robotics_automation/
     - assets/pdf/
+    - assets/pdf/departments/
+    - assets/text/departments/

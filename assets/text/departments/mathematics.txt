@@ -1,0 +1,2525 @@
+Mathematics Department
+Official source: https://jssateb.ac.in/pview/maths
+
+JSS Mahavidyapeetha
+
+JSS Academy of Technical Education, Bengaluru
+Approved by All India Council for Technical Education (AICTE), New Delhi. Recognized under 2(f) University Grants Commission
+(UGC), New Delhi Affiliated to Visvesvaraya Technological University (VTU) Belagavi, Karnataka. Recognized by Govt. of
+Karnataka.
+
+ENGINEERING MATHEMATICS
+MATHEMATICS DEPARTMENT
+Block A
+
+Introduction
+The Department of Mathematics at JSSATE is highly focussed on imparting quality education and supports the core departments
+in teaching mathematics for both UG and PG students in their quest for mathematical thinking. Mathematics is one which unifies
+all branches of science and technology and it reflects the spirit of rationality and plays a very significant role in shaping the career
+of an engineering student to meet the global challenges.
+
+Message From HOD
+Dr. C V Vinay
+Professor & Head
+hodmaths@jssateb.ac.in : +91-9844191323
+The Department has 8 qualified and experienced faculties of which six are doctorates and two are pursuing their Ph.D, which
+forms the backbone of the department. The result of the Mathematics subjects is consistently good and attains a success rate of
+80% and above in the university examinations. The faculty members are guiding research students leading to Ph.D degree in
+Visvesvaraya Technological University (VTU) Belagavi, and have published more than 100 papers in National/International
+journals and conferences. The thrust areas of research are in Fluid Mechanics, Analysis, Complex Analysis, Number theory etc.
+The faculty members are upgrading their knowledge in their respective domains by enrolling to NPTEL courses, Coursera,
+attending faculty development programs, seminars, workshops and by delivering guest lectures, presenting papers in the
+National/International conferences. The students are abreast about the latest developments and real-world applications of the
+concepts learnt in their curriculum. Few interested UG students are also involved in research under their guidance leading to
+publication. The department has organized Guest lecturers on topics like Numerical Methods, Fourier series and Transforms,
+Vedic Mathematics, Modeling and IQ development for the benefit of students by eminent speakers from reputed institutions such
+as Tata Institute of Fundamental Research (TIFR) and Indian Institute of Science (IISc). The department has conducted a two
+days’ workshop on Wavelets in collaboration with dept of E & IE and one day National Symposium on Numerical Methods and its
+Applications in Research on 4th July 2018 under the umbrella of centre for interdisciplinary research.
+
+Vision
+? To be one of the best departments in providing the quality education in Science and Engineering.
+
+Mission
+? To inspire students to gain in depth knowledge in Mathematics for engineering applications.
+? To establish the centre of excellence in pure and applied Mathematics involved in research.
+Program Outcomes
+# | | Program Outcomes :-The Graduates will be able to: |
+PO-1 | |
+Engineering Knowledge: Apply knowledge of mathematics, natural science,computing, engineering fundamentals and an
+engineering specialization asspecified in WK1 to WK4 respectively to develop to the solution of complexengineering problems.
+|
+PO-2 | |
+Problem analysis: Identify, formulate, review research literature and analyzecomplex engineering problems reaching
+substantiated conclusions withconsideration for sustainable development. (WK1 to WK4)
+|
+PO-3 | |
+Design/development of solutions: Design creative solutions for complexengineering problems and design/develop
+systems/components/processes tomeet identified needs with consideration for the public health and safety,whole life cost, net
+zero carbon, culture, society and environment as required.(WK5)
+PO-4 | |
+Conduct investigations of complex problems: Conduct investigations ofcomplex engineering problems using research-based
+knowledge includingdesign of experiments, modelling, analysis
+PO-5 | |
+Engineering Tool Usage: Create, select and apply appropriate techniques,resources and modern engineering
+PO-6 | |
+The Engineer and The World: Analyze and evaluate societal andenvironmental aspects while solving complex engineering
+problems for itsimpact on sustainability with reference to economy, health, safety, legalframework, culture and environment.
+(WK1, WK5, and WK7).
+PO-7 | |
+Ethics: Apply ethical principles and commit to professional ethics, humanvalues, diversity and inclusion; adhere to national
+|
+PO-8 | |
+Individual and Collaborative Team work: Function effectively as an individual,and as a member or leader in
+diverse/multi-disciplinary teams. |
+PO-9 | |
+Communication: Communicate effectively and inclusively within theengineering community and society at large, such as being
+able tocomprehend and write effective reports and design documentation, makeeffective presentations considering cultural,
+language, and learning differences |
+PO-10 | |
+Project Management and Finance: Apply knowledge and understanding ofengineering management principles and economic
+decision-making and applythese to ones own work, as a member and leader in a team, and to manageprojects and in
+multidisciplinary environments |
+PO-11 | |
+Life-Long Learning: Recognise the need for, and have the preparation andability for i) independent and life-long learning ii)
+adaptability to new andemerging technologies and iii) critical thinking in the broadest context oftechnological change. (WK8) |
+Department Advisory Board / Committee
+The department Academic advisory committee comprises HOD, two external academician, two alumni and one student member.
+The committee will review the academic quality and suggest improvements in the related areas.
+# | | NAME WITH DESIGNATION | | CATEGORY |
+2
+||
+Dr. P Mallu Principal JSS Academy of Technical Education,Bengaluru E-mail: principal@jssateb.ac.in Ph No: 9480057349
+||
+Internal Academician Chairman
+|
+2
+||
+Dr. C V Vinay Professor & HOD Department of Mathematics, JSS Academy of Technical Education,Bengaluru, E-mail:
+hodmaths@jssateb.ac.in, Ph No: 9844191323.
+||
+Internal Academician Convener
+|
+3
+||
+Dr. Chandrashekhar D V Professor and HOD Department of Mathematics, Vivekananda Institute of Technology,Bengaluru E-mail:
+dvchandru@gmail.com Ph No: 9448394326 | |
+External Academician Member
+|
+4
+||
+Dr. Veerappa Gowda Professor TIFR, Bengaluru E-mail: gowda@math.tifrbng.res.in Ph No: 9740818971
+||
+External Academician Member
+|
+5
+||
+Mr. Manthan Prasad Harman International Pvt Ltd, Bengaluru, E-mail: manu1662002@gmail.com Ph No: 9108660890
+||
+Alumni
+|
+6
+||
+Mr. Rahul R Resp Financial Capital, Bengaluru E-mail: rahul10r2002@gmail.com Ph No: 7019008010
+||
+Alumni
+|
+7
+||
+Ms. K M Sanjana 2nd Year Student, Department of CSE College: JSSATE Bengaluru, E-mail: sanjukm0307@gmail.com Ph No:
+8147040968
+||
+Student
+|
+Program Assessment Committee – PAC is constituted to assess the academic process of the program.
+The following are the roles of the Program Assessment Committee:
+1. Assist in framing Course Outcomes and mapping COs to POs / PSOs. 2. Contribute in the Teaching Learning Process of the
+program. 3. Suggest the additional assessment techniques other than CIE. 4. Verify the course and program attainment process.
+5. Verify the action plans and their attainment in each course. Program Assessment Committee: 1. Dr. C V Vinay (Professor &
+Head) - Chairman. 2. Dr. K M Nagaraja (Associate Professor) - Member. 3. Dr. B Umadevi(Assistant Professor) - Member. 4. Dr.
+Girish N (Assistant Professor) - Convener. Infrastructure Facility
+All the faculty members are provided desktops with internet connection to carry out academic work and also their research work.
+One Printer is available in the department.
+Department Library
+Department library has text books and reference books catering to the needs of students prescribed from Visvesvaraya
+Technological University (VTU), Belagavi. Certain books pertaining to the research and application oriented are also available in
+the library.
+Teaching Faculty
+# | | Faculty Name | | Qualification (Specialization) | | Desig. | | Exp. Yrs | | DOJ | | Nature of Association | | Profile | | Email-Id |
+1 | | Dr. C V Vinay | | M.Sc., Ph.D (Fluid Dynamics) | | Professor & Head | | 29 | | 20-11-1997 | | Regular | | Click Here | | hodmaths
+@jssateb.ac.in |
+2 | | Dr. K M Nagaraja | | M.Sc., Ph.D (Mathematical Analysis) | | Associate Professor | | 29 | | 03-01-2012 | | Regular | | Click Here
+| | kmnagaraja @jssateb.ac.in |
+3 | | Dr. Shalini M Patil | | M.Sc, M.Phil, Ph.D (Fluid Dynamics) | | Assistant Professor | | 27 | | 10-10-2005 | | Regular | | Click Here |
+| shalinimpatil @jssateb.ac.in |
+4 | | Dr. B Umadevi | | M.Sc., B.Ed., M.Phil., Ph.D (Bio Fluid Mechanics) | | Assistant Professor | | 27 | | 07-04-2006 | | Regular | |
+Click Here | | bumadevi @jssateb.ac.in |
+5 | | Dr. Girish N | | M.Sc., M.Phil., Ph.D (Fluid Dynamics) | | Assistant Professor | | 21 | | 20-08-2010 | | Regular | | Click Here | |
+girishn @jssateb.ac.in |
+6 | | Dr. Nandini P | | M.Sc, B.Ed, Ph.D (Complex Analysis) | | Assistant Professor | | 17 | | 29-08-2018 | | Regular | | Click Here | |
+nandinip @jssateb.ac.in |
+7 | | Mrs. Dhanya P | | M.Sc.(Ph.D) (Number theory) | | Assistant Professor | | 08 | | 29-08-2018 | | Regular | | Click Here | |
+dhanyap @jssateb.ac.in |
+8 | | Mrs. Roopini R | | M.Sc., B.Ed., | | Assistant Professor | | 04 | | 06-12-2025 | | Regular | | Click Here | | roopinir @jssateb.ac.in |
+Research Initiatives
+Department of Mathematics is established in the year 1997 and is recognized as VTU Research Centre in the year 2016 with
+provision for Ph.D. (Full Time / Part Time). Since then, the research facility is available for research scholars to carry out research
+in their specific area. Students and research scholars are encouraged to take up inter disciplinary research in various domains like
+Fluid Mechanics, Mathematical Analysis, Bio-Fluid Mechanics, Complex Analysis, Number and Graph theory etc. Four faculty
+members are guiding Ph.D. students in the above said fields and three students have been awarded doctoral degree under VTU
+and two of our faculty members are guides in other universities and have guided seven scholars for their Ph.D and six scholars
+are pursuing their research under VTU. Doctoral committee meetings and Open Seminars for Research Scholars will be
+conducted at regular intervals to assess their Research progress.
+
+Research Guides and Areas Available for Ph.D Programs
+# | | Research Guide | | Area of Specialization |
+1 | | Dr. C. V. Vinay | | Fluid Dynamics |
+2 | | Dr. K. M. Nagaraja | | Mathematical Analysis |
+3 | | Dr. Shalini M Patil | | Fluid Dynamics |
+4 | | Dr. B. Umadevi | | Bio Fluid Mechanics |
+5 | | Dr. Girish N | | Fluid Dynamics |
+6 | | Dr. Nandini P | | Complex Analysis |
+Research guide, guiding, guideship details:Click here to view Innovations by the Faculty in Teaching & Learning
+Online classes are conducted using pen tabs, by creating classroom like environment. Online quizzes are conducted to evaluate
+student’s knowledge.
+
+The following faculties have undergone courses through NPTEL
+# | | Faculty | | Area |
+1 | | Dr. C V Vinay | |
+Laplace Transform,Matrix Analysis with Applications |
+2 | | Dr. K M Nagaraja | |
+Matrix Analysis with Applications |
+3 | | Dr. Shalini M Patil | |
+Essential Mathematics for Machine Learning, Matrix Analysis with Applications |
+4 | | Dr. B Umadevi | |
+Descriptive statistics using R programming, Introduction to R software, Non-Parametric Statistical Tests, Matrix analysis with
+applications, Introduction to Probability, Data Science for Engineers |
+5 | | Dr. Girish N | |
+Effective Engineering Teaching in Practice, Fundamentals of Convective Heat Transfer, Numerical Methods: Finite difference
+approach, Mathematical Methods for Boundary Value Problems, MATLAB Programming for Numerical Computation, Matrix
+Solver, Public Speaking |
+6 | | Mrs. Nandini P | |
+Matrix analysis with applications, Advanced Engineering Mathematics,Graph theory |
+7 | | Mrs. Dhanya P | |
+Introduction to abstract and linear algebra |
+Events and Seminars Event & Seminars Details:Click here to view Publications
+Faculty members and research scholars undertake research work along with their regular teaching workload. They have
+published around 90+ Articles in Journals / Conferences. Some of the quality publications are listed here.
+Papers published in last Five years:
+International Journals | | International Conferences |
+52 | | 03 |
+Publications Details:Click here to view
+
+NAVIGATION
+? Civil Engineering
+? Computer Science and Engineering
+? Electronics and Communication Engineering
+? Electronics and Instrumentation Engineering
+? Information Science and Engineering
+? Mechanical Engineering
+? Master of Business Administration
+? MTech i VLSI Design
+? Physics Department
+? Chemistry Department
+? Maths Department
+? About JSSATEB Mahavidhyapeetha
+? Courses Offered
+? Departments
+? Library & Information Center
+? Research & Developments
+? NAAC Accreditation
+? JSSATE Community
+? JSSATE Alumni
+JSSATEB WhatsApp Desk Typically replies quickly × Select enquiry topic: Admissions Courses & Fees Placements General Start
+WhatsApp Chat
+Hello! I'm Zeno, JSSATEB's AI Assistant. ✕
+
+Zeno
+JSSATEB AI Assistant ✕ Z Hello! I'm Zeno, JSSATEB's AI Assistant. I can help you with admissions, courses, fees, placements,
+and more. Courses Placements Admissions Powered by vINe AI · JSSATEB
+                                            JSS Mahavidyapeetha
+                      JSS Academy of Technical Education
+                      Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                          www. Jssateb.ac.in
+
+                                            FACULTY PROFILE
+Department: Engineering Mathematics
+
+1.   Personal Details
+
+NAME                           Dr . C V Vinay
+DEPARTMENT                     Mathematics
+DESIGNATION                    Professor
+PHONE                          +91 9844191323,
+EMAIL ID                       vinaycv@jssateb.ac.in
+Date of Joining                20-11-1997
+(JSSATEB)
+
+
+
+
+2.   Experience
+
+Total Experience in Years      Teaching: 27 Years          Industry: Nil            Research: 12 Years
+
+
+
+3.   Qualifications
+
+COURSES           SPECIALIZATION        Year of   INSTITUTION                       UNIVERSITY
+                                        Award
+B.Sc.,            PCM                   1993      Sri Jagadguru Renukacharya        Bangalore University,
+                                                  College of Science Arts And       Karnataka
+                                                  Commerce, Bangalore,
+                                                  560009,Karnataka INDIA
+M.Sc.             Magneto               1995      Central College,560001            Bangalore University,
+                  Hydrodynamics                   Karnataka INDIA                   Karnataka
+Ph.D.             Fluid Mechanics       2005      Central College,560001            Bangalore University,
+                                                  Karnataka INDIA                   Karnataka
+Post Doc.                ---
+
+
+4.   Research & Publications
+
+Papers Published in Web of        International: 08                  National: 00
+Science indexed Journals
+Papers Published in SCOPUS        International: 07                  National: 00
+indexed Journals
+Papers Published in other         International: 03                  National: 02
+Journals
+Papers Presented in               International: 05                  National: 01
+Conferences / Symposium
+Books / Book chapters                 Name of the book:
+Published                             Publisher:
+                                      Year of Publication: Nil
+
+5.    Research Guidance
+
+PhD Guide? Give field &               Yes,                                      University:
+University                            Fluid Mechanics                           a. Visvesvaraya Technological University,
+                                                                                   Belagavi,
+
+PhDs / Projects Guided                Ph.D. Awarded: 02 (Two)                   Projects at Master’s Level: Nil
+                                      Guiding: 01 (Two)                         Projects at Bachelor’s Level: Nil
+
+
+
+6.    Grants
+
+      i. Funds Received (Projects) : Nil
+      ii. Patents: Nil
+      iii. Consultancy: Nil
+
+7.    Awards Received: Nil
+
+
+8.    Publications
+      i. International Journals
+
+Sl.      Title of the paper     Name(s) of           Name of the              Volume        WOS /      Impact       Publisher
+No.                             Author(s)            Journal                  No. Issue     Scopus /   Factor
+                                                                              No. Year      Both
+1         Comparative heat      Roopa, K. R.,        International Journal    45(1),        Scopus     3.56         Taylor and
+         transfer analysis of   Dinesh, P. A.,       of Ambient Energy,       2304714.                              Francis
+         Fe3O4/Graphene-        Yadav, S., Vinay,                             (2024)
+         water hybrid           C. V., &
+         nanofluid in           Subrahmanyam,
+         unsteady               C.
+         hydrodynamic
+         Lapwood-
+         Brinkmann
+         Forchheimer
+         medium over a
+         curved elongating
+         region.
+         An Exploratory         Dinesh, P. A.,       Journal of Mines,        12(c),2024,   Scopus     0.10         Informatics
+         Analysis of MHD        Sumithra, R.,        Metals and Fuels         225-233                               publishing ltd
+         Non-Newtonian          Vinay, C. V.,
+         Nanomaterial           Ramesh, N. L.,
+         Fluids Flow Across     Kalavathi, G. K.,
+         an Exponential         Sahana, N. J., ...
+         Elongated Sheet        & Vandana, H. V
+2         Soret and Dufour      Shilpa, B. V.,       Journal of Thermal       147(24),      Both       4.4          Springer
+         effect on              Chandrashekhar,      Analysis and             14939-
+         convection flow of     D. V., Dinesh, P.    Calorimetry,             14951.
+         Casson fluid in a      A., Vinay, C. V.,                             (2022)
+         channel.               Raghavendra, C.
+                                G., & Gireesha,
+                                B. J.
+3        The Influence of       Umadevi,       B.,   Molecular & Cellular     18(4)2021     WOS        0.34         Tech Science
+         Drag on Nonlinear      Dinesh, P. A.        Biomechanics,                                                  (USA)
+         Oscillatory  Flow
+         through
+         Concentric
+         Annulus
+4        Numerical              Shalini.M. Patil,    Industrial Lubrication   73(2), 2020   Both       1.23         Emerald
+         Approach to            Dinesh P. A          and Tribology
+          interpret the
+          attributes of
+          porous Journal
+          bearings using
+          couple-stress fluid
+5         The Analytical        Umadevi. B            Advances in Applied      Chapter       Scopus   0.14      Springer
+          study of velocity     Dinesh P. A           Mechanical               26,2020
+          slip on two phase                           Engineering
+          flow in an
+          eccentric annular
+          region
+6         Multigrid Solution    Shalini.M. Patil,     Advances and             18(10),2019   WOS      --        Mili
+          to analyze the        Dinesh P. A           Applications in
+          effect of                                   Mathematical
+          roughness for                               Sciences.
+          Modified Reynolds
+          equation
+
+7         Numerical Solution    Shalini.M. Patil,     World Applied            35(5),2017    Scopus   0.47      IDOSI
+          of Modified           Dinesh P. A           Sciences journal                                          Publications
+          Reynolds
+          Equation to study
+          the roughness
+          effects between
+          two parallel plates
+8         The Effect of         Umadevi. B            Procedia                 127,2015      WOS      0.216     Elsevier
+          Couple Stress on      Dinesh P. A           Engineering
+          Hydrodynamic
+          Rotating Flow
+9         Mass Transfer in      Umadevi. B            Molecular and            11(2), 2014   WOS      0.88      Tech Science
+          an Eccentric          Dinesh P. A           Cellular                                                  Press(USA)
+          Annular Region        and Indira Rao        Biomechanics
+          through Diffusion
+10        Numerical study of    Ramesh B K,           Mathematical             ID            Both     1.1       Hindawi
+          Surface roughness     Shalini.M. Patil      Problems in              91581,2013                       publishing
+          and Magnetic field    Dinesh P. A           Engineering                                               corporation
+          between
+          roughness and
+          porous rectangular
+          plates
+11        Frontogenesis in      Rudraiah N            International Journal    42(1),2007    WOS      1.382     Elsevier
+          Turbulent flow                              of Non Linear
+          through porous                              Mechanics
+          media using
+          nonlinear
+          Forchheimer
+          Equation
+
+
+     ii. National Journals: Nil
+
+     iii. Conferences
+
+Sl. No.     Title of the          Name(s) of        Name of the               Volume No.     WOS /     Impact          Publisher
+            paper                 Author(s)         Journal                   Issue No.      Scopus    Factor
+                                                                              Year
+1           Influence of Non-     Vishwanatha,      International             Vol 2, pp      Scopus    --              Springer
+            similar Heating       S., Vinay, C.     Conference on             325-333,                                 International
+            on Nanofluid          V., Sankar,       Recent                    (2024)
+            Buoyant               M., & Reddy,      Developments in
+            Convection in a       N. K              Mathematics (Trends
+            Tilted Porous                           in Mathematics)
+            Parallelogrammic
+            Geometry. In
+            Cham:.
+2         Mathematical       N. Rudraiah     International          XXX111, B7,     Scopus                     0.2               Copernicus
+          Model for          and             Archives of            1999
+          Frontogenesis in   Ranganna G      Photogrammetry and
+          turbulent flow                     Remote Sensing
+          through porous
+          media
+
+
+     iv. Workshops /Conferences Attended
+
+Sl. No.   Name of the workshop / Conference           Organiser                          Date
+          ATAL FDP on Data Driven Mathematics:        Jain Deemed to be                  16.12.24-21.12.24
+          Empowering Academicians for the Era of      University,Bangalore
+    1
+          Data Sciences
+
+          FDP on Probability and Statistics           Research & Publications, A2Z       13.8.24 to 17.8.24
+    2
+          Essentials for Data Science and ML          Edu Learning Hub LLP
+          Chaired a Technical session at              Canadian University, Dubai, UAE    16-17 June 2023
+          International conference on Modelling,
+    3
+          Simulations & optimization of energy
+          systems
+          Presented a research paper at               Canadian University, Dubai, UAE    16-17 June 2023
+          International conference on Modelling,
+    4
+          Simulations & optimization of energy
+          systems
+          One Week International Faculty              Department of Mathematics,         3 - 8 July, 2023.
+          Development Programme on "Mathematics       School of Science and
+    5     in Real, Applied and Computational          Humanities, Sathyabama Institute
+          Domains" organized by the, from             of Science and Technology,
+                                                      Chennai
+                                                                                                     th
+          One Week Online Faculty Development         Sri Venkateshwara College of       26-30            Sept 2022
+    6     Progamme on “Taking Research to Next        Engineering,, Bangalore
+          Level
+          Charied a session at the International      Canadian University, Dubai, UAE    24-26, August 2022
+    7     conference on Recent developments in
+          Mathematics
+                                           th
+          Presented a research paper at 4             Saint Longowal Institute of        21.12.2021 to 22.12.2021
+    8     International Conference on Frontiers in    Engineering and Technology,
+          Industrial and Applied Mathematics          Longowal, Punjab 148106
+          One week FDP on Mathematical                Ramaiah Institute of Technology,   09.08.2021 to 13.08.2021
+    9     Developments in Cryptography and Data       Bangalore 560054
+          Science
+          Two Week FDP on Research Advances In        Sathyabama Institute of Science    02.08.2021 to 14.08.2021
+    10
+          Mathematics and its Applications            and Technology, Chennai,
+          Two weeks AICTE eSIP online student         AICTE, New Delhi                   08.11.2020 to 20.11.2020
+    11
+          Induction programme
+          One week FDP on “Research Proposal          Bangalore Institute of             06.07.2020 to 11.07.2020
+    12    Writing and Opportunities in the field of   Technology, Bangalore 560004.
+          Science , Engineering and Management”
+          National Webinar on “Fluid Mechanics and    PES Institute of Technology and    24.06.2020 to 27.06.2020
+    13    its Applications in Engineering Science”    Management,
+                                                      Shivamogga,577204.
+                                                                                               th
+          Chaired a session in the National           Ambedkar Institute of              7-8 June 2019
+    14    Conference on Recent Trends in Science,     Technology, Bangalore-560056.
+          Engineering and Management
+          Numerical Methods and its Applications in   Centre for Interdisciplinary       04.07.2018
+    15
+          Research                                    Research,JSSATEB-560060.
+                                                                                              st          th
+          FDP on Advanced Engineering                 Ramaiah Institute of technology,   31 to 5 August 2017
+    16    Applications of Integral Transforms,        Bangalore-560054.
+          Wavelets and Stochastic Process
+                                                                                              th               st
+          FDP on Discrete mathematics, Modelling,     Ramaiah Institute of technology,   16 to 21 January, 2017
+    17    &Computational techniques in Science and    Bangalore-560054.
+          Engineering
+                                                                                              th                    th
+          Workshop on Accreditation Process for       JSSATE Bangalore-560060.           26         and 27               August 2016
+    18
+          Technical Institutions
+                                                                                                     th
+            Wolfarm technology conference               Wolfarm, Hotel      Le    Marvella,    18 January 2016
+   19                                                   Bangalore.
+
+                                                                                                     nd
+            National Symposium on Mathematical          Indian Institute of Technology,        22         December 2015
+   20
+            Methods and Applications                    Madras600036.
+            Workshop on Current trends in Linear        Reva Institute of Technology and       15.12.2014
+   21
+            Algebra                                     Management, Bangalore-560064.
+            Workshop on Basic Science syllabus          University B. D. T. College of         20.8.2014
+   22                                                   Engineering, Davangere,
+                                                        577044.
+            International symposium on Advances in      Department of Mathematics and          24.01.2014
+            Applied Mathematics                         Research Centre in Applied
+   23                                                   Mathematics, MES College of
+                                                        Arts,        Commerce           and
+                                                        ScienceBangalaore-560003.
+                                                                                                th
+            Workshop on Quality Enhancement of          JSSATE Bangalore-560060.               7 August 2013
+   24
+            Engineering Education through NPTEL
+                                                                                                th              th
+            Workshop on Applications of Wavelets for    JSSATE Bangalore-560060.               8 and 9 April 2013
+   25
+            Signal and Image processing in Research
+            FDP on Recent Advances in Nano              VTU-VGST       &          JSSATE       26.3.2012-30.3.2012
+   26
+            Technology                                  Bangalore-560060.
+            Workshop on Fine tuning of Engineering                                             29-03-2010
+   27
+            Mathematics syllabus                        VTU, Belagaum,
+   28       International symposium on Fluid Days       JNCASR, Bangalore 560064.              31Dec-1Jan 08
+            Winter school on Introduction to Partial    Nonlinear studies group, IISC,         19-23 December 2005
+   29
+            Differential Equations                      Bangalore 560012.
+                                                                                                           th
+            Workshop on Mathematical Neuroscience       Nonlinear studies group, IISC,         July 27 2005
+   30
+            An Introduction                             Bangalore, 560012.
+            Fourth DST-SERC School on                   DST & UGC Centre for Advanced          May2-30,2005
+   31       Mathematical Modelling of Ground water      Studies in Fluid Mechanics,
+            Quality and Pollution                       Bangalore, 560001.
+            Workshop on Modeling on Nano and            UGC – CAS in Fluid Mechanics,          March 28-29, 2003
+   32       Smart Materials                             Bangalore              University,
+                                                        Bangalore,560001.
+            UGC      South    Zone     Workshop on      UGC-CAS in Fluid Mechanics,            May 17-20, 1999
+   33       Mathematical Modeling of Environmental      Dept. of Mathematics, Bangalore
+            Pollution and Materials Science             University, Bangalore,560001.
+
+       v. Workshops / Conference (Orgainsed):
+
+Sl. No.    Name of the workshop / Conference         Organised by                             Date                   Role
+                                                     Department of Mathematics in             20-23
+           National Mathematics Week in honour
+   1                                                 association with IQAC,JSSATE,            December               Organizer
+           of Srinvasa Ramanujan
+                                                     Bangalore 560060                         2023
+           One Day Student Development
+                                                                                                th
+           Program on “Overview of automation        Department of Mathematics,               13 August
+   2                                                                                                                 Convenor
+           and Client-Server interactions using      JSSATE, Bangalore 560060                 2022,
+           REST services”
+                                                                                                th          th
+                                                                                              29 & 30
+           Two Days FDP on “Problem Solving          Department of Mathematics,
+   3                                                                                          June 2022              Convenor
+           using Python Programming                  JSSATE, Bangalore 560060
+           Invited talk on occasion of National
+   4                                                 Department of Mathematics                22.12.2021             Convenor
+           Mathematics Day
+                                                     Centre for Interdisciplinary
+           Numerical Methods and its Applications    Research& Department of
+   5                                                                                          04.07.2018             Organizer
+           in Research                               Mathematics, JSSATE, Bangalore
+                                                     560060
+     vi. Conference Attended (those sponsored by AICTE / ISTE /IETE /TEQIP or any other sponsoring body)
+
+
+Sl. No.     Name of the workshop / Conference                      Organiser                             Date
+            Recent Trends in Engineering and Material              Jaipur National university, Jaipur,   March 17-19, 2016
+     1
+            Sciences(ICEMS-2016)                                   Rajasthan, 302017.
+                                                                                                           th         th
+            Conference on Waste Management towards                 Center for Sustainable                24 and 25 January 2014
+            Sustainable development in Indian context              Technologies I I Sc and
+                                                                   Karnataka State Pollution Control
+     2
+                                                                   Board & Maharani Laxmi
+                                                                   Ammani college for Women,
+                                                                   Bangalore 560003.
+            Frontiers in Fluid mechanics                           UGC Centre for Advanced               Aug31 to Sept 2, 2009
+     3
+                                                                   Studies,Bangalore-560001.
+                                                                                                                th
+            International conference on Frontiers in fluid         DST,& Bangalore                       26-28 October 2006
+     4
+            Mechanics                                              University,Bangalore-560001.
+            Recent Trends in Fluid Mechanics                       UGC-DRS, Department of
+     5                                                             Mathematics, Gulbarga
+                                                                   University, Gulbarga, 585106.
+            The Frontiers      of   Plasma     Physics       and   DAE,DST,ICTP,Italy & National         December 9 – 14, 2002
+            Technology”                                            research Institute for Applied
+     6                                                             Mathematics and UGC – CAS in
+                                                                   Fluid Mechanics, Bangalore
+                                                                   University, ,Bangalore-560001.
+              th
+            45 Congress of Indian Society Theoretical and          ISTAM, Shivakashi ,                   December 26-29, 2000.
+     7
+            Applied Mechanics,                                     Tamilnadu,626123
+              th
+            44 Congress of Indian Society Theoretical and          ISTAM, REC, Warangal,506004.          December 22-25, 1999.
+     8
+            Applied Mechanics
+
+9.   Details of NPTEL / COURSERA courses completed
+
+Sl. No.   Name of the subject              Organised by                     Date of completion / Award               Grade / Marks
+1         Matrix Analysis with             Indian Institute of              22.10.2021                               68%
+          Applications                     Technology, Roorkee
+2         Multivariable Calculus           Indian Institute of              15.06.2020                               98%
+                                           Technology, Roorkee
+3         Laplace Transforms               Indian Institute of              28.10.2020                               85%
+                                           Technology, Madras
+
+
+10. Membership of Professional Bodies:
+
+     1.   Life Membership in Indian Society for Technical Education ( MISTE): LM 47363
+
+
+11. Any other information you will like to share about your professional experience
+
+Dr C V Vinay
+Professor
+JSS Academy of Technical Education
+Bangalore 560060
+                                              JSSMahavidyapeetha
+                                      JSSAcademy
+                                  ofTechnicalEducation
+                             Dr.Vishnuvardhan Road, Srinivasapura post
+                                Bangalore560060 www.Jssateb.ac.in
+
+                                                 FACULTYPROFILE
+Department: Engineering Mathematics
+
+1.   PersonalDetails
+
+NAME                            Dr. K M NAGARAJA
+DEPARTMENT                      Engineering Mathematics
+DESIGNATION                     Associate Professor
+PHONE                           +91 9632671972, +919972012116
+EMAIL ID                        kmnagaraja@jssateb.ac.in
+Date of Joining (JSSATEB)       03-01-2012
+
+
+2.   Experience
+
+TotalExperienceinYears        Teaching:24Years                 Industry:Nil            Research:16Years
+
+
+3.   Qualifications
+
+                                       Year of
+COURSES        SPECIALIZATION                     INSTITUTION                          UNIVERSITY
+                                       Award
+                                                  Government Science college,          Bangalore University, Bangalore
+B.Sc.,         PCM                     1994
+                                                  Bangalore                            Karnataka
+                                                  Central college,                     Bangalore University, Bangalore
+M.Sc.          Mathematics             1997
+                                                  Bangalore                            Karnataka
+                                                                                       Visvesvaraya Technological
+                                                  Acharya Institute of Technology,
+Ph.D.          Analysis                2011                                            University,
+                                                  Bangalore
+                                                                                       Belguam, Karnataka
+
+
+4.   Research&Publications(Total 71)
+
+Papers Published in Web of       International:17                        National:0
+Science indexed Journals
+Papers Published in SCOPUS       International:24                        National:0
+indexed Journals
+Papers Published in other        International:36                        National:04
+Journals
+Papers Presented in              International:08                        National:06
+Conferences / Symposium
+Books / Book chapters            Name of the book: Engineering Mathematics-III
+Published                        Publisher:           Skyward Publishers
+                                 Year of Publication: 2017
+                                 Name of the book: Engineering Mathematics-IV
+                                 Publisher:           Skyward Publishers
+                                 Year of Publication: 2017
+5.   ResearchGuidance
+
+                                     Yes,                                 University:
+                                     Analysis, Number theory and          a. Visvesvaraya Technological University,
+                                     Graph theory                             Belagavi,
+                                                                          b. Bharathiar University, Coimbatore
+Ph D Guided                          Ph.D. Awarded: 10 (Eight)            Projects at Master’s Level: …
+                                     Guiding: 05 (Three)                  Projects at Bachelor’s Level:…
+
+
+
+
+6.   Grants
+
+     i. Funds Received (Projects): Nil
+     ii. Patents: Nil
+     iii. Consultancy: Nil
+
+7.   AwardsReceived
+
+Awards                          The 25th Business School Affaire & Dewang Mehta National Education Awards - Regional Round
+“Best Professor in              is scheduled on 20th September 2017, Vivanta by Taj, Yeshwantpur, Bangalore.
+Mathematics”
+
+8.   Publications
+     i. InternationalJournals
+
+     1. Lakshmi Janardhan R C, K M Nagaraja, Harish A and Sampathkumar R,(2024). Generalization of Contra
+         Harmonic Mean and Their Properties, Foundry Journal, 27(12), pp.124-132.
+     2. E. Dhanalakshmi, G. Narasimhan, K. M. Nagaraja, R. Sampath Kumar,(2023) Schur convexity of complementary
+         geometric mean, Journal of Propulsion Technology, 44(2), pp.1327-1338.
+     3. CHINNI KRISHNA. R, K.M. NAGARAJA, SAMPATHKUMAR. R. and P. SIVA KOTA REDDY, (2023). The Ky Fan
+         type inequalities for the means whose arguments lying on linear and curved path, Eur. Chem. Bull. 12(10), pp.
+         2338-2347
+     4. Reddy, P. Siva Kota ; Nagaraja, KM, Sridevi, K; (2023). Inequalities among means of two positive arguments in
+         index (conjugate index) sets, Proceedings of the Jangjeon Mathematical Society, 26(2), pp. 169–174.
+     5. Nagaraja, K.M, Sampathkumar, R., Chethankumar, G.D., Dhanya, P. (2023). Schur convexities of ratio of one
+         parameter power exponential mean and its invariant, Proceedings of the Jangjeon Mathematical Society, 26(2),
+         pp. 161–168.
+     6. Nagaraja, K M, Sampathkumar, R., &Venkataramana, B. S. (2021). Properties of Power Exponential Mean And
+         Its Invariant Mean, International Journal of Science, Technology, Engineering and Management, 3(2), pp.19-24.
+     7. Sridevi, K, Nagaraja, K M and P. Siva Kota Reddy, (2021). Relative Study on Means in Linear Path and Two
+         Positive Arguments in a Curved Path, Italian Journal of Pure and Applied Mathematics, 46(2), pp. 696-705,
+         IF:0.46, WOS.
+     8. Reddy, P. S. K., Nagaraja, K. M., & Kumar, R. S. (2021). α-Centroidal Means and its Applications to Graph
+         Labeling. Palestine Journal of Mathematics, 10(2), pp. 704–709, IF:0.04, Scopus.
+     9. Nagaraja, K. M., & Reddy, P. (2021). A Note on D'Ocagne's Identity on Generalized Fibonacci and Lucas
+         numbers, Palestine Journal of Mathematics, 10(2), pp. 751-755, IF:0.04, Scopus.
+     10. Kumar, R. S., Nagaraja, K., Hejib, A. M., &Venkataramana, B. (2021). Schur Convexity of Complementary
+         Means with Respect to Centroidal Mean, Advances and Applications in Mathematical Sciences, 20 (7), pp. 1209-
+         1224, WOS.
+     11. Hejib, A. M., Nagaraja, K., Sampathkumar, R., &Venkataramana, B. (2021). Inequalities Among Complementary
+         Means of Heron Mean and Classical Means, Advances and Applications in Mathematical Sciences, 20 (7),
+         pp.1249-1258, WOS.
+     12. Venkataramana, B., Nagaraja, K., Sampathkumar, R., &Hejib, A. M. (2021). The properties of one parameter
+         power exponential mean and its invariants, Advances and Applications in Mathematical Sciences, 20 (7),
+         pp.1197-1208, WOS.
+     13. Venkataramana, B., Nagaraja, K., Sampathkumar, R., & Harish, A. M. (2021). The Ky Fan Type Inequalities for
+         Power Exponential Mean and Its Invariant, GIS SCIENCE JOURNAL, 8 (1), pp.106-115, IF:1.89, Scopus.
+     14. Nagaraja, K. M., Hejib, A. M., &Venkataramana, B. S. (2021). Complementary of Classical Means with Respect
+         to Heron Mean and Their Schur Convexities. Proceedings on Engineering, 3(2), 231-238.
+     15. Nagaraja, K. M., Ramachandraiah, S., &Siddappa, V. B. (2021). Power Exponential Mean Labeling of
+         Graphs. Montes Taurus Journal of Pure and Applied Mathematics, 3(2), 70-79.
+     16. Nagaraja, K. M., Araci, S., Lokesha, V., Sampathkumar, R., &Vimala, T. (2020). Inequalities for the arguments
+         lying on linear and curved path. Honam Mathematical Journal, 42(4), pp. 747-755, IF:1.879, WOS.
+17. Nagaraja, K. M., & Dhanya, P. (2020). Identities on generalized Fibonacci and Lucas numbers. Notes on number
+    theory and discrete mathematics, 26 (3), pp.189—202, WOS.
+18. Kumar, R. S Nagaraja, K M, NarasimhanG and AmbikaM Hajib. (2020). Centroidal mean labelling of graphs-II,
+    Proceedings of the Jangjeon Mathematical Society, 23 (2), pp.193-208 IF: 0.21, Scopus.
+19. Sridevi, K, Nagaraja, K M, P. Siva Kota Reddy, (2020). Note on Different kinds of Schur convexities of Heinz type
+    mean, Proceedings of the Jangjeon Mathematical Society, 23 (4), pp. 479-484, IF: 0.21, Scopus.
+20. Nagaraja K M and Chethankumar G D, (2020). A Short Note On Logarithmic Convexity of Stolarsky’s Mean Type
+    Function, International Journal of Mathematical Archive, 11(3), pp.17-19.
+21. Vimala T, Nagaraja K M and Sampath Kumar R, (2019). A Harmonic and Heron Mean Inequalities for Arguments
+    in Different Intervals, International Journal of Mathematical Archive, 10(7), pp.47-52.
+22. Sampath Kumar R and Nagaraja K. M, (2019). Centroidal Mean Labeling of Graphs, International Journal of
+    Research in Advent Technology, 7(1), pp.183-189.
+23. Kumar, R. S., Narasimhan, G., and Nagaraja, K. M., R. N. (2018). New family of Heinz type means. International
+    Journal of Pure and Applied Mathematics, 118(18), 3427-3433. IF: 0.253, Scopus
+24. Narasimhan, G., Nagaraja, K. M., Kumar, R. S., &Murali, K. (2018, December). Establishment of a new inequality
+    using extended Heinz type mean. In Journal of Physics: Conference Series (Vol. 1139, No. 1, p. 012034). IOP
+    Publishing. Scopus.
+25. Manjunatha H and K M Nagaraja, (2018). Short Note on Continuous Fourier series, Int. Journal of Engineering
+    Research and Application, 8(2), pp.19-23.
+26. Sampath Kumar R, Narasimhan G AND K M Nagaraja, (2017). Heron mean labeling of graphs, International
+    Journal of Recent Scientific Research, 8(9), pp. 19808-19811.
+27. Nagaraja, K. M., &Vimala, T. (2017). Convexity and Concavity of Means. International Journal of Research-
+    GRANTHAALAYAH, 5(4RAST), 92-97.
+28. Manjunatha H and K M Nagaraja, (2017). A study of Fourier transform pair: frequency and time domain,
+    International Journal of Advanced in Management, Technology and Engineering Sciences, 7(12), pp167-180.
+29. Nagaraja, K. M., Murali, K., &Janardhana, R. L. (2017). Improvement of Harmonic and Contra Harmonic Mean
+    Inequality Chain. International Journal of Pure and Applied Mathematics, 114(4), 771-776. Scopus.
+30. Lakshmi Janardhana R C K M NagarajamSampath Kumar R, and Murali K, (2017). Schur convexities and
+    concavities of Generalized Heron Means, International Journal of Pure and Applied Mathematics, 117(13),
+    pp.69-79. Scopus.
+31. Janardhana, R. L., Nagaraja, K. M., &Murali, K. (2017). Convexity of Power Type Heron Mean with Respect to
+    Power Mean. International Journal of Pure and Applied Mathematics, 117(11), 155-163. Scopus.
+32. Nagaraja K M, Sampath Kumar R and P. S. K.Reddy, (2017). Convexity of Stolarsky’s mean with respect to well-
+    known Greek means, International Journal of Pure and Applied Mathematics, 117(12), pp.401-407. Scopus.
+33. Sampath Kumar R, Satish Kumar. T, K M Nagaraja and Geetha G, (2017). Application of Different Filters for
+    Noise Removal in Digital Images, Journal of Advanced Research in Dynamical and Control Systems, 9(S12),
+    pp2355-2366. Scopus.
+34. Kumar, R. S., &Nagaraja, K. M. (2017). The convexities of invariant contra harmonic mean with respect to
+    geometric mean. International Journal of Pure and Applied Mathematics, 116(22), 407-412. Scopus.
+35. Janardhana, R. C. L., Nagaraja, K. M., &Lokesha, V. (2017). Schur-Geometric Convexity of Stolarsky's Extended
+    Mean Values. International Journal of Pure and Applied Mathematics, 114(1), 77-90. Scopus.
+36. Sreenivasa Reddy Perla, K M Nagaraja, Padmanabhan S and PadmanavaSamanta, (2016). Schur Convexity
+    Condition for Novel Ratio of Difference of Means, International Journal of Scientific and Innovative Mathematical
+    Research, 4(4), pp.13-18.
+37. K. M. Nagaraja, K. Sridevi, and P. Siva Kota Reddy, (2016). Convexity of one Mean with Respect to another
+    Mean, Bulletin of The International Mathematical Virtual Institute vol. 6, pp.241-249.
+38. K. Murali, and K. M. Nagaraja, (2016). Schur Convexity of Stolarsky’s Extended Mean Values, Journal of
+    Mathematical Inequalities, JMI-10-59,10(3), pp.725–735.
+39. Sandeep Kumar, V. Lokesha, U.K. Misra and K.M. Nagaraja, (2015). Power Type-Centroidal Mean and Its Dual,
+    Gen. Math. Notes, Vol. 25(1), pp.33-42
+40. P. Siva Kota Reddy, K.M. Nagaraja and V.M. Siddalingaswamy, (2015). Edge Ck Signed Graphs, International
+    Journal of Pure and Applied Mathematics, 98(2), pp.231-238
+41. V. Lokesha, B. Naveen Kumar, K. M. Nagaraja and S. Padmanabhan,(2014). Schur Geometric Convexity for
+    Ratio of Difference of Means, Journal of Scientific Research & Reports, 3(9), pp.1211-1219, Article no. JSRR.
+    (2014).9.008, Science domain international.
+42. P. Siva Kota Reddy, K. M. Nagaraja and M. C. Geetha, (2014). The Line n sigraph of a Symmetric n sigraph-V,
+    Kyungpook Mathematical Journal, 54(1), pp.95-101.
+43. K. M. Nagaraja, P. Siva Kota Reddy and K. Sridevi, (2014). Different Kinds of Schur Convexities of Power Type
+    Alpha-Centroidal Mean, Advances and Applications in Mathematical Sciences, Vol. 13(2), pp.91-109.
+44. K. M. Nagaraja , K. Murali and V. Lokesha, (2014). Schur convexity and concavity of Gnan mean, Proc. Jangjeon
+    Math. 17(3), pp.355-367.
+45. K. M. Nagaraja and R. Sampathkumar, (2014). Schur convexities of r th oscillatory mean and its dual, Proc.
+    Jangjeon Math. 17(3), pp. 383-392.
+46. Murali K and K. M. Nagaraja, (2014). Relative Convexity and Concavity Among Well Known Means, International
+    Journal of Engineering Mathematics and Computer 3: 11, pp.1 – 11.
+47. P. Siva Kota Reddy, K.M. Nagaraja and V.M. Siddalingaswamy, (2014). The Edge C k Graph of a Graph,
+    Vladikavkaz Mathematical Journal, 16(4), pp.61-64.
+48. K. M. Nagaraja and Sudhirkumarsahu, (2013). Schur Geometric Convexity of Gnan Mean for Two Variables,
+    Journal of the International Mathematical Virtual Institute, Issn: 1840-4359 Vol. 3, pp. 39-59.
+49. K. M. Nagaraja, P. S. K. Reddy and K. Sridevi, (2013). Schur Harmonic Convexity of Gnan Mean for Two
+    Variables, Journal of the International Mathematical Virtual Institute, Issn : 1840-4359 Vol. 3, pp.61-80.
+50. K. M. Nagaraja, P. S. K. Reddy and Naveen kumar.B, (2013). Refinement of Inequality Involving Ratio of Means
+    for Four Positive Arguments, Bulletin of International Mathematical Virtual Institute, Issn: 1840-4367 Vol. 3, pp.
+    135-138.
+51. K. M. Nagaraja, P. S. K. Reddy and Sudhirkumarsahu, (2013). Generalization of alpha-Centroidal Mean and its
+    Dual,Iranian Journal of Mathematical Sciences and Informatics, 8(2), pp 39-47.
+52. K. M. Nagaraja and Sudhirkumarsahu, (2013). Schur Harmonic Convexity of Stolarsky extended mean values,
+    Scientia Magna, 9(2), pp. 22-34.
+53. K.M. Nagaraja and P.S.K. Reddy, (2012). Double inequalities on means via quadrature formula, Notes on
+    Number Theory and Discrete Mathematics,18(1), pp.22-28.
+54. K. M. Nagaraja and P.S.K.Reddy, (2012). alpha-Centroidal mean and its dual, Proceedings of the Jangjeon
+    Math. Soc., 15(2) pp. 163-170.
+55. 22. K. M. Nagaraja, P.S.K.Reddy and Sudhirkumarsahu, (2012). Stolarsky's extended family type mean values,
+    Bull. of Pure & Appl. Math. 6(2), pp. 255-264.
+56. P.Sivakotareddy, K.M. Nagaraja and M.C.Geetha, (2012). The Line n-Sigraph of a Symmetric n-Sigraph-IV,
+    International Journal of Mathematical Combinatorics, Vol. 1, pp. 106-112.
+57. K. M. Nagaraja and P. S. K. Reddy,(2012). A Note on power mean and generalized contra-harmonic mean,
+    Scientia Magna, 8(3), pp. 60-62.
+58. V. Lokesha, S. Padmanabhan, K. M. Nagaraja and Zhi-Hua Zhang, (2011). Gnan mean and dual for n variables,
+    International Journal of pure and applied mathematics, 72(1), pp. 1-10, Bulgaria.
+59. Naveen Kumar B, Sandeep Kumar, V. Lokesha and K. M. Nagaraja, (2011). Ratio of difference of means and its
+    convexity, International e Journal of Mathematics and Engineering, 2(2), pp. 932-936.       ISSN: 0976-1411.
+60. K.M. Nagaraja and P.S.K. Reddy, (2011). Logarithmic convexity and concavity of some Double
+    sequences,Scientia Magna, 7(2), pp. 78-81.
+61. V. Lokesh, K. M. Nagaraja, Naveen Kumar. B and sandeepkumar, (2011). Solution to an open problem by Rooin,
+    Notes on Number theory and discrete mathematics, Bulgaria, 17(4), pp. 33–36. ISSN 1310-5132.
+62. V. Lokesh, K.M. Nagaraja, Naveen Kumar. B and Y-.D.Wu,(2011). Shur convexity of Gnan mean for positive
+    arguments, Notes on Number theory and discrete mathematics, Bulgaria, 17 (4), pp. 37–41, ISSN 1310-5132.
+63. K. M. Nagaraja, V. Lokesha, Zhen-gang Xiao and Zhi-Hua Zhang, (2010). The Generalized Weighted
+    Elementary Symmetric Mean, Ultra Scientist Vol. 22(2) M, pp.651-657. ISSN: 0970-9150.
+64. V. Lokesha, K. M. Nagaraja, S. Padmanabhan and Naveen Kumar. B, (2010). Oscillatory type mean in Greek
+    means, Int. e-Journal of Engg. Maths. Theory and Applications, Vol.9, pp, 18-26, (Egypt). ISSN: 1687-6156.
+65. V. Lokesha, Naveen Kumar B, K. M. Nagaraja, AbdelmejidBayad and M. Saraj, (2010). New Means and its
+    Properties,Proc. of Jangjeon Mathematical Society, 14(3), pp. 243-254.
+66. V. Lokesha, K. M. Nagaraja, Naveen Kumar. B and S. Padmanabhan, (2010). Extension of Homogeneous
+    Function,Tamsui Oxford Journal of Mathematical Sciences, 26(4), pp. 443-450, Taiwan.
+67. V. Lokesha, Padmanabhan. S, K. M. Nagaraja and Y. Simsek, (2009). Relation between Greek Means and
+    Various means, General Mathematics, 17(3), pp. 3-13, (Romania). ISSN: 1221-5023.
+68. V. Lokesha, K. M. Nagaraja and Y. Simsek, (2009). New Inequalities on the homogeneous functions, J. Indone.
+    Math. Soc., 15(1), pp. 49-59, (Indonesia). ISSN: 0854-1388.
+69. K. M. Nagaraja, V. Lokesha and S. Padmanabhan, (2008). A Simple Proof on Strengthening and Extension of
+    Inequalities, Advanced Studies in Contemporary Mathematics, 17(1), pp. 97- 103, (South Korea). ISSN: 1229-
+    3067.
+70. V. Lokesha, Zhi-Hua Zhang and K. M. Nagaraja, Gnan mean for two variables, (2008). Far East Journal of
+    Applied Mathematics, 31(2), pp. 263 - 272. ISSN: 0972-0960.
+71. V. Lokesha and K. M. Nagaraja, Relation between series and important means, (2007). Advances in Theoretical
+    and Applied Mathematics, 2(1), pp. 31-36. ISSN: 0973-4554.
+72. K. M. Nagaraja, Zhi-Hua Zhang V. Lokesha and Zhen-Gang Xiao, (2007). Generalizations of the weighted Heron
+    mean in n variables, The Aligarh Bulletin of Mathematics, 26(1), pp. 21-27. ISSN: 0304-9787.
+73. Zhen-gang Xiao, V. Lokesha, K. M. Nagaraja and Zhi-Hua Zhang, (2007). A Class of New three parameter
+    generalized weighted means, Int. J. Appl. Math. Stat., 11(7), pp. 193-202. ISSN: 0973-2377.
+74. V. Lokesha, Zhi-Hua Zhang and K. M. Nagaraja, (2006).                   rth Oscillatory mean for several positive
+    arguments, Ultra Scientist, Vol. 18(3) M, pp. 519-522. ISSN: 0970-9150.
+75. Zhi-Hua Zhang, V. Lokesha, K. M. Nagaraja and Zhen-Gang Xiao, (2006). Two parameter generalized weighted
+    functional mean, Journal of Inequalities in pure and applied Mathematics, RGMIA, 9(1) Article 13, Australia.
+
+a. Workshops/Conferences Attended
+Sl. No.    Name of the workshop / Conference               Organiser                                         Date
+   1      2nd International conference on                  SJC Institute of Technology,                      18-19 Sept-24
+                                                           Chikkaballapur
+          emerging trends in engineering and
+          applied sciences 2024.
+  2        1st International E-Conference on Engineering    MAA SHAKUMBARI TRUST, E -310, Sector             28th June 2020
+           Science-Technology and Management                Beta-I, Greater Noida, India
+  3        One day National webinar on “Advances in         Govt. college Daman, Dept. of Maths,        UT   29th June 2020
+           Graph Theory”                                    Administration of DNH & DD.
+  4        Laplace transform and its Applications           Malla Reddy Institute of Technology and          22nd June 2020
+                                                            science, Secunderabad, India
+  5        National webinar on Differential equations and   Malla Reddy Institute of Technology and          28th June 2020
+           Applications                                     science, Secunderabad, India
+           National level e-quiz on “Abstract algebra”      Senthikumara Nadar college, Tamilnadu,           20th June 2020
+  6                                                         India
+  7        One day webinar on “ how to create course and Hindu college, Guntur, India                        14th June 2020
+           course activities in open source online
+           learning”
+           One day webinar on “ Maple software for          Jagadguru Tontadarya College, Gadag, ,           5th June 2020
+  8        beginners: A Mathematical tool”                  India
+  9        One week FDP on “ Recent advances in             Dept. of Basic Sciences, GCE Ramanagara,         15th to 19th June
+           Material science and Mathematical                Karnataka, India                                 2020
+           applications”
+  10       Online-quiz on “Applied Mathematics”             Dept. of Maths, MSAJCE, Chennai, , India         26th June 2020
+  11       Medha webinar series on “ Domination in          Devaswam Board College, Kerala, India            23rd May 2020
+           Graph Theory and Applications”
+  12       Faculty Development workshop on “ e-             HR college of commerce & economics in            20th May 2020
+           learning”                                        collaboration with EdFly.
+  13       One day webinar on “Life and contributions of    Dept. of Maths, St. Xavier college foe woman,    12th May 2020
+           Maryam Mirzakhani”                               Aluva.
+  14       Five day FDP on “Applications of Mathematics     KPR Inst. Of Engg. And Tech., Coimbatore,        27th to 31st July
+           in Engineering”                                  India                                            2020
+  15       National level online learning cum e-quiz on     Institute of distance education, Uni. of         30th July 2020
+           “Today’s tools for tomorrow’s teaching”          Madras, Chennai, India
+  16       Two days national webinar on “Mathematical       RMK college of E & T, Chennai, India             27th to 28th July
+           modelling and applications”                                                                       2020
+  17       Online webinar on “Applications of Probability   AMC college of Engg., Bangalore, Karnataka,      11th July 2020,
+           and Statistics in Speech Recognition”            India
+  18       National level workshop on “Pythan for           Govt. First Grade college Kolar, Karnataka,      27th June 2020
+           beginners”                                       India
+  19       International conference on number theory and Dept. of studies in Mathematics, University of      27th to 29th June
+           graph theory                                     Mysore, Karnataka, India                         2019
+  20       2nd International conference on Global           Acharya institute of graduate studies            25th to 26th , June
+           advancement of Mathematics-2019                  Bengaluru central university, Karnataka, India   2019
+  21       Two-Day workshop on- applied Mathematics         Depts. of Mathematics and ECE, RNSIT,            25th to 26th July
+           using MATLAB                                     Bengaluru, Karnataka, India.                     2019
+  22       Accreditation Process for Technical Institutions JSSATE, Bengaluru, Karnataka, India.             26th -27th August
+                                                                                                             2016
+  23       29th International Conference of JANGJEON       Dept. Of Mathematics, Pondicherry                 08th to10th , August
+           Mathematical Society                            University, Puducherry, India                     2016
+  24       International Conference on Emerging Trends     Vijayanagara Sri Krishna Devaraya                 25th to 26th July
+           in Mathematical Sciences,                       University, Bellary, Karnataka, India.            2014.
+  25       26th International Conference of JANGJEON       Acharya Institutes Campus,          Bengaluru,    01 to 04, August
+           Mathematical Society                            Karnataka, India.                                 2013,
+  26       National Conference for Analysis &              Reva IT, Bengaluru, Karnataka, India.             22nd to 23rd ,
+           applications of Mathematics.                                                                      Febraury 2013
+           Three days FDP on MATLAB tools for              JSS    Academy          of Technical              4th to 6th February
+  27       Research with hands on experience               Education, Bengaluru, Karnataka, India.           2013
+  28       40th Annual Conference of Orissa Mathematical   Sambalpur University, Odisha, India.              29th to 30th
+           Society and National Conference on Fourier                                                        December,2012
+           Analysis and
+           Differential Equations”
+  29       One day National Seminar on recent trends       RNSIT, Bengaluru, Karnataka, India.               22nd
+           and challenges in applied mathematics                                                             December 2012
+           One Day seminar programme on Trend’s and        JSS Technical Institution Campus, Mauritius       7th May 2012
+  30       Opportunities in the Engineering sector
+  31       Faculty Development Program on “Recent          Department of chemistry, JSS Academy of           26th to 30th March,
+           advances in applied chemistry and nano          Technical Education, Bengaluru, Karnataka,        2012
+           technology” during                              India.
+  32       Volunteering as a judge to the “First Lego      JSSATE, Bengaluru, Karnataka, India.              21st January 2012
+           League India” Bengaluru Edition
+     33       One Day Workshop on Interdisciplinary            SJCE, JSS Technical Institution Campus,         14th January 2012
+              Collaborative Research                           Mysore, Karnataka, India.
+     34       Mission10X conclave 2011                         Dayananda sagar college of Engg Bengaluru,      19th August 2011
+                                                               Karnataka, India.
+              National Conference on Applied and               RNSIT, Bengaluru, Karnataka, India.             28th to 30th July
+     35       Engineering Mathematics                                                                          2011.
+              Faculty Development Program on “Advances in      Department of Mathematics, NIT Calicut,         30th May to 3rd
+     36       Numerical and Statistical Techniques for         Kerala, India.                                  June 2011
+              Engineers (ANSTE)”
+     37       Faculty Empowerment Program conducted by         Krishna Institute of Technology, Bengaluru,     25th to 29th July
+              Wipro                                            Karnataka, India.                               2011
+              One day international workshop on Engg           SJCIT, Chick Ballapur, Karnataka, India.        17th August 2009.
+     38       mathematics and its applications
+     39       Two-Day workshop on Research methodology         MSRIT, Bengaluru, Karnataka, India.             28th to 29th , May
+                                                                                                               2009
+     40       52nd International conference of ISTAM-          BNMIT, Bengaluru, Karnataka, India.             14th to17th
+              kharagpur                                                                                        December 2007
+     41       10th ISTE state level annual convention and 2-   AcIT, Bengaluru, Karnataka, India.              23rd to 24th
+              Day national seminar                                                                             November 2007
+     42       19th International conference of Jangjeon        Central college, Bengaluru       university,    22nd to 24th
+              Mathematical society,                            Bengaluru, Karnataka, India.                    February 2007
+     43       One Day Symposium on “Applied Mathematics        BNMIT, Bengaluru, Karnataka, India.             16th , December
+              in Engineering Technologies                                                                      2006
+              One Day Workshop on “Scheme of Teaching          AMC College of Engg. Bengaluru, Karnataka,      12th September
+     44       of Discrete Mathematical Structures              India.                                          2004
+     45       One Day Workshop on “Scheme of Teaching          SJCE, JSS Technical Institution Campus,         12th January 2003
+              and Finalization of Syllabus in Engg.            Mysore, Karnataka, India.
+              Mathematics–IV”
+
+         b. Workshops/Conference(Orgainsed)
+
+Sl. No.       Name of the workshop / Conference        Organised by                                  Date      Role
+   1          Capacity Building for Faculty of         Dept. of Mathematics, JSSATEB                 29-31     Convenor
+              Mathematics                                                                            July 2024
+              Numerical methods and its applications   Centre for inter-desciplinary research        04th July Co-ordinator
+     2
+              in research                              with dept. of mathematics JSSATEB.            2018
+
+         i. Conference Attended (those sponsored by AICTE / ISTE /IETE /TEQIP or any other sponsoring body)
+
+Sl. No.       Name of the workshop / Conference                 Organiser                                       Date
+              New Model Curriculum for first year BE-CBCS       BIT, Bengaluru, Karnataka, India.               07th May 2018
+     1        detailed syllabus, 2018-19, National workshop,
+              MHRD Government of India
+              KSTA National conference on “Impact of            Vijayanagara Sri Krishna Devaraya               8th to 10th , March
+     2        Science and Technology on Society and             University, Bellary, Karnataka, India.          2017
+              Economy”
+              UGC sponsored National Conference on              KLE Society’s Gudleppa Hallikeri College        30th to 31st,
+     3        APPLIED MATHEMATICS: Numerical analysis,          Haveri – 581 110, Karnataka, India.             January 2015
+              Algebra and Computational Mathematics”
+              DST sponsored Inter National conference on        Berhampur University, Berhampur, Odisha,        20th to 21st July
+     4
+              “Analysis and Applications                        India.                                          2012
+                                                                Berhampur University, Berhampur, Odisha,        22nd to 23rd
+     5        DST sponsored National conference
+                                                                India.                                          December 2010
+
+9.    Details of NPTEL / COURSERA courses completed
+
+Sl. No.       Nameofthesubject                    Organisedby                                    Dateofcompletion/    Grade/Marks
+                                                                                                 Award
+              Advanced Linear Models for          Johns Hopkins University                       13-10-2021           85.46%
+     1
+              Data Science 2: Statistical
+              Linear Models
+              Matrix Algebra for                  The Hong Kong University of Science and        07-10-2020           100%
+     2
+              Engineers                           Technology
+     3        Matrix Methods                      University of Minnesota                        30-09-2020           93.5%
+
+              Fibonacci Numbers and               The Hong Kong University of Science and        31-08-2020           80%
+     4
+              the Golden Ratio                    Technology
+              Matrix Algebra for                  The Hong Kong University of Science and        07-10-2020           100%
+     5
+              Engineers                           Technology
+10. Membership of Professional Bodies:
+
+     1.    Life Membership in Indian Society for Technical Education ( MISTE)                                                     1.
+     2.   Life Member RGMIA, Victoria University, AUSTRALIA                                                                       2.
+     3.   International Association of Engineers IAENG (No: 116406                                                                3.
+     4.   Member of universal set of Mathematics                                                                                  4.
+11. Any other information you will like to share about your professional experience
+
+1. Invited as a session chair for the 2nd International conference on emerging trends in engineering and
+   applied sciences 2024, held on 18-19 at Sept-24, SJC Institute of Technology, Chikkaballapur.
+2. Delivered a invited Talk on the topic “ Mathematics Foundations: Their Impact on Research and Advanced
+   Learning” on 4th Dec 2024, at Dept. of Mathematics, GFGCASC, Sira, Tumkur.
+3. Delivered a invited Talk in the workshop “Data Analytics” from 25th to 26th March-2024, conducted by the
+   Department of Mechanical Engg, JSSTEB-60
+4.   Delivered a Guest Lecture on “Latex software and its usage” at Govt first grade college, Karror on 18-09-2014.
+5.   Delivered special lecture entitled “Mathematical Means” at DVS college of Arts and Science, Shimoga, India, on 29th March-
+     2014.
+
+                                                              Guided
+                                      Contributions to the Theory and Development of     Ph.D-CB-          Bharathiar
+     1      Murali K                                                                                                      2017
+                                      Mathematical means and Inequalities                DEC2012-0353      University
+                                      An Elucidative Analysis On Mathematical Means
+     2      K Sridevi                                                                    1AY12PGN01          VTU          2017
+                                      And Inequalities
+     3      Siddalingaswamy V M       Contributions to the Theory of Signed Graphs       1AY12PGN06          VTU          2017
+
+                                                                                         Ph.D.-CB-         Bharathiar
+     4      Sampath Kumar R           Mathematical means and their convexities                                            2019
+                                                                                         DEC2014 - 0101    University
+                                                                                         Ph.D.-CB-         Bharathiar
+     5      Lakshmi Janardan R C      A Study on convexities of Mathematical means                                        2019
+                                                                                         DEC2013 - 0339    University
+                                      An elucidative Investigation on Frontier of
+     6      Narasimhan G                                                                 IJS15PGJ01          VTU          2019
+                                      Mathematical means
+                                      A study on Fourier transform of continuous
+     7                                                                                   IJS15PGJ02          VTU          2019
+            Manjunatha H              functions
+                                      Contribution to the theory of mathematical
+     8      VimalaT                                                                      1JS13PGJ01          VTU          2020
+                                      means and its inequalities
+                                      Studies on power exponential mean inseveral
+     9      Venkataramana. B S                                                           IJS15PGJ05          VTU          2021
+                                      variables and its applications
+                                      Theoretical studies and developmentof
+     10     Ambika M Hejib                                                               1JS17PGA01          VTU          2022
+                                      convexities and Mathematical means
+                                    Studies On A Class Of Power Mean And Its
+     11     Chethankumar G D        Applications                                         1JS18PMA01          VTU          2023
+
+
+                                                              Guiding
+                                      Studies on Generalised Fibonacci
+     1     Dhanya P                   and Lucas Number and Their                December 2021    1JS20PMA01      Registered
+                                      Applications
+                                      Studies on Complementary
+     2     Harish A                                                             December 2021    1JS20PMA02      Registered
+                                      and Invariant Centroidal Mean and
+                                      Applications
+           Sridhar G
+                                    Optimal control studies of ecological
+     3                                                                          12-08-2022       1JS21PMA03      Registered
+                                    models using differential equations
+     4    Nagesh shyanubhag
+                                    Studies on some aspects of alignment
+                                    chart functional mean and its               12-08-2022       1JS21PMA02      Registered
+          154491
+                                    Applications
+
+
+
+
+Dr. K M Nagaraja
+Associate Professor & Head
+Department of Mathematics
+JSS Academy of Technical Education
+Bangalore 560060
+                                              JSS Mahavidyapeetha
+                        JSS Academy of Technical Education
+                       Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                           www. Jssateb.ac.in
+
+
+                                              FACULTY PROFILE
+Department: Engineering Mathematics
+
+1.   Personal Details
+
+NAME                             Dr. Shalini M. Patil
+DEPARTMENT                       Mathematics
+DESIGNATION                       Assistant Professor
+PHONE                            +91 9980516516
+EMAIL ID                         shalinimpatil@jssateb.ac.in
+Date of Joining                  10-10-2005
+(JSSATEB)
+
+
+
+
+2.   Experience
+
+Total Experience in Years        Teaching: 25 Years               Industry: Nil             Research: 13 Years
+
+
+
+3.   Qualifications
+
+COURSES               SPECIALIZATION      Year of       INSTITUTION                         UNIVERSITY
+                                          Award
+B.Sc.,                PCM                 1995          NMKRV College for Women,            Bangalore University,
+                                                        Bangalore, 560004                   Karnataka
+                                                        Karnataka, INDIA
+M.Sc.                 Atmospheric         1997          Central College,560001              Bangalore University,
+                      Science and                       Karnataka, INDIA                    Karnataka
+                      Graph Theory
+M. Phil               Fluid Mechanics     2009          Universal College                   Sri Venkateshwara
+                                                                                            University, Tirupati
+                                                                                            AndhraPradesh.
+Ph.D.                 Fluid Mechanics     2015          M.S. Ramaiha Institute of           Visvesvaraya Technological
+                                                        Technology                          University, Belagavi.
+Post Doc.
+
+
+4.   Research & Publications
+
+Papers Published in Web of          International: 03                       National: Nil
+Science indexed Journals
+Papers Published in SCOPUS          International: 02                       National: Nil
+indexed Journals
+Papers Published in other               International: 03                    National: Nil
+Journals
+Papers Presented in                     International:06                     National: 01
+Conferences / Symposium
+Books / Book chapters                   Name of the book: Nil
+Published                               Publisher: Nil
+                                        Year of Publication: Nil
+                                        Name of the book: Nil
+                                        Publisher: Nil
+                                        Year of Publication: Nil
+
+5.   Research Guidance
+
+PhD Guide? Give field &                 Yes,                                 University:
+University                              Fluid Mechanics                      Visvesvaraya Technological University,
+                                                                             Belagavi,
+
+PhDs / Projects Guided                  Ph.D. Awarded: Nil                   Projects at Master’s Level:Nil
+                                        Guiding: 01 (one)                    Projects at Bachelor’s Level:Nil
+
+
+
+6.   Grants
+
+     i. Funds Received (Projects) Nil
+     ii. Patents Nil
+     iii. Consultancy Nil
+7.   Awards Received
+
+Awards             Received best teacher award from Academic Monitoring and Improvement Division (AMID) cell during the
+                   year 2018.
+“Best
+teacher
+Award”
+8.   Publications
+     i. International Journals
+
+Sl. No.       Title of the paper               Name(s) of    Name of the
+                                                                   Volume No.                WOS /      Impact   Publishe
+                                               Author(s)     Journal
+                                                                   Issue No.                 Scopus /   Factor   r
+                                                                   Year                      Both
+1          Combined Effect of Viscous Manoharku Journal of Metals, 71 , 12C                  Scopus     0.14     Informatics
+           Dissipation and Forchheimer mar M.N,    Mines and Fuels                                               Publishing
+           Drag on 3D Nanofluid Flow Dinesh P.A                                                                  Limited
+           over    Nonlinear Stretching , K.V Suma                                                               and books
+           Sheet                                                                                                 and
+                                                                                                                 Journals
+                                                                                                                 Pvt limited
+2             Prediction of heat exchanger    Abilash        Numerical       To be issued SCI / Scopus 1.44      Emerald
+              efficiency using laminar heat   Radhakrishna   Heat                          Both
+              transfer in swirling flow of    n, Sanjay R    Transfer Part
+              radiated graphene oxide with    Pawar, Deni    B:
+              nano fluid additives using      Jermisha,      Fundamental
+              machine learning technique      Praveen        s
+                                              baramavatu
+
+3             Numerical Approach to            C.V. Vinay,   Industrial      2020            both       1.23     Emerald
+              interpret the attributes of      Dinesh P. A   Lubrication
+              porous Journal bearings                        and Tribology
+              using couple-stress fluid
+4           Multigrid Solution to analyze        Dinesh P.     Advances and      18(10),2019    WOS                    --        Mili
+            the effect of roughness for          A, C.V.       Applications in
+            Modified Reynolds equation           Vinay         Mathematical
+                                                               Sciences.
+
+
+
+5           Numerical Solution of                Dinesh P.     World Applied     35(5),2017     Scopus                 0.47      IDOSI
+            Modified Reynolds Equation           A, C.V.       Sciences                                                          Publicatii
+            to study the roughness               Vinay         journal                                                           ons
+            effects between two parallel
+            plates
+
+6           Numerical study of Surface           Ramesh B      Mathematical      ID             both                   1.1       Hindawi
+            roughness and Magnetic               Kudenatti,    Problems in       91581,2013                                      publishin
+            field between roughness and          Dinesh P.A    Engineering                                                       g
+            porous rectangular plates            and C.V.                                                                        corporatio
+                                                 Vinay                                                                           n
+
+     ii. National Journals NIL
+     iii. Conferences Nil
+     iv. Workshops /Conferences Attended
+
+Sl. No.    Name of the workshop / Conference   Organiser                                        Date
+                                                                                                    th
+1         FDP on Algebra, Analysis and Number SRM University                                   16-20 December 2024
+          Theory
+                                                                                                             TH
+2         IWMRW-2024                                    Central University TamilNadu with      October 5-6         2024
+                                                        NBHM
+                                                                                                                            th
+3         FDP- Taking Research to Next level            Sri Venkateshwara College of           September 26-30 2022
+                                                        Engineering Bengaluru
+                                                                                                                  th
+4         Online course- Computational                  IIIT Allahabad with GAT Bengaluru      August 01-12 2022
+          Mathematics for Data science
+                                                                                                             th
+5         FDP- Mathematical Developments in             RIT , Bengaluru                        August 9-13 2021
+          Cryptography and Data science
+                                                                                                              th
+6         ATAL FDP –Stress Management                   ATAL                                   February 1-5 2021
+
+7.         Exploring ICT initiatives in Higher           National College, Bangalore.           13-07-20 to-17-07-2020
+           Education.
+
+8          Applications in Probability and               AMC, Bangalore                         11-07-2020
+           statistics in Speech recognition.
+
+9          Mathematical perspectives in                  RIT, Bangalore.                        06-07-20 to 10-07-2020
+           computational Science and
+           Engineering.
+
+10         Vedic mathematics and Aptitude and            CIT, Bangalore.                        29-06-2020
+           Logical reasoning.
+
+11         Quality research and its output and           Jain University Bangalore.             19-06-2020
+           Paradigm shift in teaching pedagogy
+           Post covid-19.
+
+12         International Conference on Applied           Erode Arts and Science College         10-08-2018
+           and Computational Mathematics
+           (ICACM)
+13         ICEMS                                         IOSRD                                  14-04-17 to 15-04-2017
+14         International Conference ICEMS -2016          Jaipur University, Jaipur.             17-03-16 to 19-03- 2016
+15         International Conference ICEMS-2014           AIT, Chikmanglur                       22-12-14 to 23-12-14
+16         National Conference on Applied                Department of Mathematics at           25-04- 2014.
+           Mathematics                                   Government Science College
+17         National Conference on Recent            Mathematics    Department      SIT   07-06-13 to 08-06-13.
+           Trends in Applied Mathematics            Tumkur
+
+
+18         National Workshop on Advanced            Department     of     Mathematics,   17-07-13 to 20-07-13
+           Linear Algebra and its Applications to   MSRIT, Bangalore.
+           Engineering
+19         National Workshop on Application of      JSSATEB, Bangalore                   08 -04-13 to 09 -04- 2013
+           Wavelets for Signal and Image
+           Processing in Research
+20         International Conference ICMS -2012,     SSEMS College Nagpur .               28-12-12 to 31-12- 2012
+
+
+21      National Conference on National        DST,Govt.of Karnataka.                    28 -02-2011
+        Science day
+22      International Conference on            Department     of     Mathematics,        21-04-10 to 23-4- 2010
+        Convergence of Science and             Dayananda     Sagar    Institutions,
+        Engineering in Education and           Bangalore,
+        Research
+23      National Conference on Applications of Department of Mathematics, RVCE,          12-04-07 to 13-04 -2007
+        Graph theory                           Bangalore
+   v. Workshops / Conference /SDP (Orgainsed)
+
+Sl. No.    Student Development Program          Organised by                        Date           Role
+1          Overview of Automation and Client-   Department of Mathematics-          13-08-2022     Coordinator
+           Server Interactions using REST       JSSATE Bangalore
+           services
+     vi. Conference Attended (those sponsored by AICTE / ISTE /IETE /TEQIP or any other sponsoring body)
+
+
+Sl. No.     Name of the workshop / Conference               Organiser        Date
+1           Indian Women and Mathematics (IWM-2019)         IIT Bmbay        10-06-19 to 12-06- 2019
+2           Mathematics of Soft computing (NCMSC-2012)      NIT Calicut      05-07-12 to 07-07-2012
+
+9.   Details of NPTEL / COURSERA courses completed
+Sl. No.    Name of the subject            Organised by                  Date of completion / Award   Grade / Marks
+1          Matrix Analysis and its        NPTEL (IIT Roorke)            07/12/2019                   75%
+           Applications
+2          Matrix methods                 COURSE ERA -University        28/09/2020                   86%
+                                          of Minnesota
+3           Data Science for Maths        COURSE ERA -Duke              27/09/2020                   85%
+           skills                         University
+
+
+10. Membership of Professional Bodies:
+
+    1.    Example : 1. Life Membership in Indian Mathematical Society ( IMS)
+
+
+11. Any other information you will like to share about your professional experience
+
+
+
+
+Dr. Shalini M. Patil,
+Assistant Professor,
+JSS Academy of Technical Education
+Bangalore 560060
+                                          JSS Mahavidyapeetha
+                      JSS Academy of Technical Education
+                      Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                          www.jssateb.ac.in
+
+
+                                          FACULTY PROFILE
+Department: Engineering Mathematics
+1. Personal Details
+NAME
+                              Dr. B. Umadevi
+DEPARTMENT                    Mathematics
+
+DESIGNATION                   Assistant Professor
+PHONE                         +91 9900094176
+EMAIL ID                      bumadevi@jssateb.ac.in
+Date of Joining               07-04-2006
+(JSSATEB)
+
+
+
+
+2.   Experience
+
+Total Experience in Years     Teaching: 27 Years             Industry: Nil   Research: 15 Years
+
+
+
+3.   Qualifications
+
+COURSES           SPECIALIZATION         Year of   INSTITUTION                 UNIVERSITY
+                                         Award
+B.Sc.,            Maths, Physics and     1993      Arts and Science Degree     Sri Krishnadevaraya
+                  Statistics                       College, Anantapur          University, Anantapur
+M.Sc.,            Mathematics            1995      Sri Krishnadevaraya         Sri Krishnadevaraya
+                                                   University, Anantapur       University, Anantapur
+B.Ed              Mathematics &          1996      Sri Krishnadevaraya         Sri Krishnadevaraya
+                  English                          University, Anantapur       University, Anantapur
+M.Phil            Mathematical           2005      Annamalai University        Annamalai University
+                  Modelling
+Ph.D.             Bio-Fluid Mechanics    2013      RIT, Bangalore              VTU,Belagavi
+
+Post.doc          -----                  ------    -------                     ------
+   4.   Research & Publications
+
+   Papers Published in Web of         International: 3                       National: Nil
+   Science indexed Journals
+   Papers Published in SCOPUS         International: 2                       National: Nil
+   indexed Journals
+   Papers Published in other          International: 1                       National: 1
+   Journals
+   Papers Presented in                International: 5                       National: 02
+   Conferences / Symposium
+   Books / Book chapters              Name of the book: Advances in Applied Mechanical Engineering
+   Published                          Publisher: Springer
+                                      Year of Publication: Feb 2020
+
+   5.   Research Guidance
+
+   PhD Guide? Give field &            Yes,                                   University:
+   University                         Bio Fluid Mechanics                       Visvesvaraya Technological University,
+                                                                                Belagavi
+   Anumanchi         Image            Differential Equations based on        University:
+   Radhika           Processing       Fourier Transforms in Image            Visvesvaraya Technological University,
+   1JS21PMA01                         Processing.                            Belagavi
+
+
+
+   6.   Grants
+
+        i. Funds Received (Projects): Nil
+        ii. Patents Published : 4
+
+Patents Details
+
+Name of the       Applican         Title         Date of    Date of   Date of       Patent      National/Int
+Faculty            t/Co-                          Filing    Publish    Grant        Number       ernational
+                  Applican                                    ed
+                     t
+Dr.B. Umadevi     Applicant   A Method to         3/9/22    16/9/22      -        2022410503      National
+                              Analyze the                                            73 A
+                              Response of
+                              Particulate Drag
+                              through
+                              Nonlinear
+                              Oscillatory Flow
+                              in Annulus
+Dr.B.Umadevi        Co-       Assorted           30/1/23              21/2/23       6259175     International
+                  Applicant   Wireless                                                            UK Grant
+                              Charging Power
+                              Adapter - UK
+                              Grant
+Dr.B.Umadevi        Co-       Patient Vital      30/5/24    7/6/24       -        2024410419      National
+                  Applicant   Signs Prediction                                        87
+                              Algorithm - AI-
+                              Powered
+                              Decision System
+                              for Nursing
+                              Professionals
+Dr.B.Umadevi      Applicant   Detection of        2/7/24    5/7/24       -        2024410505      National
+                              accidents in                                            92
+                              surveillance
+                              video using
+                              RCNN
+         iii. Consultancy: Nil
+
+7.       Awards Received : Nil
+
+8.       Publications
+         i. International Journals
+
+Sl.          Title of the paper       Name(s) of           Name of the     Volume No.     WOS /          Impact           Publisher
+No.                                   Author(s)            Journal         Issue No.      Scopus /       Factor
+                                                                           Year           Both
+1            Climate Change           Makarand Mohan       Remote          7(3), 2024     Scopus         3.1              Springer
+             Prediction in            Jadhav, Pankaj       Sensing in
+             Sustainable              Agarwal, Ali         Earth
+             Healthcare               Khatibi, N.Akhila,   Systems
+             Systems for              Kasturi Sai          Sciences
+             Biodiverse               Sandeep and
+             Ecosystem Based          Sudipta Banerjee
+             on Satellite Data
+             Modelling
+2            The influence of         C.V.Vinay            Molecular       18 (4), 2021   WOS            0.34             Tech Science
+             drag on non linear       Dinesh P.A,          and Cellular                                                   Press(USA)
+             oscillatory flow                              Biomechanics
+             through concentric
+             annulus
+3            The Analytical           Dinesh P.A,          Advances in     Chapter 26,    Scopus         0.14             Springer
+             study of velocity        C.V.Vinay            Applied         2020
+             slip on two phase                             Mechanical
+             flow in an eccentric                          Engineering
+             annular region
+4            The Effect of            Dinesh P.A,          Procedia        127, 2015      WOS            0.216            Elsevier
+             Couple Stress on         C.V.Vinay            Engineering
+             Hydrodynamic
+             Rotating Flow
+5            Mass Transfer in         Dinesh P.A,          Molecular       11(2), 2014    WOS            0.88             Tech Science
+             an Eccentric             R Indira             and Cellular                                                   Press(USA)
+             Annular Region           C.V.Vinay            Biomechanics
+             through Diffusion
+
+
+         ii. National Journals : 1
+
+
+
+Sl.            Name of Co-          Title of Paper                 Name of         Publisher       Publication citation
+No             Author                                              the Journal                     ISSN, ISBN, Vol. No.,
+                                                                                                    Issue,
+                                                                                                   Impact Factor, pp
+
+     1         Dr. Dinesh,                                         Mapana          Christ            Vol.10, No.1, 2011
+               Dr. C.                                              Journal of      University
+               V.Vinay              The Effect of Particle Drag    Sciences        publications
+               Dr. Indira Rao       and Wall Absorption on
+                                    Mass Transfer in
+                                    Concentric Annulus Flows
+     iii. Conferences : International / National
+
+
+
+Sl. No         Name of Co-             Title of Paper               Name of the               Publisher       Publication
+               Author                                               Conference                                citation
+                                                                                                              ISSN, ISBN, Vol.
+                                                                                                              No., Issue, pp
+                                                                      th
+     1         Dr. Dinesh, Dr. C.      Interphase Mass transfer     20 International          Osmania         (Abstract)
+               V. Vinay                of a solute in a power law   conference of             University,
+                                       fluid of concentric          International Academy     Hyderabad
+                                       annulus flow                 of Physical Sciences
+                                                                    July 14-16 2017
+                                                                                     th nd
+     2         Dr. Dinesh, Dr. C.      The Effect of Couple         ICCHMT Nov 30 -2          NIT
+               V. Vinay                Stress on Hydrodynamic       Dec 2015                  Warangal
+                                       Rotating flow                Proceedings
+
+                                                                                      th
+3              Dr. Dinesh,                                          Proceedings of 11         IIT Chennai     ES_012,             pp.1-12
+                                       Effect of Particle Drag on
+               Dr. C. V.Vinay                                       Asian International       Nov 21-23       (2011).
+                                       Convective-Diffusive
+               Dr. Indira Rao                                       Conference on Fluid
+                                       Mass Transfer in Doubly      Machinery and the 3
+                                                                                         rd
+                                       Connected Regions            Fluid Power Exhibition
+                                                                    Technology Exhibition
+4              Dr. Dinesh,             The Effect of Particle       Recent Trends in Fluid    FEB 2011,
+               Dr. C. V.Vinay          Drag and Wall                Mechanics and Graph       Christ
+               Dr. Indira Rao          Absorption on Mass           Theory                    University,
+                                       Transfer in Concentric                                 Bengaluru
+                                       Annulus Flows
+5              Dr. Dinesh,             The Effect of Couple         Recent Trends in          SIT,Tumkur
+               Dr. C. V.Vinay          Stress on Hydrodynamic       Applied Mathematics       from 7th to
+                                       Rotating flow                                          8th    June
+                                                                                              2013
+
+
+     iv. Workshops /Conferences Attended
+
+Sl. No.     Name of the workshop / Conference                   Organizer                                   Date
+                                                                                                              th
+1           One day online work shop on “Mathematics            New Horizon College of Engineering,         18 July 2020
+            made easy with Breath and Yoga”                     Bangalore
+
+                                                                                                                  th                  th
+2           Five day webinar series on “Exploring ICT           The National College, Jayanagar,            13 July to 17 July
+            initiatives in higher Education”                    Bangalore                                   2020
+
+                                                                                                                  th
+3           One day Online webinar on “Application of           AMC Engineering College, Bangalore          11 July 2020
+            probability on speech recognition
+                                                                                                             th                  th
+4           Five day online FDP on “Mathematical                Ramaiah Institute of Technology,            6 July to 10 July 2020
+            Perspectives on Computational Science and           Bangalore
+            Engineering”
+                                                                                                             th        th
+5           Two day Workshop on Application of Wavelets         JSSATE, Bangalore                           8 to 9 of April 2013
+            for Signal and Image Processing in Research
+                                                                                                                  th        th
+6           National workshop on Recent Advances in             JSSATE, Bangalore                           26 to 30 of March
+            Applied Chemistry and Nano Technology                                                           2012
+7           National Workshop on Probability and                PESIT, Bangalore                            8-12 June 2010
+            Statistics
+                                                                                                              st
+8           National Workshop on Literature survey and          SJCE, Mysore                                1 Jan 2010
+            Thesis writing
+9           National Workshop on Mathematical Modeling          NMIT, Bangalore                             Feb 25-27 2009.
+            in Fluid Mechanics
+
+     v. Workshops / Conference (Organized): Nil
+     vi. Conference Attended (those sponsored by AICTE / ISTE /IETE /TEQIP or any other sponsoring body)
+
+
+Sl. No.    Name of the workshop / Conference                 Organizer                                Date
+                                                                                                        th            th
+1          ATAL Five day online FDP on” Mathematics for      JSS Science and Technology University,   18 January - 22
+           Machine Learning”                                 SJCE, Mysore                             January 2021
+
+                                                                                                       th                       th
+2          ATAL Five day online FDP on “CFD”                 LBS College of Engineering, Kasaragod    4 January -8 January
+                                                                                                      2021
+                                                                                                       th           th
+3          ATAL Five day online FDP on “Data Sciences”       Central University, Tamilnadu            5 October -10
+                                                                                                      October 2020
+                                                                                                       nd       th
+4          ICAMER                                            NIT, Warangal                            2 May – 4 May 2019
+                                                                                                          th th
+5          CONIAPS XX                                        Osmania University,                      14 -16 July 2017
+                                                             Hyderabad
+                                                                                                            th             nd
+6          ICCHMT                                            NIT, Warangal                            30 Nov - 2                 Dec 2015
+                                                                                                            rd                  th
+7          FDP program on Computational Fluid                B.M.S, college of Engineering,           23 June to 5 July
+                                                                                 rd         th
+           Dynamics                                           Bengaluru during 23 June to 5 July      2014.
+                                                             2014.
+                                                                                                       th        th
+8          UGC sponsored International symposium on          JSSATE, Bangalore                        4 - 6 Feb 2013
+           MATLAB tools for research with hands on
+           experience
+                                                                                                            th        th
+9          National workshop on Recent Advances in           Basic science department                 26 to 30 of March
+           Applied Chemistry and Nano -Technology            JSSATE,Bangalore                         2012
+                                                                                                            th
+10         National Science day                              JSSATE,Bangalore                         28 February 2011
+
+9.   Details of NPTEL / COURSERA courses completed
+
+Sl. No.   Name of the subject            Organized by                 Date of completion / Award            Grade / Marks
+1         Non Parametric Statistical     NPTEL                        Aug 2022                              55%
+          Inference
+2         Introduction to Probability    NPTEL                        Aug 2021                              51%
+          (Using R programming)
+3         Machine Learning for All       Coursera                     26 -10-2020                           92.5%
+4         Multiple Regression            Coursera                     11- 09-2020                           91.15 %
+          Analysis in Public Health
+5         Linear Regression for          Coursera                     03-08-2020                            85.45 %
+          Business Statistics
+6         Data Science for Engineers     NPTEL                        16-06-2020                            85 %
+7         Introduction R Software        NPTEL                        08-12-2019                            86%
+          Descriptive Statistics using   NPTEL                        12-05-2019                            87%
+          ‘R’ Programming
+
+
+10. Membership of Professional Bodies:
+
+International Association of Engineers (IAENG) : LM 206152
+
+
+11. Any other information you will like to share about your professional experience
+
+     An Idea “Smart Glove for Sign Language” has been presented by a team of three students on 14th November 2024 in
+     AICTE Inventors Challenge 2024 sponsored by STM electronics.
+
+     Team: 1. N Karthik (USN 1S22CI040)
+           2. Tejas S (USN : 1JS22EI049)
+           3. Vikram Kharvi (USN : 1JS22EI054)
+
+Dr. B. Umadevi
+Assistant Professor
+Department of Mathematics
+JSS Academy of Technical Education
+Bangalore 560060
+                                                   JSS Mahavidyapeetha
+                         JSS Academy of Technical Education
+                       Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                               www.jssateb.ac.in
+
+
+
+                                                   FACULTY PROFILE
+ Department: Engineering Mathematics
+ 1.   Personal Details
+
+NAME                             Dr. GIRISH N
+DEPARTMENT                       Mathematics
+DESIGNATION                      Assistant Professor, NSS Programme
+                                 Officer, President – NDLI Club of JSSATEB,
+                                 AICTE Activity Point Coordinator, Red Cross
+                                 Coordinator
+PHONE                            +91 9900772521
+EMAIL ID                         girishn@jssateb.ac.in nss@jssateb.ac.in
+Date of Joining                  20-08-2010
+(JSSATEB)
+
+
+
+ 2.   Experience
+
+Total Experience in Years        Teaching: 19 Years            Industry: Nil         Research: 15 Years
+
+
+ 3.   Qualifications
+
+COURSES            SPECIALIZATION        Year of      INSTITUTION                    UNIVERSITY
+                                         Award
+B.Sc.              Physics               2003         Govt Science College,          Bangalore University,
+                   Mathematics                        Tumakuru 572103,               Karnataka
+                   Computer Science                   Karnataka INDIA
+M.Sc.              Mathematics           2005         PG Center, Tumakuru 572102,    Bangalore University,
+                                                      Karnataka, INDIA               Karnataka
+M.Phil.            Mathematics           2008         Distance Education, Tumakuru   Alagappa          University,
+                                                      572102, Karnataka, INDIA       Karaikudi, Tamilnadu
+Ph.D.              Fluid Mechanics       2018         East Point College of          Visvesvaraya Technological
+                                                      Engineering and Technology,    University, Belagavi,
+                                                      Bengaluru 560043, Karnataka,   Karnataka
+                                                      INDIA
+Post Doc.                   --                --                    --                            --
+ 4.   Research & Publications
+
+Papers Published in Web of        International: 03                      National: Nil
+Science indexed Journals
+Papers Published in SCOPUS        International: 04                      National: Nil
+indexed Journals
+Papers Published in other         International: 01                      National: Nil
+Journals
+Papers Presented in               International: 03                      National: 01
+Conferences / Symposium
+Books / Book chapters             Name of the book: Chapter 7, Flow and Transport in Subsurface Environment,
+Published                         Springer Transactions in Civil and Environmental Engineering.
+                                  Publisher: Springer Nature Singapore Pte Ltd.
+                                  Year of Publication: 2018
+
+ 5.   Research Guidance
+
+PhD Guide? Give field &           Yes                                    Visvesvaraya Technological University,
+University                        Fluid Dynamics                         Belagavi
+PhDs / Projects Guided            Ph.D. Awarded: Nil                     Projects at Master’s Level: Nil
+                                  Guiding: Nil                           Projects at Bachelor’s Level: Nil
+
+
+ 6.   Grants
+
+      i. Funds Received (Projects) : Nil
+      ii. Patents: Nil
+      iii. Consultancy: Nil
+
+ 7.   Awards Received
+
+Best           Received “Best Teacher Award 2013 from IEM Department, JSS Academy of Technical Education,
+Teacher        Bengaluru.
+Award
+Certificate  Organizing NSS camp at Kagallipura Government P U College, Kanakapura Road, Bengaluru on 1st and 2nd
+of           July 2024.
+appreciation
+for NSS Unit Providing scribe for Mr. Harsh, College of Fine Arts, Bengaluru who met with an accident during June 2024.
+               Organizing NSS Camps at Agara Village, Kengeri, 16th to 22nd May 2022, 13th to 19th October 2023 and 28th
+               February to 5th March 2024 from Agara Grama Panchayath and GHPS, Agara village.
+               Organizing Blood Donation Camp on 15th December 2023 by Indian Red Cross Society.
+               Organizing Fit India Swachhata Run 4.0 on 31st October 2023 by Ministry of Youth affairs and Sports,
+               Government of India.
+               Organizing Swachh Bharath Abhiyan on 1st October 2023 by Ministry of Housing and Urban Affairs,
+               Government of India.
+               Celebrating International Day of Democracy on 15th September 2023 by the Social Welfare Department,
+               Government of Karnataka.
+               Organizing National Sports Day 2023 on 29th August 2023 by the Ministry of Youth Affairs and Sports,
+               Government of India.
+               Ground Water Recharge Pit Installation 18th, 19th and 26th April 2023 by Campus 2 Community, Yuvaka
+               Sanga, Bengaluru.
+               Green Campus Teaching Project 24th December 2022 to 21st January 2023 by State NSS Cell, Govt of
+               Karnataka.
+               Organizing Blood Donation Camp on 12th December 2023 by Victoria Hospital, Bengaluru.
+               Participating in Drug Awareness Walkathon on 26 th June 2022 by Karnataka State Excise Department,
+               Bengaluru.
+               Organizing School Bell – 75 on 27th April 2022 at Seegehalli, Bengaluru from Yuvaka Sangha, Jayanagar,
+               Bengaluru.
+               Supporting Breath India Mission during June to August 2021 by Abhaya Foundation
+
+
+ 8.   Publications
+      i. International Journals
+
+Sl.   Title of the paper     Name(s) of       Name of the        Volume No. Issue No. WOS /          Impact     Publisher
+No.                          Author(s)        Journal            Year                 Scopus /       Factor
+                                                                                      Both
+1     Analysis of fully      N. Girish, M.    Journal of         Volume No: 143           Both       4.626      Springer
+      developed mixed        Sankar and       Thermal            Year: 2021                                     Nature
+      convection in          Keerthi          Analysis and                                                      Switzerland
+      open‑ended annuli      Reddy            Calorimetry                                                       AG
+      with viscous
+      dissipation
+
+
+2     Developing buoyant     Girish N, M      Heat               Volume No: 49            Both       0.82       Wiley
+      convection in          Sankar and       Transfer -         Issue No: 5                                    Publications
+      vertical porous        OD               Asian              Year: 2020
+      annuli with            Makinde          Research
+      unheated entry and
+      exit
+
+
+3     Numerical              Girish N,        Defect and         Volume No: 387           Scopus     0.16       Trans Tech
+      Investigation of       Oluwole          Diffusion Forum    Year: 2018                                     Publications,
+      Developing             Daniel                                                                             Switzerland
+      Natural                Makinde and
+      Convection in          M Sankar
+      Vertical Double
+      Passage Porous
+      Annuli
+
+
+      ii. National Journals: Nil
+      iii. Conferences
+
+Sl.    Title of the      Name(s) of     Name of the   Volume No. Issue No. Year             WOS /      Impact    Publisher
+No.    paper             Author(s)      Journal                                             Scopus     Factor
+1      Buoyant           S Kiran, M     Trends in     Year: 2024                            Scopus     0.13      Springer
+       Convection of     Sankar, N      Mathematics   https://doi.org/10.1007/978-3-                             Nature,
+       Nanofluid in      Girish, HA                   031-41420-6_30                                             Switzerland
+       an Annular        Kumara
+       Domain with       Swamy
+       Linear Heating
+2      Fully             Girish N and   Journal of    Volume No: 1597                       Scopus     0.23      IOP
+       developed         M Sankar       Physics:      Year: 2020                                                 Publishing
+       mixed                            Conference
+       convection in                    Series
+       vertical double
+       passage
+       porous annuli
+3      Numerical         Girish N,      Trends in     https://doi.org/10.1007/9783-030-     Scopus     0.13      Springer
+       Investigation     M Sankar       Mathematics   01123-9_40                                                 Nature,
+       of                and                          Year: 2019                                                 Switzerland
+       Developing        Younghae
+       Laminar           Do
+       Convection in
+       Vertical
+       Double
+       Passage
+       Annuli
+      iv. Workshops /Conferences Attended
+
+Sl.    Name of the workshop / Conference                       Organiser                                        Date
+No.
+1      One Day workshop for college coordinators on AICTE      Visvesvaraya Technological University,           23-11-24
+       Activity Points                                         Belagavi
+2      Two Days Faculty Leadership Development Program         Department of MBA, JSSATE, Bengaluru             09-01-25 to
+                                                                                                                10-01-25
+3      Webinar: The Strategy of Journal Selection and          University of Technology and Applied Science,    24-12-24
+       Submission                                              Ibri.
+4      Webinar: Foundations of analytics: Exploring the        University of Technology and Applied Science,    05-11-24
+       power of open-source tools for Data Insights            Ibri.
+5      Webinar: AI Tools for Scientific Writing & Publishing   University of Technology and Applied Science,    29-10-24
+                                                               Ibri.
+6      Webinar: Arts of writing scientific papers              University of Technology and Applied Science,    22-10-24
+                                                               Ibri.
+7      Three Days FDP on Capacity Building for Faculty of      Department of Mathematics, JSSATEB               29-07-24 to
+       Mathematics                                                                                              31-07-24
+8      Two Days FDP on Sustainable Development Goals           Department of MBA, JSSATE, Bengaluru             28-06-24 to
+                                                                                                                29-06-24
+9      One day Water Positive Workshop                         Yuvaka Sangha, Jayangar, Bengaluru               13-05-2024
+
+10     International Conference on modelling, Simulation and   Canadian University, Dubai, UAE                  17-06-23 to
+       optimization of Energy Systems                                                                           18-06-23
+11     Training of Trainers (TOT) on Climate and               Centre for Environment Education in              13-12-2022 to
+       Environmental Education                                 collaboration with the Government of Karnataka   15-12-2022
+                                                               with the support of UNICEF
+12     International Conference on Recent Developments in      Canadian University, Dubai, UAE                  24-08-2022 to
+       Mathematics (ICRDM 2022)                                                                                 26-08-2022
+13     Managing Online Classes & Co- creating MOOCS            Ministry Of Education, Pandit Madan Mohan        07-02-2022 to
+       11.0                                                    Malaviya National Mission on Teachers and        21-02-2022
+                                                               Teaching
+14     Refresher course on Advanced Pedagogy                   Ministry Of Education, National Institute of     24-01-2022 to
+                                                               Technical Teacher's Training and Research,       04-02-2022
+                                                               Kolkata
+15     Scientific writing for journals                         VTU consortium. (Online mode)                    30-09-2020
+16     Organic forming and healthy food habits                 Cambridge Institute of Technology, Bengaluru     11-07-2020
+17     Application of Probability and Statistics in speech     AMC Engineering College, Bengaluru               11-07-2020
+       recognition
+18     Quality Research and its output - Paradigm shift in     Jain University, Bengaluru.                      19-06-2020
+       Teaching Pedagogy
+19     Emerging Trends in Applied Sciences                     Reva University, Begaluru.                       03-06-2020
+20     How to Conduct Online Class to Students                 Atal Incubation Centre-PEC Foundation,           30-03-2020
+                                                               Pillichavady, Puducherry
+21     NSS - Training Programme                                NSS Empanelled Training Institution, Mysore      15-02-2020 to
+                                                               University, Mysuru.                              21-02-2020
+22     Life Skills Training Workshop                           NIMHANS, Bengaluru                               19-01-2020 to
+                                                                                                                25-01-2020
+23     International Conference on New Trends in               Sri Vidya Mandir Arts and Science College,       29-07-2019 to
+       Mathematical Modelling with Applications                Uthangarai, Tamilnadu, India.                    30-07-2019
+24     Recent Trends In                                        Jaipur National University, Jaipur.              17-03-2016 to
+       Engineering And Material Sciences                                                                        19-03-2016
+25     Plagiarism                                              VTU regional centre, Bangalore.                  16-10-2015 to
+                                                                                                                17-10-2015
+26     Application of Wavelets for Signal and Image            EC department JSSATEB, Bangalore.                08-04-2013 to
+       Processing in Research                                                                                   09-04-2013,
+27     Recent Advances in Applied Chemistry &                  Basic science department JSSATEB                 26-03-2012 to
+       NanoTechnology                                                                                           30-03-2012
+28     Research Methodologies and Latex                        SJBIT Bangalore                                  05-08-2011 to
+                                                                                                                06-08-2011
+29     Biostatistics and bio modelling                       New Horizon college of Engineering                28-03-2008
+30     Discrete Structures and Computer Applications         PES Institute of Technology                       18-01-2007 to
+                                                                                                               19-01-2007
+31     Applied Mathematics in Engineering Technologies       B.N.M I T Bangalore                               16-12-2006
+
+
+
+
+      v. Workshops / Conference (Organised)
+
+Sl.     Name of the workshop / Conference         Organised by                             Date                Role
+No.
+1       Vigilance Week                            NSS Unit of JSSATE, Bengaluru            28th October to     Organiser
+                                                                                           3rd Nobember
+                                                                                           2024
+2       National Space Day                        NSS Unit of JSSATE, Bengaluru            10th to 23rd        Organiser
+                                                                                           August 2024
+3       Rain Water Theme Park Visit               NSS Unit of JSSATE, Bengaluru            10th July to 3rd    Organiser
+                                                                                           August 2024
+4       NSS Special Camp                          NSS Unit of JSSATE, Bengaluru            28th February to    Organiser
+                                                                                           5th March 2024
+5       Yuva Samvad                               NSS Unit of JSSATE, Bengaluru            26th February       Organiser
+                                                                                           2024
+6       National Road Safety Week                 NSS Unit of JSSATE, Bengaluru            11th to17th         Organiser
+                                                                                           January 2024
+7       National Mathematics Week                 Department of Mathematics                18th to 24th        Organiser
+                                                                                           December 2023
+8       Communal Harmony Campaign Week            NSS Unit of JSSATE, Bengaluru            19th to 25th        Organiser
+                                                                                           November 2023
+9       NSS Special Camp                          NSS Unit of JSSATE, Bengaluru            13th to 19th        Organiser
+                                                                                           October 2023
+10      Anti Ragging Week                         NSS Unit of JSSATE, Bengaluru            12th to 18th        Organiser
+                                                                                           August 2023
+11      Communal Harmony Campaign Week            NSS Unit of JSSATE, Bengaluru            19th to 25th        Organiser
+                                                                                           November 2022
+12      NSS Special Camp                          NSS Unit of JSSATE, Bengaluru            16th to 22nd May    Organiser
+                                                                                           2022
+13      Good Governance Week                      NSS Unit of JSSATE, Bengaluru            19th to 25th        Organiser
+                                                                                           December 2021
+14      Communal Harmony Campaign Week            NSS Unit of JSSATE, Bengaluru            19th to 25th        Organiser
+                                                                                           November 2021
+15      VOICE101 Webinar series’                  NSS unit, Yodha forum and Durga          01-07-2020 to       Organiser
+                                                  Organisation, Bengaluru                  03-07-2020
+
+
+      vi. Conference Attended (those sponsored by AICTE / ISTE /IETE /TEQIP or any other sponsoring body)
+
+Sl.     Name of the workshop / Conference / FDP            Organiser                                            Date
+No.
+1       Managing Online Classes & Co – Creating MOOCS      Ministry of Education, Government of India           07-02-2022 to
+        11.0                                                                                                    21-02-2022
+2       Refresher Course On Advanced Pedagogy              National Institute of Technical Teachers Training    24/01/2022 to
+        (ICTSPL08)                                         and Research, Kolkata                                04/02/2022
+3       Role of Mathematics in Academic Research and       ISTE, Vemana Institute of Technology, Bengaluru      13-07-2020 to
+        Technology                                                                                              17-07-2020
+4       New Model Curriculum for first year BE/B.TechCBCS MHRD Government of India, BIT Bengaluru.              07-05-2018,
+        detailed syllabus (2018-19)
+5       Two-week main workshop on Fluid Mechanics          MHRD Government of India                             20-05-2014 to
+                                                           IIT Kharagpur, held at Reva Institute of             30-05-2014
+                                                           Technology and Management, Bengaluru.
+6       Advances in Applied Mathematics                        UGC,                                                  18-01-2014
+                                                               MES College of Arts, Commerce and Science,
+                                                               Bangalore.
+7       National Science Day                                   DST, Govt. of Karnataka                               28-02-2011
+                                                               JSSATEB
+
+
+
+
+9.    Details of NPTEL / COURSERA courses completed
+
+Sl.     Name of the subject                                    Organized by              Date of completion /     Grade / Marks
+No.                                                                                      Award
+1       Effective Engineering Teaching in Practice             NPTEL                     25th December 2020       79 %
+                                                               IIT Madras                                         Elite, Silver
+                                                                                                                  medal
+2       Fundamentals of Convective Heat Transfer               NPTEL                     25th December 2020       60 %
+                                                               IIT Guwahati                                       Elite
+3       Everyday Excel, Part 1                                 COURSERA,                 6th September 2020       94.96 %
+                                                               University of                                      Completed
+                                                               Colorado Boulder
+4       Work Smarter, Not Harder: Time Management for          COURSERA,                 02nd August 2020         100% Completed
+        Personal & Professional Productivity                   University of
+                                                               California, Irvine
+5       Numerical methods finite difference approach           NPTEL, IIT Roorkee        22nd June 2020           64%
+6       Mathematical Methods for Boundary Value                NPTEL                     15th October 2019        76 % Elite
+        Problems                                               IIT Kharagpur                                      and   silver
+                                                                                                                  medal
+7       MATLAB Programming for Numerical Computation           NPTEL                     16th April 2019          88 % Elite
+                                                               IIT Madras                                         and   silver
+                                                                                                                  medal
+8       Matrix Solver                                          NPTEL                     16th November 2019       86% Elite and
+                                                               IIT Kharagpur                                      Topper
+
+
+10. Membership of Professional Bodies: Nil
+
+11. Any other information you would like to share about your professional experience
+
+       i.     I am an NSS Programme Officer of JSS Academy of Technical Education, Bengaluru from 30th January 2020.
+
+       ii.    I have been working as a Red Cross Coordinator at JSS Academy of Technical Education, Bengaluru form 2020.
+
+       iii.   I have been working as a President of the NDLI Club of JSSATEB from 2022.
+
+       iv.    I have been working as AICTE Activity Point Coordinator of JSSATE, Bengaluru since October 2024.
+
+       v.     I have delivered an invited talk about the “National Service Scheme”, “AICTE Activity Points” and “Anti
+              Ragging Campaign” during Induction Program for the 1st-semester students from 2022 to 2024.
+
+       vi.    I delivered a talk on “Plagiarism what it is and how to avoid it” on 16th November 2015 at JSS Academy of
+              Technical Education, Bengaluru.
+
+       vii.   I chaired a technical session (online) at the International Conference on Modelling, Simulation, and Optimization of
+              Energy Systems held at Canadian University, Dubai, UAE from 16th to 17th of June 2023.
+
+
+
+       Dr. Girish N
+       Assistant Professor and NSS Programme Officer,
+       Department of Mathematics,
+       JSS Academy of Technical Education, Bangalore 560060
+                                             JSSMahavidyapeetha
+                         JSSAcademyofTechnicalEducation
+          Dr.VishnuvardhanRoad,SrinivasapurapostBangalore560060www.jssateb.ac.in
+
+                                             FACULTYPROFILE
+Department: Engineering Mathematics
+1.   Personal Details
+
+ NAME                            Dr. Nandini P
+ DEPARTMENT                      Mathematics
+ DESIGNATION                     Assistant Professor
+ PHONE                           9916597966
+ EMAILID                         nandinip@jsssateb.ac.in
+ DateofJoining                   29-08-2018
+ (JSSATEB)
+
+
+
+2.   Experience
+
+ Total Experience in Years       Teaching:15Years               Industry: Nil              Research:06Years
+
+
+
+3.   Qualifications
+
+ COURSES              SPECIALIZATION      Yearof       INSTITUTION                          UNIVERSITY
+                                          Award
+ B.Sc                 Physics,            2005         JSS College for Women                University of
+                      Chemistry,                       Chamaraja Nagar                      Mysore, Mysore,
+                      Mathematics                                                           Karnataka
+ B.Ed                 Physics,            2007         Saradavilasa College, Mysore         University of Mysore,
+                      Mathematics                                                           Mysore, Karnataka.
+ M.Sc.                Mathematics         2009         Manasagangothri, Mysore.             University of Mysore
+                                                                                            Mysore, Karnataka.
+ Ph.D.                Comlplex Analysis   2022         Yuvaraja’s College,                  University of
+                                                       University of Mysore                 Mysore, Mysore.
+                                                       Mysore.
+ PostDoc.
+
+
+4.   Research&Publications
+
+ Papers Published in Web of         International:01                       National:02
+ Science indexed Journals
+ Papers Published in SCOPUS         International:07                       National: Nil
+ Indexed Journals
+ Papers Published in other          International:11                       National: Nil
+ Journals
+ Papers Presented in                International:05                       National:01
+ Conferences/Symposium
+ Books/Book chapters                Name of the book: Nil
+ Published                          Publisher:
+                                    Year of Publication:
+
+5.   Research Guidance
+
+ PhD Guide? Give field               Yes, VTU
+ &University
+ PhDs/Projects Guided               Ph.D. Awarded:                        Projects at Master’s Level: Nil
+                                    Nil Guiding: Nil                      Projects at Bachelor’s Level: Nil
+
+
+
+6.   Grants
+
+     i. Funds Received(Projects):Nil
+     ii. Patents: Nil
+     iii. Consultancy: Nil
+
+7.   Awards Received:Nil
+
+8.   Publications
+     i. International Journals
+
+ Sl. Title of the paper      Name(s)        Name of the      Volume N        WOS /          Impact            Publisher
+ No.                         of             Journal          o.Issue         Scopus         Factor
+                             Author(s)                       No.Year         / Both
+
+ 1     Chebyshev             P. Nandini,    SouthEast        V-20, I-2       Scopus         0.15          Ramanujan
+                             S.Latha &      AsianJournalof   Year -2024                                   Society of
+       polynomials and
+                             G.             Mathematicsand                                                Mathematics
+       bi-univalent
+                             Murugusund     Mathematical                                                  And Mathematical
+       functions             ar Moorthy     Sciences                                                      Sciences
+       associating with
+       q-derivative
+       operator.
+
+
+ 2     A certain             P.Nandini &    South East      V-20,I-1         Scopus         0.15          Ramanujan
+                             S.Latha        Asian Journalof Year -2024                                    Society of
+       subclass of bi-
+                                            Mathematics and                                               Mathematics
+       univalent
+                                            Mathematical                                                  And Mathematical
+       functions                            Sciences                                                      Sciences
+       associated with
+       chebyshev
+       polynomials.
+
+
+ 3     A subclass of bi-     P.Nandini&     TWMS             V-13,I-4       Both            0.48              Işık University
+       univalent             S.Latha        Journal of       Year -2023                                       Press
+       functions related                    Applied and
+       to shell-like                        Engineering
+       curves connected                     Mathematics
+       with fibonacci
+       numbers
+       associated with
+       (p,q)-derivative
+ 4     Certain sub class     P.Nandini&     South East      V-18,I-3         Scopus         0.15          Ramanujan
+       of bi-univalent       S.Latha        Asian Journalof Year -2022                                    Society of
+                                            Mathematics and                                               Mathematics
+       functions related                    Mathematical                                                  And Mathematical
+       to horadam                           Sciences                                                      Sciences
+       polynomials
+       associated with q-
+       derivative.
+5      Faber polynomial        P. Nandini,   Palestine          V-11,I-03    Scopus     0.42       Palestine
+       coefficient             M.Ruby        Journal of         Year -2022                         Polytechnic
+       estimates for           Salestina     Mathematics                                           university,
+                               &S.Latha                                                            Palestine.
+       certain subclass
+       of bi-univalent
+       functions
+       associated
+       with(p,q)-
+       ruscheweyh
+       derivative
+6      Some results            P.Nandini,    South East         V-17,I-2     Scopus    0.15       Ramanujan
+     subclass of              M. Ruby        Asian Journal      Year-2021                         Society of
+     Meromorphic                             of                                                   Mathematics
+                              Salestina                                                           And Mathematical
+     functions associated                    Mathematics and
+                              &S.Latha       Mathematical                                         Sciences
+       with(p,q)-derivative
+                                             Sciences
+7     On a class               P.Nandini&    GIS                V-9,I-1      Scopus     0.3        Wichmann
+      Of Harmonic              S.Latha       Science            Year-2020                          Verlag
+      univalent                              Journal
+      functions
+      associated
+      with(p,q)-
+      Salagean
+      derivative
+8     Coefficient              P.Nandini &   Palestine          V-9,I-1      Scopus    0.42        Palestine
+      inequalities             S.Latha       Journal of         Year-2020                          Polytechnic
+      For q-starlike                         Mathematics                                           university,
+      and q-convex                                                                                 Palestine.
+      Functions of
+      reciprocal
+      order
+    ii. National Journals
+
+Sl.No.       Title of the       Name(s)of    Name of the       Volume        WOS /       Impact     Publisher
+             paper              Author(s)    Journal           No. Issue     Scopus/     Factor
+                                                               No.           Both
+                                                               Year
+1            A Note on          P.Nandini    Advances          V-20,I-11,    WOS                    Mili
+             Meromorphic           &         and               Year-2021                            publications
+             Functions          S.Latha      applications
+             Associated                      in
+             with(p,q)-                      Mathematical
+             Ruscheweyh                      Sciences
+             Derivative
+
+2            Co effiicient      P.Nandini    Journal of        V-15,I-4,     WOS                    Rajasthan
+             Inequalities          &         Rajasthan         Year-2016                            Academy of
+             For classes of     S.Latha      Academy of                                             physical
+             q-Starlike and                  physical                                               sciences,
+             q-convex                        sciences                                               Jaipur
+             functions
+             Usingq-
+             derivative
+         iii. Conferences: Nil
+
+
+         iv. Workshops/Conferences Attended
+
+Sl.No.       Name of the workshop/Conference                  Organizer                          Date
+1            Five Day Faculty development programme on        Department of Mathematics          16-12-2024 to 20-12-2024
+             Algebraic structure                              Nesamony Memorial Christian
+                                                              College, Marthandam, Tamil
+                                                              Nadu.
+2            Five Days online Faculty Development             Department of Mathematics          25-07-23 to 29-07-23
+             Programme on Advanced and Technical              Presidency University, School of
+             Computing with MATLAB                            Engineering,
+3                                                                                                14-12-22 to 20-12-22
+           Short-TermT raining Program on Computational      CoE-Modeling of Dynamical
+           Techniques for Research using SCILAB and          Systems, Department of
+           MATLAB                                            Mathematics,CMRInstituteof
+                                                             Technology, Bengaluru
+
+
+4            Three days workshops on Python Programming    VTU in association with RV            07-12-22 to 09-12-22
+             For engineering Mathematics                   College of Engineering,
+                                                           Bengaluru
+5            Five day online Faculty development programme All India Council for Technical       19-09-22 to 23-09-22
+             on Inculcating Universal human values in      Education
+             Technical Education
+6            Online Course on Computational Mathematics    Department of Mathematics,            01-08-22 to 12-08-22
+             for data science                              Global Academy of Technologyin
+                                                           association with Indian Institute
+                                                           Of Institution of Technology,
+                                                           Allahabad
+7            International Faculty development Programme   Department of Applied science,        10-10-22 to 14-10-22
+             on Productive scientific Discourse            Vidya Academy of Science and
+                                                           Technology, Kilimanoor
+8            International conference on special           Department of                         22-12-2021 to 24-12-2021
+             Functions and Applications                    Mathematics & IQAC,
+                                                           University of Kerala
+9            Online Elementary ATAL Faculty development    Samrat Ashok Technological            23-08-21 to 27-08-21
+             programme on Computational Oriented           Institute
+             Numerical Analysis
+10           International Conference on Advances in       IMRF Institute of Higher              16-04-2021 to17-04-2021,
+             MathematicsandComputerscience2021             EducationandResearch,
+                                                           Vijayawada,
+11                                                                                               18-01-21 to 22-01-21
+           ATAL online Faculty Development Programmeon Sri Jayachamarajendra College of
+           Mathematics for Machine learning            Engineering JSS Science and
+                                                       Technological University
+12           International Conference on special functions    Department of Mathematicsand       22-12-2020 to 23-12-2020
+             and Applications                                 Computer Science,
+                                                               Babu Banarasi Das University,
+                                                              Lacknow ,India.
+13           International virtual Conference on Bridging     Department of Mathematics,         18-12-20 to 19-12-20
+             Innovative Trends in Mathematics ,Engineering    Bannari Amman Institute of
+             &Technology                                      Technology, Sathyamangalam,
+                                                              Tamil Nadu
+14           Five days online faculty development programme Department of Mathematics,           13-07-20 to 17-07-20
+             On Role of Mathematics in academic research    Vemana IT, Bengaluru
+             and Technology
+
+15           Two day international web conference on          Department of                      27-08-2020 to 28-08-2020
+             Research Trends in Applied Science,              Mathematics Pasumpon
+             Engineering and Technology                       Muthuramalinga
+                                                              Thevar College, Usilampatti.
+16           Two-Day                                          Dept. of Mathematics,              10-07-20 to 11-07-20
+             National Level webinar on “RecentAdvancesin      Narajole RajCollege,
+             Pure & Applied                                   Paschim Medinipur
+             Mathematics
+17           One week faculty development programme on        Department of                      28-01-19 to 02-02-2019
+             Emerging Trends in Mathematics and Its           Mathematics, Ramaiah
+             applications                                     Institute of Technology,
+                                                              Bangalore
+18              Two Day National Conference on Geometric           Department of                  29-01-2018 to 30-01-2018
+                Function Theory and Its Applications               Mathematics, Yuvaraja’s
+                                                                   College, Mysore
+
+19              International Conference on Mathematical           Department of Mathematics,     17-11-2017 to 18-11-2017
+                Impacts in Science and Technology                  Bannari Amman Institute of
+                                                                   Technology, Anna University,
+                                                                   Chennai.
+         v. Workshops/Conference (Organized):
+      Sl. No.  Name of the Workshop       Organized by               Date of Workshop                             Role
+      1        Three Day Faculty          Department of Mathematics, 29-07-2024 to 31-07-2024                    Coordinator
+               Development Programme on JSS ATE, Bengaluru.
+               “Capacity Building for
+               Faculty of Mathematics”
+      2        Two Day Faculty            Department of Mathematics, 29-06-2022 to 30-06-2022                    Coordinator
+               Development Programme on JSS ATE, Bengaluru.
+               “Problem Solving Using
+               Python Programming”
+
+          vi. ConferenceAttended(thosesponsoredbyAICTE/ISTE/IETE/TEQIPoranyothersponsoringbody):Nil
+
+
+     9.   Details of NPTEL/COURSERA courses completed
+
+      Sl.No.       Name of the subject            Organized by                  Date of completion/Award         Grade/Marks
+      1            Introduction to Calculus       University of Sydney          31-07-2021                       90%
+
+      2            Matrix Methods                 University of Minnesota       12-02-2021                       96.66%
+
+      3            Matrix Analysis with           NPTEL                         Sep-Nov2020                      96%
+                   Applications
+      4            Graph Theory                   NPTEL                         Jan-March2020                    100%
+      5            Introduction to complex        Wesleyan University           28-07-2020                       98.10%
+                   Analysis
+      6            Matrix Algebra for Engineers   Honkong Universityof          29-05-2020                       100%
+                                                  Science
+      7            Advanced Engineering           NPTEL                         Jan-April2019                    63%
+                   Mathematics
+
+
+     10. Membership of Professional Bodies:
+
+           1.    Example:1.Life Membership in Indian Society for Technical Education(MISTE)
+
+
+     11. Any other information you will like to share about your professional experience
+
+
+
+
+            Dr.Nandini P
+           Assistant Professor, Department of Mathematics,
+           JSS Academy of Technical Education
+           Bangalore560060.
+                                              JSS Mahavidyapeetha
+                            JSS Academy of Technical
+                                   Education
+                      Dr. Vishnuvardhan Road, Srinivasapura post Bangalore
+                                            560060
+                                       www. Jssateb.ac.in
+
+
+                                               FACULTY PROFILE
+Department: Engineering Mathematics
+1.   Personal Details
+
+NAME                            Mrs. DHANYA P
+DEPARTMENT                      Mathematics
+DESIGNATION                     Assistant Professor
+PHONE                           +91 9902182564, +91 7892756584
+EMAIL ID                        dhanyap@jssateb.ac.in
+Date of Joining                 29-08-2018
+(JSSATEB)
+
+2.   Experience
+
+Total Experience in Years       Teaching: 07 Years                Industry: Nil              Research: Nil
+
+3.   Qualifications
+
+COURSES           SPECIALIZATION          Year of       INSTITUTION                          UNIVERSITY
+                                          Award
+B.Sc              P.M.Cs.                 2015          JSS College of Arts, Commerce        Mysore University,
+                                                        and Science, Mysore- 570025          Mysore Karnataka
+                                                        Karnataka INDIA
+M.Sc.             Mathematics             2017          Maharanis Science College for        Mysore University,
+                                                        Women, Mysore 570005                 Mysore Karnataka
+                                                         Karnataka INDIA
+Ph.D.             Number Theory           Pursuing      JSS Academy of Technical             Visvesvaraya Technological
+                                                        Education, Bangalore-560060          University, Belagavi
+                                                        Karnataka INDIA
+Post Doc.         -                       -             -                                    -
+
+4.   Research & Publications
+
+Papers Published in Web of         International: 01                         National: Nil
+Science indexed Journals
+Papers Published in SCOPUS         International: 02                         National: Nil
+indexed Journals
+Papers Published in other          International: Nil                        National: Nil
+Journals
+Papers Presented in                International: 01                         National: Nil
+Conferences / Symposium
+Books / Book chapters Published    Name of the book: Nil
+                                   Publisher:
+                                   Year of Publication:
+5.    Research Guidance
+
+PhD Guide? Give field &                  NO                                       University:
+University
+PhDs / Projects Guided                   Nil                                      Projects at Master’s Level: 00
+                                                                                  Projects at Bachelor’s Level: 00
+
+6.    Grants
+
+      i. Funds Received (Projects) : Nil
+      ii. Patents: Nil
+      iii. Consultancy: Nil
+7.    Awards Received: Nil
+
+8.    Publications
+      i. International Journals
+
+Sl.       Title of the paper        Name(s) of       Name of the       Volume No.       WOS / Scopus       Impact     Publisher
+No.                                 Author(s)        Journal           Issue No.        / Both             Factor
+                                                                       Year
+1         Identities on             K M Nagaraja     Notes on          Vol: 26          WOS                -          Bulgarian
+          generalized               Dhanya P         Number theory     Issue No. :3                                   Academy of
+          Fibonacci and                              and Discrete      Year:2020                                      Science
+          Lucas Number                               Mathematics
+2         A Note on                 Dhanya. P, K.    Palestine         Vol. 10          Scopus             0.45       Palestine
+          D’Ocagne’s                M. Nagaraja      Journal of        Issue 2                                        Polytechnic
+          Identity on               and P. Siva      Mathematics       year2021,                                      University
+          Generalized               Kota Reddy                         Pg. no. 751–
+          Fibonacci and                                                755
+          Lucas numbers
+3.        Schur Convexities         K M Nagaraja                       Vol. 26          Scopus             -          The Jangjeon
+          of Ratio of one           Sampathkumar      Proceedings of   Issue 2                                        Mathematical
+          parameter power           R                the Jangjeon                                                     Society
+                                    Chethankumar                       year2023,
+          Exponential and its                        Mathematical      Pg. no. 161–
+          Invariant                 GD
+                                                     Society
+                                    Dhanya P                           168
+      ii. National Journals : Nil
+
+      iii. Conferences: Nil
+
+      iv. Workshops /Conferences Attended
+
+Sl. No.        Name of the workshop / Conference                   Organizer                        Date
+1           2nd International Conference on Emerging trends in
+            engineering and applied Science(ICETEA-2024)         SJC Institute of technology       18/09/2024 - 19/09/2024
+
+2
+            Capacity Building for faculty of Mathematics         JSS Academy of Technical          29/07/2024 - 31/07/2024
+                                                                 education-Bangalore
+
+3              Three days Workshop on Python Programming for
+               Engineering Mathematics                           R V college of Engineering,       07/12/2022 - 09/12/2022
+                                                                 Bangalore
+
+4              A Two- day Webinar on Algebra, Analysis and         Bankura University               13-08-20 To 14-08-2020
+               Topology
+5              Today’s Tools for Tomorrows Teaching                Department of Education, IDE,    30-07-2020
+                                                                   University of Madras
+6              Exploring ICT initiatives in Higher Education       The National College,            13-07-2020 To 17-07-2020
+                                                                   Bangalore
+7              Application of Probability and Statistics in        AMC Engineering College,         11-07-2020
+               Speech recognition                                  Bangalore
+
+8              Mathematical Preservatives on Computational         MSRIT, Bangalore                 06-07-2020 To 10-07-2020
+               Science and Engineering
+9                Introduction to MAPLE 2020                     Binary Semantics                    29-06-2020
+
+
+10               4th Alterman Conference –cum-Workshop on       Manipal Institute of                08-07-2019 To 13-07-2019
+                 Computational and Geometric Algebra , And      Technology, Manipal
+                 Workshop on Khelar- Calculus
+     v. Workshops / Conference (Organized):
+Sl. No.    Name of the workshop / Conference                    Organizer                           Date
+1
+                National Mathematics Day                      JSS Academy of Technical           21/12/2024 - 21/12/2024
+                                                              education-Bangalore
+
+
+      vi. Conference/ FDP Attended (those sponsored by AICTE / ISTE /IETE /TEQIP or any other sponsoring body):01
+
+Sl.    Tittle                                                   Ordanised by                      Date             Grade/marks
+No.
+1      ARTIFICIAL INTELLIGENCE IN DRUG                          Seven Hills College of            20/09/2021 to    65%
+       REPURPOSING AND POL YPHAR MACOLOGY                       Pharmacy                          24/09/2021
+9.    Details of NPTEL / COURSERA courses completed
+
+Sl. No.         Name of the subject                   Organized by                       Date of                 Grade / Marks
+                                                                                         completion /
+                                                                                         Award
+1               Writing and Editing: Word Choice      University of Michigan             Oct 29 2021             85%
+                and Word Order
+2               Introduction to PicsArt for Social    Coursera Project Network           Jul 24 2 02 1            100%
+                Media Marketing
+3               Introduction to Graph Theory          University of California San       J un 30, 2 02 1         95.53%
+                                                      Diego and HSE
+                                                      University
+4               Multivariable Calculus                IIT Roorkee, NPTEL                 Mar 2021                72%
+5               Data Science Math skills              Duke University, COURSERA          11-09-2020              86.40%
+6               Matri x Method                        University of Minesota,            04-09-2020              90.60%
+                                                      COURSERA
+7               Fibonacci and the Golden Ratio        The Hong Kong University of        27-08-2020              83.30%
+                                                      Science and Technology,
+                                                      COURSERA
+8               Matri x Algebra for Engineers         The Hong Kong University of        27-08-2020              72.50%
+                                                      Science and Technology,
+                                                      COURSERA
+9               MATL AB Programming and               IIT Madras, NPTEL                  Jan 2020                78%
+                Numerical Computation
+10              Introduction to Abstract and Linear   IIT Kharagpur, NPTEL               NOV 2019                56%
+                Algebra
+
+
+10. Membership of Professional Bodies:
+
+           1. Life Membership in The Association of Mathematics Teachers of India(AMTI)
+
+
+11. Any other information you will like to share about your professional experience
+
+
+
+
+Dhanya P
+Assistant Profe ssor
+Department of Mathematics
+JSS Academy of Technical Education
+Bangalore 560060
+                                             JSS Mahavidyapeetha
+                         JSS Academy of Technical Education
+                        Dr.Vishnuvardhan Road, Srinivasapura post Bangalore-560060
+                                               www.jssateb.ac.in
+
+
+
+                                               FACULTY PROFILE
+ Department: Mathematics
+ 1.    PersonalDetails
+
+NAME                           ROOPINI R
+DEPARTMENT                     Mathematics
+DESIGNATION                    Assistant Professor
+PHONE                          +91 9148877957
+EMAILID                        roopinir@jssateb.ac.in
+Date of Joining                06-12-2025
+(JSSATEB)
+
+
+
+ 2.    Experience
+
+Total Experience in Years      Teaching:4Years                Industry:Nil        Research:Nil
+
+
+ 3.    Qualifications
+
+COURSES             SPECIALIZATION      Year of      INSTITUTION                  UNIVERSITY
+                                        Award
+B.Sc.               Physics,            2013         JSS Women’s college          Mysore University,
+                    Chemistry,                       Chamarajnagar                Karnataka
+                    Mathematics
+B.Ed                Physics &           2014         JSS College Chamarajnagar    Mysore University,
+                    Mathematics                                                   Karnataka
+
+M.Sc.               Mathematics         2017         Dr.B.R.Ambedkar PG center,   Mysore University,
+                                                     Chamarajnagar                Karnataka
+

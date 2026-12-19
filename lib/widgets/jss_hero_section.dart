@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../theme/jss_theme.dart';
 
 class JSSHeroSection extends StatelessWidget {
@@ -35,9 +36,9 @@ class JSSHeroSection extends StatelessWidget {
             decoration: BoxDecoration(
               gradient: LinearGradient(
                 colors: [
-                  JSSColors.primaryMaroon.withValues(alpha: 0.92), // Bottom rich maroon for CTA & text
-                  JSSColors.primaryMaroon.withValues(alpha: 0.50), // Mid section: college photo clearly visible
-                  Colors.black.withValues(alpha: 0.65),          // Top section: bold dark gradient for clear header visibility
+                  JSSColors.background.withValues(alpha: 0.92),
+                  JSSColors.background.withValues(alpha: 0.78),
+                  JSSColors.background.withValues(alpha: 0.62),
                 ],
                 begin: Alignment.bottomCenter,
                 end: Alignment.topCenter,
@@ -56,7 +57,11 @@ class JSSHeroSection extends StatelessWidget {
                     children: [
                       IconButton(
                         onPressed: () => Scaffold.of(context).openDrawer(),
-                        icon: const Icon(Icons.menu, color: Colors.white, size: 26),
+                        icon: const Icon(
+                          Icons.menu,
+                          color: JSSColors.primaryMaroon,
+                          size: 26,
+                        ),
                         tooltip: 'Open Menu',
                         padding: EdgeInsets.zero,
                         constraints: const BoxConstraints(),
@@ -68,7 +73,10 @@ class JSSHeroSection extends StatelessWidget {
                         decoration: BoxDecoration(
                           shape: BoxShape.circle,
                           color: JSSColors.surfaceWhite,
-                          border: Border.all(color: JSSColors.goldenAccent, width: 1.5),
+                          border: Border.all(
+                            color: JSSColors.goldenAccent,
+                            width: 1.5,
+                          ),
                           boxShadow: [
                             BoxShadow(
                               color: Colors.black.withValues(alpha: 0.3),
@@ -81,20 +89,22 @@ class JSSHeroSection extends StatelessWidget {
                         child: Image.asset(
                           'assets/images/logo.png',
                           fit: BoxFit.cover,
-                          errorBuilder: (context, error, stackTrace) => Image.asset(
-                            'assets/images/logo.jpeg',
-                            fit: BoxFit.cover,
-                            errorBuilder: (context, error2, stackTrace2) => const Center(
-                              child: Text(
-                                'JSS',
-                                style: TextStyle(
-                                  color: JSSColors.primaryMaroon,
-                                  fontWeight: FontWeight.bold,
-                                  fontSize: 11,
-                                ),
+                          errorBuilder: (context, error, stackTrace) =>
+                              Image.asset(
+                                'assets/images/logo.jpeg',
+                                fit: BoxFit.cover,
+                                errorBuilder: (context, error2, stackTrace2) =>
+                                    const Center(
+                                      child: Text(
+                                        'JSS',
+                                        style: TextStyle(
+                                          color: JSSColors.primaryMaroon,
+                                          fontWeight: FontWeight.bold,
+                                          fontSize: 11,
+                                        ),
+                                      ),
+                                    ),
                               ),
-                            ),
-                          ),
                         ),
                       ),
                       const SizedBox(width: 10),
@@ -104,7 +114,7 @@ class JSSHeroSection extends StatelessWidget {
                           Text(
                             'JSS CONNECT',
                             style: TextStyle(
-                              color: JSSColors.goldenAccent,
+                              color: JSSColors.primaryMaroon,
                               fontWeight: FontWeight.bold,
                               fontSize: 15.5,
                               letterSpacing: 1.2,
@@ -113,7 +123,7 @@ class JSSHeroSection extends StatelessWidget {
                           Text(
                             'JSSATE Bengaluru',
                             style: TextStyle(
-                              color: Colors.white,
+                              color: JSSColors.textMuted,
                               fontSize: 11,
                               fontWeight: FontWeight.w600,
                             ),
@@ -124,18 +134,29 @@ class JSSHeroSection extends StatelessWidget {
                       IconButton(
                         onPressed: () {
                           ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(content: Text('Search feature'), behavior: SnackBarBehavior.floating),
+                            const SnackBar(
+                              content: Text('Search feature'),
+                              behavior: SnackBarBehavior.floating,
+                            ),
                           );
                         },
-                        icon: const Icon(Icons.search, color: Colors.white, size: 22),
+                        icon: const Icon(
+                          Icons.search,
+                          color: JSSColors.primaryMaroon,
+                          size: 22,
+                        ),
                         tooltip: 'Search',
                         padding: EdgeInsets.zero,
                         constraints: const BoxConstraints(),
                       ),
                       const SizedBox(width: 12),
                       IconButton(
-                        onPressed: () => onNavigateTab(2), // Updates tab
-                        icon: const Icon(Icons.notifications_outlined, color: Colors.white, size: 22),
+                        onPressed: () => onNavigateTab(3), // Circular tab
+                        icon: const Icon(
+                          Icons.notifications_outlined,
+                          color: JSSColors.primaryMaroon,
+                          size: 22,
+                        ),
                         tooltip: 'Notifications',
                         padding: EdgeInsets.zero,
                         constraints: const BoxConstraints(),
@@ -147,7 +168,10 @@ class JSSHeroSection extends StatelessWidget {
                   Row(
                     children: [
                       Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 8,
+                          vertical: 3,
+                        ),
                         decoration: BoxDecoration(
                           color: JSSColors.goldenAccent,
                           borderRadius: BorderRadius.circular(4),
@@ -164,7 +188,11 @@ class JSSHeroSection extends StatelessWidget {
                       const SizedBox(width: 8),
                       const Text(
                         '• Affiliated to VTU Belagavi',
-                        style: TextStyle(color: Colors.white70, fontSize: 11, fontWeight: FontWeight.w500),
+                        style: TextStyle(
+                          color: JSSColors.textMuted,
+                          fontSize: 11,
+                          fontWeight: FontWeight.w500,
+                        ),
                       ),
                     ],
                   ),
@@ -172,7 +200,7 @@ class JSSHeroSection extends StatelessWidget {
                   const Text(
                     'Inspiring Minds.\nBuilding Futures.',
                     style: TextStyle(
-                      color: JSSColors.surfaceWhite,
+                      color: JSSColors.primaryMaroon,
                       fontSize: 30,
                       fontWeight: FontWeight.bold,
                       height: 1.12,
@@ -180,7 +208,7 @@ class JSSHeroSection extends StatelessWidget {
                         Shadow(
                           offset: Offset(0, 1),
                           blurRadius: 4,
-                          color: Colors.black54,
+                          color: Colors.white70,
                         ),
                       ],
                     ),
@@ -189,14 +217,14 @@ class JSSHeroSection extends StatelessWidget {
                   Text(
                     'Official campus connectivity & information portal for prospective students, parents, and visitors.',
                     style: TextStyle(
-                      color: Colors.white.withValues(alpha: 0.95),
+                      color: JSSColors.textDark,
                       fontSize: 12.5,
                       height: 1.35,
                       shadows: const [
                         Shadow(
                           offset: Offset(0, 1),
                           blurRadius: 3,
-                          color: Colors.black45,
+                          color: Colors.white70,
                         ),
                       ],
                     ),
@@ -208,7 +236,10 @@ class JSSHeroSection extends StatelessWidget {
                       backgroundColor: JSSColors.goldenAccent,
                       foregroundColor: JSSColors.primaryMaroon,
                       elevation: 2,
-                      padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 10),
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 18,
+                        vertical: 10,
+                      ),
                       shape: RoundedRectangleBorder(
                         borderRadius: BorderRadius.circular(8),
                       ),
@@ -216,7 +247,10 @@ class JSSHeroSection extends StatelessWidget {
                     icon: const Icon(Icons.explore, size: 16),
                     label: const Text(
                       'Explore Admissions & Campus',
-                      style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        fontSize: 13,
+                      ),
                     ),
                   ),
                   const SizedBox(height: 10),

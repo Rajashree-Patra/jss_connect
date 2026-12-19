@@ -1,0 +1,376 @@
+Electronics & Instrumentation Engineering
+Official source: https://jssateb.ac.in/ei_engg
+
+JSS Mahavidyapeetha
+
+JSS Academy of Technical Education, Bengaluru
+Approved by All India Council for Technical Education (AICTE), New Delhi. Recognized under 2(f) University Grants Commission
+(UGC), New Delhi Affiliated to Visvesvaraya Technological University (VTU) Belagavi, Karnataka. Recognized by Govt. of
+Karnataka.
+
+Electronics and Instrumentation Engineering
+UG Program – NBA Accredited up to 30.06.2025
+
+Electronics and Instrumentation Engineering
+Block B
+
+Introduction
+The Department of Electronics and Instrumentation Engineering was established in the year 1997, affiliated to Visvesvaraya
+Technological University, Belagavi, Karnataka with an intake of 60 students. The Department is also recognized as research
+centre to offer Ph.D. programme. The primary objective of the department is to equip students to cater Industry/Societal needs.
+Curricular Aspects: The department is continuously striving towards to meet the ever-changing needs of industry with its
+innovative curriculum structure. This includes; • Continuous interactions with industry professionals through Department Advisory
+Board (DAB). • Internship opportunities for students to get familiar with industry environment. • Industry collaborative projects to
+meet the present technological advancement.
+Teaching-Learning & Evaluation: The department is practicing the Outcome Based teaching pedagogy since 2007. • It includes
+defining Course Outcomes (COs) in line with Programme Outcomes (POs) & their attainment. • Departments promotes faculty to
+use Activity Based Learning (ABL), Problem Based Learning (PBL),etc. • Delivery of Content Beyond Syllabus (CBS) by industry
+experts. • Department offers Value Added Programmes (VAP) to enhance their skill sets in cutting edge technologies.
+Research, Innovations & Collaboration: The department is recognized as research centre from 2012 with the provision for Ph.D.
+(Full Time / Part Time) admission. The department provides research facilities for research scholars to carry out research in their
+specific area. Students and research scholars are encouraged to take up inter disciplinary research in various domains like Signal
+& Image Processing, Wireless Sensors Network, Artificial Intelligence and Machine Learning. The department has association
+with professional bodies, such as Instrumentation Society of India (ISoI), ISTE and IETE.Both students and faculty are members
+of these societies. Various technical activities are conducted under these professional bodies. association with professional
+bodies are also being used for the holistic growth of the department.
+Student Support and Progression: The department provides platform for effective interaction between Alumni & students.
+Pre-placement activities to train the students in aptitude, logical thinking and communication skills. Department encourages the
+students for their participation in co-curricular and extra-curricular activities. It also promotes higher studies in India & abroad by
+conducting various awareness programmes on GATE, GRE & TOFEL etc. The department has a professional students’
+association “INSTRA” under which a techno-cultural fest “Anantham” and a state level project exhibition & technical paper
+presentation “Sanrachana” are organized every year. The department also has a socio-welfare unit “ABHYUDAYA” which is
+coordinated by students
+Department has well qualified and highly experienced faculty members with rich experience in research in allied domains. Special
+fund is released as per faculty request to promote publications in International Journals/Conferences and Faculty Development
+Programs in their area of interest.
+
+Message From HOD
+Dr.K S Bhanumathi
+Associate Professor & Head
+hodeie@jssateb.ac.in : +91-9844892926
+Over more than two decades, the Department of Electronics & Instrumentation Engineering is providing an enviable opportunity to
+engineering aspirants for pursuing career in multidisciplinary fields. The Department focuses on policy of imparting quality
+education with an ultimate goal of student satisfaction through involvement of dedicated and empowered faculty. At the same
+time, emphasis is also given to research and knowledge creation. The Department is excelling with regular University ranks, good
+placement of students in reputed industries and strong alumni base. With this foreword, on behalf of the Dept. of E & IE, I
+welcome the students to the Department and assure them of cooperation throughout their career building.
+Vision
+? To become globally competent in the field of Electronics and Instrumentation Engineering through education, research &
+personality development.
+
+Mission
+? Provide quality education by enriching students with technical knowledge and skills through holistic learning environment and
+state-of-the-art facility.
+? Encourage students to pursue higher education and engage themselves in research and development.
+? Instill students with professionalism and ethics who can work to fulfill the needs of industry & society.
+Program Educational Objectives
+# | | Program Educational Objectives:-The Graduates will be able to: |
+PEO - 1 | | To strengthen the concepts and fundamentals of Instrumentation Engineering. |
+PEO - 2 | | To prepare graduates for the design and development of innovative instrumentation systems through value added
+courses and workshops. |
+PEO - 3 | | To prepare graduates for successful career in Instrumentation industries and R&D organization to solve engineering
+problems. |
+PEO - 4 | | To prepare graduates who will exhibit teamwork & leadership with effective communication skills in inter-disciplinary
+projects. |
+Program Specific Outcomes
+# | | Program Specific Outcomes :-The Graduates will be able to: |
+PSO-1 | |
+Able to analyze and interpret experiments to apply creativity in the design and implementation of instrumentation and automation
+systems.
+|
+PSO-2 | |
+Able to utilize appropriate knowledge, skills and modern tools for designing advanced instruments in multidisciplinary environment
+to cater to industrial and societal needs.
+|
+Department Advisory Board / Committee
+The department Academic advisory committee comprises HOD, senior faculty, one external academician, one member from
+industry and one internal academician. The committee will review the academic quality and suggest improvements in the related
+areas.
+# | | NAME WITH DESIGNATION | | CATEGORY |
+1
+||
+Dr. P Mallu
+Principal,
+JSS Academy of Technical Education, Bengaluru
+E-mail: principal@jssateb.ac.in, Ph No: 9480057349
+||
+Internal Academician Chairman
+|
+2
+||
+Dr. K S Bhanumathi
+Associate Professor & Head,
+Dept. of E&IE JSSATE, Bengaluru
+||
+Internal Academician Convener
+|
+3
+||
+Mr. Prashanth D Mahajan
+BGK Medical Technologies & Solutions,
+Bengaluru
+||
+Parent-Member
+|
+4
+||
+Mr. Ravi Bhat
+Impact Engineering Solutions Private Limiited, Bengaluru
+||
+Industry Representative - Member
+|
+5
+||
+Dr. S C Prasanna kumar
+Professor, Dept. of E&IE,
+RV College of Engineering, Bengaluru
+||
+External Academician
+|
+6
+||
+Ms. Apoorva Hegde
+Blu Tech Talent Plus LLP., Bengaluru
+||
+Alumnus Member
+|
+7
+||
+Ms. Samruddhi R
+7th Sem Student, Dept. of E&IE,JSSATE, Bengaluru
+||
+Student
+|
+8
+||
+Mr. Nischith Gowda.
+7th Sem Student, Dept. of E&IE,
+JSSATE, Bengaluru
+||
+Student
+|
+9
+||
+Dr. Nagesha .
+Associate Professor, Dept. of Electronics & Instrumentation Engineering
+JSSATE, Bengaluru
+||
+Internal Academician
+|
+9
+||
+Mrs. Shilpa H R .
+Asst. Professor, Dept. of Electronics & Instrumentation Engineering JSSATE, Bengaluru
+||
+Member & Co-Ordinator
+|
+
+Program Assessment Committee
+The following are the roles of the Program Assessment Committee:
+1. Assist in framing Course Outcomes and mapping COs to POs / PSOs. 2. Contribute in the Teaching Learning Process of the
+program. 3. Suggest the additional assessment techniques other than CIE. 4. Verify the course and program attainment process.
+5. Verify the action plans and their attainment in each course. Program Assessment Committee:
+1. Dr.K S Bhanumathi ( HOD ) - Chairman
+2. Dr. Sharada S Dambal ( Assistant Professor ) - Member
+3. Mrs. Shilpa H R ( Assistant Professor ) - Convener
+Infrastructure and Facilities
+
+Details on Lab facilities
+Name of the Laboratory | | Name of the Important Equipment |
+Analog Electronics Laboratory | | Dual trace oscilloscope, Regulated power supply, Analog IC trainer kits, Analog IC tester,
+Function generators. |
+Digital Electronics Laboratory | | Digital storage oscilloscope, Dual trace oscilloscope, Regulated power supply, Digital IC trainer
+kits, Digital IC tester, Function generators. |
+Computer Laboratory | | Logic Analyzer, DSP kits, FPGA kits, Interfacing modules, ARM CORTX kits. |
+Instrumentation & Process Control Laboratory | | Programmable Logic Controller, Temperature analyzer, Flow analyzer, Level
+analyzer, Bottle filling system.AC & DC bridges, LCR-Q meter, Dual Trace Oscilloscope, Function Generator, Regulated power
+supply |
+
+Additional Lab Facility
+Name of the Laboratory | | Name of the Important Equipment |
+AIoT Skill Lab | |
+STM32 ARM Cortex M4 Microcontroller Unit with IoT Connectivity, STMicroelectronics Edge AI Developer Kit & NanoEdge AI Edu
+Pack, Sensors Bundle: Air Quality, Soil Moisture, Motion & Vibration, Light, Temperature & Humidity, PIR, Ultrasonic, Pressure,
+Proximity, Pulse Oximeter, ECG Sensor Module, Gas Sensor, Interfaces-Motors, OLED display, MicroSD Card Data logger, HP
+Pro tower 280 G9 PCI Desktop Computers |
+
+Class Rooms
+Department has four spacious class rooms with adequate seating capacity. Each class room is provided with Computer system,
+LCD Projector with screen facility for Audio/ Visual purpose. In addition Green glass board and Podium are provided in each class
+rooms.
+
+Department Library
+The EIE Dept. Library has good collection of books related curriculum, competitive exams and general. They are available
+exclusively to students, faculty and researchers of the department. It has more than 1500 text books and reference books, project
+reports, seminar reports, CDs, and previous years’ VTU question papers.
+Photo Gallery
+Analog Electronics Lab
+Digital Electronics Lab
+Computer Lab
+Process Control Lab
+Instrumentation Lab
+Library
+Library
+Library
+Classroom
+Tecahing Faculty
+# | | Faculty Name | | Qualification (Specialization) | | Desig. | | Exp. Yrs | | DOJ | | Nature of Association | | Profile | | Email-Id |
+1 | | Dr. Thejaswini P | | B.E.,M.Tech.,Ph.D. (VLSI Design and Embedded system design) | | Professor | | 18.6 | | 31-08-2007 | |
+Regular | | Click Here | | thejaswinip @jssateb.ac.in |
+2 | | Dr. Nagesha | | B.E., M.Tech.,Ph.D. (Wireless sensor networks) | | Associate Professor | | 26 | | 12/07/2001 | | Regular | | Click
+Here | | nagesha @jssateb.ac.in |
+3 | | Dr. K S Bhanumathi | | B.E., M.Tech.,Ph.D. (Signal Processing) | | Associate Professor & Head | | 19 | | 10/07/2005 | | Regular
+| | Click Here | | bhanumathiks @jssateb.ac.in |
+4 | | Mr. B R Renukumar | | B.E., M.Tech. (Biomedical medical instrumentation) | | Assistant Professor | | 30 | | 09 /11/2002 | |
+Regular | | Click Here | | brrenukumar @jssateb.ac.in |
+5 | | Mrs. Harshitha S | | B.E., M.Tech. (Signal Processing and VLSI) | | Assistant Professor | | 10 | | 29/07/2015 | | Regular | | Click
+Here | | harshithas @jssateb.ac.in |
+6 | | Mrs. Sowmya M S | | B.E., M.Tech. (Signal processing, Image processing) | | Assistant Professor | | 10 | | 01/10/2016 | |
+Regular | | Click Here | | sowmya_ms @jssateb.ac.in |
+7 | | Mrs. Nagarathna N | | B.E., M.Tech. (Digital Electronics and Communication) | | Assistant Professor | | 8 | | 05/10/2016 | |
+Regular | | Click Here | | nagarathna @jssateb.ac.in |
+8 | | Dr. Sharada Suresh Dambal | | B.E., M.Tech.,Ph.D. (Electronics and Instrumentation Engineering) | | Assistant Professor | | 3
+| | 07/5/2024 | | Regular | | Click Here | | sharadadambal @jssateb.ac.in |
+9 | | Mrs. Shilpa H R | | B.E., M.Tech. ( Electronics and Communication) | | Assistant Professor | | 3.8 | | 24/05/2024 | | Regular | |
+Click Here | | shilpahr @jssateb.ac.in |
+Technical Staff
+# | | Name | | Qualification | | Designation | | Exp.Yrs | | Email-ID |
+1 | | Mr. Srikantaswamy S C | | B.E | | Foreman | | 23.9 | | srikantaswamysc@jssateb.ac.in |
+2 | | Mr. Shivaprakash B | | Dip EEE | | Instructor | | 19.5 | | shivaprakashb@jssateb.ac.in |
+3 | | Mrs. Deepa Biradar | | Dip E&C | | Instructor | | 17 | | deepabiradar@jssateb.ac.in |
+4 | | Mr. Chandan. N | | Dip E&C | | Instructor | | 12 | | chandan@jssateb.ac.in |
+5 | | Mr. Lingaraju. M.N | | Dip ME | | Instructor | | 9 | | lingarajumn@jssateb.ac.in |
+Supporting Staff
+# | | Name | | Qualification | | Designation | | Exp.Yrs | | Email-ID |
+1 | | Mr. Mohan H P | | Dip ME | | Lab Helper | | 15 | | mohanhpjssate@gmail.com |
+2 | | Mr. Lokesh.B | | Dip EEE | | Lab Helper | | 15.5 | | lokeshb@jssateb.ac.in |
+3 | | Mr. Chandra Mouli. H.R | | B.A | | Attender | | 15 | | chandramoulihr@jssateb.ac.in |
+FDPs/Conferences/Workshops organized FDPs/Conferences/Workshops organized:Click Here to view Department Forum
+
+PROFESSIONAL SOCIETY: INSTRUMENT SOCIETY OF INDIA(ISOI)
+The Society of Instrumentation professionals was established in the year 1970, with head quarters at Indian Institute of Science,
+Bangalore. Today it has six chapters at Delhi, Chennai, Hyderabad, Dehradun, Pune and cochin. It strives to act as a link between
+academic institutions and the instrumentation industry, by organising several programs. It also conducts programs for students
+and working professionals in the form of short term courses, symposia and topical reviews.
+
+OBJECTIVES
+a. To provide a forum for pooling the knowledge and experience of individuals, participants from scientific institutions and
+industrial organizations interested in promoting development of instruments and instrumentation systems.
+b. To act as an exchange bureau for dissemination of technical information by way of periodic and special publications, appraising
+the technical and scientific personnel in the industries as well as in research institutions, of the requirements in the field of
+instrumentation.
+
+BENIFITS
+1.Students will receive free journal copy throughout membership duration.
+2.Concession in registration fee for Conference/Symposium/Workshop organized by ISOI.
+
+PROFESSIONAL SOCIETY: INDIAN SOCIETY FOR TECHNICAL EDUCATION (ISTE)
+The Indian Society for Technical Education (ISTE) is the leading National Professional non-profit making Society for the Technical
+Education System in our country with the motto of Career Development of Teachers and Personality Development of Students
+and overall development of our Technical Education System.
+
+OBJECTIVES
+a. This Forum provides guidance and training to students to develop better learning skills and personality to exhibit technical skill,
+presentation skill, communication skill in organising various events for students in the technical field.
+b. providing quality training programmes to teachers and administrators of technical institutions to update their knowledge and
+skills in their fields of activity.
+c. to assist and contribute in the production and development of top quality professional engineers and technicians needed by the
+industry and other organisations.
+d. providing guidance and training to students to develop better learning skills and personality.
+
+BENIFITS
+1. A Member of a National Professional Organisation.
+2. Preference to attend short-term training programme for the academic excellence and to become eligible for career
+advancement opportunities.
+3. Getting monthly e-copy of ISTE Newsletter by email
+4. Quarterly Indian journal of Technical Education (at concessional rates).
+5. Many more publications for Self Development, Institution Development, etc.( at concessional rates).
+6. Eligible to participate in Chapter level, Section level and National Level Conferences, Workshops and other activities of your
+academic interest etc.
+PROFESSIONAL SOCIETY: INSTITUTION OF ELECTRONICS AND TELECOMMUNICATION ENGINEERS (IETE)
+The Institution of Electronics and Telecommunication Engineers (IETE) is India's leading recognised professional society devoted
+to the advancement of Science and Technology of Electronics, Telecommunication & IT. Founded in 1953. The IETE is the
+National Apex Professional body of Electronics and Telecommunication, Computer Science and IT Professionals. The IETE
+conducts and sponsors technical meetings, conferences, symposia, and exhibitions all over India, publishes technical journals
+and provides continuing education as well as career advancement opportunities to its members.
+
+OBJECTIVES
+a. To plan and organize technical programmes and activities, such as, special lectures, workshops, seminars, symposia,
+exhibitions etc for the benefit of student members on a regular basis.
+b. To provide a common platform for the student members to exchange ideas and information on the topics of their interest e.g.
+curriculum, employment / higher educational opportunities, emerging trends, new development etc;
+c. To facilitate technical visits / practical training / project work / employment, of the student members in R&D laboratories,
+industries, academic institutions etc;
+d. To encourage team work and the spirit of self-reliance among the student members;
+e. To serve as a focal point at the institution on all aspects of professional development of the student members.
+
+BENIFITS
+All the members of IETE Students Forum have priority for publishing their papers in Journal of Education. They can also subscribe
+for other publication of the IETE, viz. IETE Journal of Research and IETE Technical Review.
+Department Forum Activities:Click Here to view Research Initiatives
+
+Research Initiatives
+VTU Research Centre in the Department of Electronics & Instrumentation Engineering was started in the year 2012, with provision
+for Ph.D. (Full Time / Part Time), Integrated Ph.D. and M.Sc. (Engg.). Since then the research facility is available for research
+scholars to carry out research in their specific area. Students and research scholars are encouraged to take up inter disciplinary
+research in various domains like cryptography, Signal & Image Processing, Wireless Sensors Network, Deep Learning. Two
+faculty members are guiding Ph.D. students in various fields. Open Seminars for Research Scholars will be conducted at regular
+intervals to assess their Research progress.
+
+Ph.D. was awarded by VTU to the following Research Scholar of EIE Department Research centre.
+# | | Guide | | Research Scholar | | Area | | University | | Year of Award |
+1 | | Dr. D Jayadevappa | | Sharan Kumar | | Image Processing | | VTU, Belagavi | | 2018 |
+2 | | Dr. D Jayadevappa | | Subhodh S.Ingaleshwar | | Image Processing | | VTU, Belagavi | | 2020 |
+3 | | Dr. D Jayadevappa | | Manjula C | | Digital Automation | | VTU, Belagavi | | 2021 |
+4 | | Dr. D Jayadevappa | | Bhanumathi K.S | | Signal Processing | | VTU, Belagavi | | 2023 |
+5 | | Dr. D Jayadevappa | | Mamatha B Shetty | | Image Processing | | VTU, Belagavi | | 2024 |
+6 | | Dr. D Jayadevappa | | Komala K | | Signal Processing | | VTU, Belagavi | | 2024 |
+7 | | Dr. D Jayadevappa | | Sumana Achar | | Wireless Sensor Networks | | VTU, Belagavi | | 2024 |
+8 | | Dr. D Jayadevappa | | Duney D. Sham | | Energy Management Systems | | VTU, Belagavi | | 2025 |
+9 | | Dr. D Jayadevappa | | Sachin A. Urabinahatti | | Image Processing | | VTU, Belagavi | | 2025 |
+10 | | D. Maheshkumar | | Chethanraj Dongarsane | | Wireless Sensor Networks | | VTU, Belagavi | | 2023 |
+11 | | D. Maheshkumar | | Vijayalakshmi V | | Remote Sensing | | VTU, Belagavi | | 2024 |
+Research Guides and Areas Available for Ph.D Programs
+# | | Research Guide | | Area of Specialization |
+1 | | Dr. D Jayadevappa | | Medical Image Processing, Instrumentation & Measurements. |
+2 | | Dr. D Mahesh Kumar | | Biomedical Signal Processing |
+3 | | Dr. Sharada Suresh Dambal | | Biomedical Signal Processing, VLSI Design |
+4 | | Dr. Thejaswini P | | VLSI & Embedded Systems, Image Processing, H/W security |
+
+Industry Institute Interaction The department has signed MoU’s with GTTC on 21.11.2025 to provide
+students and faculty the internship, projects, industrial visits etc.
+Placements
+Department has a good placement record with an average placement percentage of more than 70%. The students of the
+department are provided placement training programs in both soft skills and domain specific skills. Students are placed in
+companies like Yokogawa, Siemens, Toyota, Bosch, Accenture, TCS, Infosys, Wipro etc.
+Particulars | | 2025-26 | | 2024-25 | | 2023-24 | | 2022-23 | | 2021-22 | | 2020-21 | | 2019-20 | | 2018-19 | | 2017-18 | | 2016-17 |
+No of students | | 63 | | 46 | | 29 | | 32 | | 43 | | 29 | | 39 | | 41 | | 42 | | 53 |
+No of students placed | | 22 | | 20 | | 13 | | 24 | | 34 | | 23 | | 22 | | 31 | | 27 | | 26 |
+Higher studies | | - | | 4 | | 7 | | 1 | | - | | 2 | | 1 | | 3 | | 4 | | 2 |
+Placement Details(Year Wise):Click Here to view Extra-Curricular Activities
+Students of the department are encouraged to participate in various co-curricular and extra-curricular activities. They are also
+encouraged to participate in intercollegiate fests and competitions. Extra-Curricular Activities :Click Here to view Events and
+Seminars / Workshops
+The department organizes regular events like industrial visits, workshops and seminars for the students to cater the practical
+knowledge.
+Events-Seminars-Workshops Details(Year Wise):Click Here to view Innovations by the Faculty in Teaching and Learning
+The Department faculty make use of various innovative pedagogical methods like E-Learning, Problem solving, Collaborative
+Learning, Case study & presentations, activity-based learning, simulations etc., in teaching & learning process in addition to
+traditional classroom teaching.
+Innovations Details :Click Here to view Distinguished Alumni
+The Department of Electronics & Instrumentation Engineering has over 1000 Alumni who are working in esteemed organizations
+and have got established in their career.
+Distinguished Alumni:Click here to view Publications
+Papers published in last Five years:
+International Journals | | International Conferences |
+110 | | 32 |
+Publications Details:Click here to view Department Newsletters NEWS LETTER 2025 ISSUE(Volume 10 /Issue 1/ 2025) :Click
+Here to view NEWS LETTER 2026 ISSUE(Volume 10 /Issue 2/ 2026) :Click Here to view
+JSSATEB WhatsApp Desk Typically replies quickly × Select enquiry topic: Admissions Courses & Fees Placements General Start
+WhatsApp Chat
+Hello! I'm Zeno, JSSATEB's AI Assistant. ✕
+
+Zeno
+JSSATEB AI Assistant ✕ Z Hello! I'm Zeno, JSSATEB's AI Assistant. I can help you with admissions, courses, fees, placements,
+and more. Courses Placements Admissions Powered by vINe AI · JSSATEB
+

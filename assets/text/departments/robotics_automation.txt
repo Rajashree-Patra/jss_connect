@@ -1,0 +1,781 @@
+Robotics & Automation
+Official source: https://jssateb.ac.in/pview/ra
+
+JSS Mahavidyapeetha
+
+JSS Academy of Technical Education, Bengaluru
+Approved by All India Council for Technical Education (AICTE), New Delhi. Recognized under 2(f) University Grants Commission
+(UGC), New Delhi Affiliated to Visvesvaraya Technological University (VTU) Belagavi, Karnataka. Recognized by Govt. of
+Karnataka.
+
+Robotics & Automation
+>--
+
+Robotics & Automation
+Block A
+
+Introduction
+The Department of Robotics and Automation at JSS Academy of Technical Education,Bengaluru was established in the year
+2021, to prepare students for the rapidly evolving world of intelligent machines and automated systems. The program focuses on
+developing skilled engineers capable of designing, building, and deploying robotic and automation solutions across industries.
+The curriculum blends mechanical design, electronics, control systems, artificial intelligence,machine vision, IoT, and industrial
+automation, providing students with strong inter disciplinary expertise. Emphasis is placed on hands-on learning through
+laboratories,industry projects, internships, and participation in national and international technical competitions.
+The department is equipped with modern laboratories and skill development facilities thatencourage innovation, research, and
+entrepreneurship. Students are trained to address real-world challenges in sectors such as manufacturing, healthcare, agriculture,
+service robotics,and smart infrastructure.With experienced faculty, industry collaborations, and active professional society
+engagement, the department aims to produce globally competent engineers ready tocontribute to Industry 4.0 and future
+intelligent automation ecosystems.
+
+Message From HOD
+Dr. Ramya M V
+Professor & Head
+hodrobotics@jssateb.ac.in : +91-9901624176
+I warmly welcome you to the Department of Robotics and Automation at JSS Academy of Technical Education, Bengaluru.
+Robotics and Automation represent the future of engineering, transforming industries through intelligent machines, smart
+manufacturing, and autonomous systems. Our department iscommitted to nurturing innovative engineers equipped with inter
+disciplinary knowledge inrobotics, artificial intelligence, control systems, and industrial automation. We emphasize experiential
+learning through modern laboratories, research initiatives,industry collaborations, internships, and student projects that solve
+real-world problems. Ourgoal is not only to impart technical knowledge but also to inspire creativity, ethical responsibility,
+teamwork, and lifelong learning. I encourage students to actively explore opportunities, participate in technical activities,
+anddevelop solutions that contribute positively to society. Together, let us build a future drivenby innovation and intelligent
+automation.
+
+Vision
+? “To be a Centre of excellence in the field of Robotics and Automation by emphasizing on quality education, training, research
+and inculcating human values to cater the needs of the industries and society.”
+
+Mission
+? M1:To equip the students with higher-order thinking and technical skills in Robotics and Automation through effective teaching
+learning methodologies.
+? M2:To educate and train the students with state of art technologies, industry institute interaction and promote research in the
+field of Robotics and Automation.
+? M3:To provide an ambience that facilitate self-learning, collaborative learning and acquire multidisciplinary knowledge.
+? M4:To encourage the students by nurturing creativity and innovation to launch start-ups and promote entrepreneurship
+Program Educational Objectives
+# | | Program Educational Objectives:-The Graduates will be able to: |
+PEO - 1 | | To prepare our graduates with a strong foundation for growth in professional career; pursue higher studies and
+research in Robotics & Automation |
+PEO - 2 | | To equip our graduates with the skills in the fields of Robotics & Automation |
+PEO - 3 | | To mould our graduates in the area of entrepreneurship, leadership, communication, team work, professional approach
+and ethics. |
+PEO - 4 | | To empower our graduates to stimulate life-long learning and inculcate professional growth in the field of Robotics &
+Automation |
+Program Specific Outcomes
+# | | Program Specific Outcomes :-The Graduates will be able to: |
+PSO-1 | |
+Gain knowledge and acquire skills to develop automated systems for industrial /societal applications.
+|
+PSO-2 | |
+Automate process /systems within realistic constraints.
+|
+Teaching Faculty
+# | | Faculty Name | | Qualification (Specialization) | | Desig. | | Exp. Yrs | | DOJ | | Nature of Association | | Profile | | Email-Id |
+1 | | Dr. RAMYA.M.V | | B.E.,M.Tech.,Ph.D. (Embedded Systems and IoT ) | | Professor & Head | | 15 | | 13-07-2022 | | Regular | |
+Click Here | | hodrobotics @jssateb.ac.in |
+2 | | Mr. K S MAHESH | | B.E.,M.Tech.,(Ph.D). (Maintenance Engineering) | | Assistant Professor | | 17 | | 13-09-2012 | | Regular | |
+Click Here | | ksmahesh @jssateb.ac.in |
+3 | | Ms. DEEKSHA B.S | | B.E.,M.Tech | | Assistant Professor | | 01 | | 17-09-2025 | | Regular | | Click Here | | deekshabs
+@jssateb.ac.in |
+Technical Staff
+# | | Name | | Qualification | | Designation | | Exp.Yrs | | Email-ID |
+1 | | Mrs. Ranjani S N | | BE(E&C) | | Instructor | | 12 | | ranjanisn@jssateb.ac.in |
+2 | | Mr. Niranjan N S | | BE(ME) | | Foreman | | 11 | | niranjanns@jssateb.ac.in |
+3 | | Mr. Gurumurthy S S | | ITI (Fitter) | | Helper | | 14 | | gurumurthyss@jssateb.ac.in |
+Supporting Staff
+# | | Name | | Qualification | | Designation | | Exp.Yrs | | Email-ID |
+1 | | Mr. Gurumurthy S S | | SSLC | | Lab Helper | | 13 | | gurumurthyss@jssateb.ac.in |
+Curriculum
+The curriculum of the program includes fundamentals as well as advanced courses that focus on imparting the technical
+know-how to the students, promote their problem-solving skills and innovation of new technologies. The theoretical and hands-on
+contents designed beyond the curriculum are going to help students acquire various skills necessary for designing and developing
+automated systems. Industrial training programs are designed to equip the students with hands on training in the fields of
+Robotics, Human Machine Interface, Machine vision, Machine Learning, Artificial Intelligence, Natural Language Processing,
+MATLAB and Python programming. Students are encouraged to take part and exhibit their talents in building innovative Robot
+models at national and international level competitions.
+Publications PUBLICATIONS DETAILS :Click Here to view What opportunities might it lead to?
+With an increasing demand for automation in almost every industry, specialisation in Robotics & Automation has created job
+opportunities in research and industrial needs. The graduates of this program may start their career as:
+? Modelling and design
+? Control engineer
+? Automation testing engineer
+? PLC and SCADA Engineer
+? Robotic application developer (Robot Programmer)
+? Quality and Production
+? Process Engineer
+? Hardware design engineer
+? Operation & maintenance of robot and associated equipment
+FDPs/Conferences/Workshops organized FDPs/Conferences/Workshops organized:Click Here to view Department Facilities
+Department FACILITY: Click Here to view Department INFRASTRUCTURE FACILITY: Click Here to view STUDENT
+ACHIEVEMENTS STUDENT ACHIEVEMENTS:Click Here to view INTERNSHIP DETAILS:Click Here to view INDUSTRIAL VISIT
+:Click Here to view Department ACHIEVEMENTS KSCST SANCTIONED PROJECTS:Click Here to view SPONSORSHIP
+RECEIVED:Click Here to view SKILL LAB SKILL LAB:Click Here to view E-Yantra:Click Here to view IEEE-Professional bodies
+IEEE (Professional bodies):Click Here to view PLACEMENT PLACEMENT Details:Click Here to view
+JSSATEB WhatsApp Desk Typically replies quickly × Select enquiry topic: Admissions Courses & Fees Placements General Start
+WhatsApp Chat
+Hello! I'm Zeno, JSSATEB's AI Assistant. ✕
+
+Zeno
+JSSATEB AI Assistant ✕ Z Hello! I'm Zeno, JSSATEB's AI Assistant. I can help you with admissions, courses, fees, placements,
+and more. Courses Placements Admissions Powered by vINe AI · JSSATEB
+                                                    JSS Mahavidyapeetha
+                           JSS Academy of Technical Education, Bengaluru
+                                          Department of Robotics and Automation
+
+
+
+                                                           FACULTY PROFILE
+
+    1.     Personal Details
+
+            NAME                                       Dr. Ramya M V
+     DEPARTMENT                                    Robotics and Automation
+     DESIGNATION                                     Associate Professor
+            PHONE                                        9901624176
+           EMAIL ID                                ramyamv@jssateb.ac.in
+TEACHING EXPERIENCE                                         10yrs
+INDUSTRY EXPERIENCE                                          NIL
+                                           6 years- Received Patent Grant on 30th April
+                                            2021 for the Ph.D work “Method And System For
+RESEARCH EXPERIENCE                         Performing Experiments In a Remote Laboratory”
+                                            by The Indian Patent Office. Patent No. 365876
+                                            for 20 years.
+
+
+    2.     Qualification
+
+    COURSES                               SPECIALIZATION                              INSTITUTION                   UNIVERSITY
+
+          Ph. D                    Embedded Systems and IoT                           MCE, Hassan                   VTU, Belgaum
+
+         M. Tech            Computer Applications in Industrial Drives                MCE, Hassan                   VTU, Belgaum
+
+          B.E               Electronics & Communication Engineering                   VVCE, Mysuru                  VTU, Belgaum
+
+
+    3.     Membership of Professional Bodies:
+
+    1.     IEEE Senior Membership            Member number: 96342630
+
+    2.     Associate Member: International Research Association, England
+
+
+
+    4.     Awards :
+Sl.No          Award Title                                               Date Received                  Award issuing authority/ Body /
+                                                                                                        Organization
+    1.            2nd Best Project with Rs.30,000/- Cash prize for       Oct 25th, 2017 and Oct 26th,   YASAKAWA Company,
+                  “WI-FI Controlled Automatic Food Maker”                2017                           Bangaluru and NIE, Mysuru
+    2.            1st Best Product Demo with Rs.2500/- cash prize        Oct 2nd 2021                   IEEE Region 10 Humanitarian
+                  for “Labzcon: Remote Laboratory for Engineering                                       Technology
+                  Education”
+    3.            Best Paper Award with cash prize of 1,000/- for        May 17th 2018                  GSSSIETW, Mysore
+                  “Surface Water Analyzer and Notifier (SWAN) ”
+    4.            Best project with cash prize of 1,000/- for “IOT       April 29th 2019                GSSSIETW, Mysore
+                  Based wearable smart health monitoring system”
+    5.            Indian Women Achiever Award 2021                       June 2021                              International
+                                                                                                            Research Association,
+                                                                                                                  England.
+    6.        Best Researcher IRESFO-2021                           June 2022                      Jataayu Staffing Force Pvt Ltd
+
+
+    5.    Publications ( Journals Conferences )
+
+          Journals:
+
+Sl. No.    Title of the paper   Name(s) of          Name of the        Volume No.      WOS /     Impact   Publisher
+                                Author(s)           Journal            Issue No.       Scopus    Factor
+                                                                       Year            / Both
+1          Design and           Ramya M V, K R      International      Vol. 14, No.    Scopus    1.808    Kassel University Press
+           Implementation of    Prakash, G K        Journal Of         09, pp. 227-                       GmbH
+           IoT Based Remote     Purushothama        Interactive        238, 2020,
+           Laboratory for                           Mobile             ISSN No.
+           Sensor                                   Technologies       18657923
+           Experiments
+2          M- Learning based    Ramya M V, K R      International      Vol. 16, No.    Scopus    1.39     International Association
+           Remote               Prakash, G K        Journal of         11, pp. 4-15,                      of Online Engineering
+           Laboratory for       Purushothama        Online and         2020, ISSN
+           Electronics                              Biomedical         No.
+           Experiments                              Engineering        26268493
+3          An approach to       Ramya M V, K R      International          Vol.16,     Scopus    0.756    IGI Publishing
+           convert              Prakash, G K        Journal of Web-     Issue No.5,
+           conventional         Purushothama        Based Learning        Article 6,
+           laboratories into                        and Teaching        2021, ISSN
+           an IoT enabled                           Technologies             No.
+           Laboratories                                                  15481107
+4          V2V                  Ramya M V,          International      Volume-9        Scopus    0.158    Blue Eyes Intelligence
+           communication        Vandana             Journal of         Issue-2, July                      Engineering and
+           using fog                                recent             2020                               Sciences Publication
+           computing for safe                       technology and
+           commute                                  engineering
+
+5          Design and           Ramya M V,          International      Volume-9        Scopus             Blue Eyes Intelligence
+           verification of      Yamini              Journal of         Issue-5,                           Engineering and
+           UART using                               Engineering        June 2020                          Sciences Publication
+           system verilog                           and Advanced
+                                                    Technology
+
+6          Remote               Ramya M V,          International      Vol. 9, Issue   Scopus             IGI Publishing
+           Laboratory:          Priyanka D S,       Journal of         10, October
+           conducting           Karthik             Innovative         2021
+           laboratory                               Research in
+           experiments over                         Electrical,
+           the internet                             Electronics,
+                                                    Instrumentation
+                                                    and Control
+                                                    Engineering
+
+
+
+
+          Lecture Note:
+
+Sl. No.    Title of the paper    Name(s) of           Name of the Lecture        Volume No.     WOS /           Publisher
+                                 Author(s)            Note                       Issue No.      Scopus
+                                                                                 Year
+1          Implementation Of
+                                                      Lecture Notes In
+           Industrial Iot        Ramya M V, K R                                  October 12,
+                                                      Mechanical                                Both            Springer
+           Laboratory For        Prakash, Nisarga                                2021
+                                                      Engineering, Springer
+           Sensors
+          Conferences:
+
+    Sl.        Title of the paper           Name(s) of Author(s)    Name of the     Volume No.          WOS /     Impact   Publisher
+    No.                                                             Conference      Issue No.           Scopus    Factor
+                                                                                    Year
+
+    1                                       Ramya M V, Dr. K R                      15th and 16th
+               Wi- Fi controlled                                    ICEECCOT-
+                                            Prakash, Dr. G K                         December                              IEEE xlorer
+               Automatic Food Maker                                 2017
+                                            Purushotham                             2017,
+    2          Surface Water Analyser &     Ramya M V , C
+               Notifier (SWAN) using        Aishwarya Belliappa,    NCESC                                                  IJERT
+                                                                                    17th May 2018
+               Automated Volumetric         Nisharga H S, Skanda    2018                                                   proceedings
+               Analysis and GSM module      P, Kavya Singh G
+    3                                       Ramya M V, Dr. K R
+               PLCs Based Remote                                    ICSIPCA-        6th and 7th July,
+                                            Prakash, Dr. G K                                                               Grenze
+               Laboratory Platform                                  2017            2017
+                                            Purushotham
+    4          Automatic Food Maker           Ramya M V, Baba       NCRAICE-        4th May, 2016
+                                             reddy, Amruth kumar    2016
+
+    5          A Low-cost PLCs Based        Ramya M V, Dr. K R      ICETE-’12       15th and 16th
+               Remote Laboratory            Prakash                                 May, 2012
+               Platform for Electrical
+               Drive Control Applications
+    6          Remote Laboratory            Ramya M V, Dr. K R      NCIETEM         22nd and 23rd
+               Platform for Learning        Prakash, Amriya                         March
+               Programmable Logic           Tasneem H R
+               Controllers based
+               Applications
+    7          Development of               Amriya Tasneem, Dr.     NCIETEM         22nd and 23rd
+               Automation Laboratory        K R Prakash, Ramya                      March
+               Using Programmable           MV
+               Logic Controller in a Web-
+               Based Environment
+    8          Dynamic Domino Logic         Praveen J, Ramya M      NCIETEM         22nd and 23rd
+               Circuits Design for Low      V                                       March
+               Power VLSI Design
+
+
+    6.Others : Funds Details
+
+    Sl. No         Grant              Project Name                                Date of receiving           Grant issuing
+                   Amount                                                         the Grant                   authority/ Body /
+                                                                                                              Organization
+          1.       Rs. 7000           Cloud Laboratory: Engineering Education     2021-22                     KSCST
+
+          2.       Rs. 6000           Hand Writing Robot                          2019-20                     KSCST
+
+          3.       Rs. 6000           Surface Water Analyzer and Notifier         2017-18                     KSCST
+                                      (SWAN)
+
+          4.       Rs. 6000           Automatic food maker                        2016-17                     KSCST
+
+
+
+          6.a. Workshops / Conference organized :
+
+Sl. No.        Name of the workshop /                Organiser                                 Date
+               Conference
+1              5days workshop on PLC,                SJCE, JSSSTU                              23rd to 27th June 2022
+               Pneumatics, Hydraulic & Sensorics
+
+2              5days workshop on PLC,                SJCE, JSSSTU                              22nd to 26th March 2021
+               Pneumatics & Sensorics
+3              5days workshop on PLC,                SJCE, JSSSTU                              18th to 22nd Jan 2021
+               Pneumatics & Sensorics
+4             5days workshop on Nanosatellite       SJCE, JSSSTU                               16th to 20th Sep 2019
+                         Technology
+5           Industrial Automation                   SJCE, JSSSTU                               15th May 2017
+
+
+          6.b. Conference Attended ( those sponsored by AICTE / ISTE/IETE/TEQIP or anyother sponsoring body)
+
+                                                                                                            PERIOD
+Sl.No.                     NATURE OF PROGRAMME
+                                                                                INSTITUTION           FROM                   TO
+    1.             VR/AR Application in Engineering Education                   ATAL, AICTE         20-09-2021           24-09-2021
+
+    1.     Fabrication of Electronic Devices using Nano materials              SJCE, JSSSTU         24-08-2020           4-08-2020
+
+
+    2.     Research Avenues in Healthcare Technology                           SJCE, JSSSTU         21-07-2020          25-07-2020
+
+
+    3.       Research & Innovation                                              VVCE, Mysuru         17-8-2020          21-08-2020
+
+             Concepts, Methods, Challenges and Future directions in
+    4.                                                                         SJCE, JSSSTU         10-08-2020          14-08-2020
+             Medical image analysis using Machine Learning
+
+    5.       Employability Post COVID Era                                     ASSOCHAM INDIA                    11-07-2020
+
+
+    6.       BioMEMS                                                             DESE, IISC          1-7-2019                8-7-2019
+
+
+    7.       Labview and Virtual Instrumentation                               SJCE, JSSSTU          18-6-2019           22-6-2019
+
+
+    8.       Women Empowerment Beyond Education                                SJCE, JSSSTU          9-3-2019            31-3-2019
+
+
+    9.       Hands on practice with visual TCAD                                SJCE, JSSSTU          8-3-2019                9-3-2019
+
+
+    10.      Stress Management                                                 SJCE, JSSSTU                      28-2-2019
+
+             Recent trends      in   Power    Sector    for    Sustainable
+    11.                                                                        SJCE, JSSSTU         17-12-2018          21-12-2018
+             Development
+
+             Internet Design Evoluation from Data to Multimedia
+    12.                                                                        SJCE, JSSSTU         16-03-2018          17-03-2018
+             Applications
+
+    13.      Machine Learning                                                    NIE, Mysuru         1-3-2018                3-3-2018
+
+             Theoretical and Practical Aspects of the Industrial Internet
+    14.                                                                        SJCE, JSSSTU          5-2-2018            16-2-2018
+             of Things
+
+             Development of Smart Sensor Technology Towards
+    15.                                                                        SJCE, JSSSTU          4-2-2018                8-2-2018
+             Electronic Applications
+
+             Recent Trends in Nanomaterials            for    Energy   and
+    16.                                                                         SJCE, JSSSTU         11-1-2018           12-1-2018
+             Electronics Applications
+
+    17.      Advances in Wireless Networks                                     SJCE, JSSSTU           3-10-2017          4-10-2017
+
+
+
+    18.      MATLAB R2017a                                                      VVCE, Mysuru          28-7-2017          30-7-2017
+
+
+                                                                             GIAN program, SJCE,
+    19.      Energy, Sustainability and Life Cycle Risk Analysis                                      13-2-2017          28-2-2017
+                                                                                   JSSSTU
+
+    20.      Programming Raspberry PI using Python                              SJCE, JSSSTU         25-1-2017           29-1-2017
+   21.       Problem Solving and Learn to Code                            SJCE, JSSSTU           6-1-2017             8-1-2017
+                                                                     SJCE, JSSSTU
+   22.      Strengths-Based Programmes                                                        28-12-2016              3-1-2017
+                                                                     SJCE, JSSSTU
+   23.       Computational Linear Algebra                                                        7-12-2016           11-12-2016
+
+
+
+          6.c. workshop/ Seminar /Conference Attended ( those NOT sponsored by AICTE / ISTE/IETE/TEQIP or anyother
+          sponsoring body) : NIL
+
+                           NATURE OF                       INSTITUTION                                      PERIOD
+ Sl.No.
+                          PROGRAMME                                                          FROM                     TO
+    1          Microelectronics                               ALVA’S ENGG                  15-2-2013             16-2-2013
+               Latest Trends in EDA for
+    2          Communication, Electronic &                    ALVA’S ENGG                  29-7-2013             30-7-2013
+               VLSI Technology
+               VTU- Bosch Rexroth centre of
+    3          competence       in Automation          VTU Regional centre, Mysuru         15-01-2012            19-01-2012
+               technology
+
+
+          6.d. Patents:
+
+Sl.No Title                                     Grant/ Application No                 Date of publication
+    1.    Method And System For                                                       30th April 2021
+          Performing Experiments In A           Patent Grant no: 365876
+          Remote Laboratory
+    2.    System And Method Of A Hybrid         Application no. 202041030781          19th July 2020
+          Control Model For Power Quality
+          Improvement Of Wind Energy
+          Conversion System With Unified
+          Power Quality Controller
+
+
+          6.e. Any other information you will like to share about your professional experience
+
+
+          1. Resource Person In Worksops/International/National Conference
+
+ Sl.No        Month and                               Nature of Programme/ Topic                                Remarks
+                                  Institution                                            Target Group
+                Year                                        chosen for talk
+
+   1         June 23,2022                                 Industrial Automation                                 Session
+                                    JSSPN                                             Diploma students
+                                                                                                                Speaker
+
+   2          May 23-27,                              PLC, Pneumatics, Hydraulic &                              Session
+                                 SJCE, JSSSTU                                         Diploma students
+                2022                                           Sensorics                                        Speaker
+
+   3
+             March 22-26,                                                                                       Session
+                                 SJCE, JSSSTU         PLC, Pneumatics & Sensorics        PG students
+                2021                                                                                            Speaker
+
+   4
+               Jan 18-22,                                                                                       Session
+                                 SJCE, JSSSTU         PLC, Pneumatics & Sensorics     Diploma students
+                 2021                                                                                           Speaker
+
+
+
+          2.Ph.D Co-Supervisor
+
+1. Ms. PRIYANKA D S, “Design and Development of Embedded Systems for Remote Electronics laboratory.”, from July 2022 under
+   JSSSTU, Mysuru
+          3.Review of papers – National/International Conference/ Journal
+
+Sl. No.             Journal / Conference title                           Title of paper reviewed                 Academic
+                                                                                                                   year
+ 1.       IEEE Region 10      Humanitarian       Technology   Comparative Study of Thresholding Techniques
+          Conference 2021                                     for Thermographic Diagnosis of Electrical         2021
+                                                              Equipment
+ 2.       IEEE Region 10 Humanitarian Technology              Paving the way for Autonomous Smart Grid: A       2021
+          Conference 2021                                     Review
+
+ 3.       IEEE Region 10 Humanitarian Technology              Prototype Archimedes Screw Microhydro on a        2021
+          Conference 2021                                     River without Head
+
+ 4.       IEEE Region 10 Humanitarian Technology              Classification of Faults in Powe System with      2021
+          Conference 2021                                     Probabilistic Neural Networks: An Imbalanced
+                                                              Learning Approach
+ 5.       IEEE Region 10 Humanitarian Technology              A critical review on the recent progress in the   2021
+          Conference 2021                                     area of PbS CQDs based solar cell technology
+
+ 6.       ICEECCOT-2021                                       An efficient E-commerce Based Online Shopping     2021
+                                                              for Visually Impaired People
+                                    JSS Mahavidyapeetha
+             JSS Academy of Technical Education
+            Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                www.jssateb.ac.in
+
+                                      FACULTY PROFILE
+
+
+Department: Robotics & Automation
+
+1.    Personal Details
+
+NAME                        K S Mahesh
+
+DEPARTMENT                  Mechanical Engineering
+DESIGNATION                 Assistant Professor
+PHONE                       9449915319
+EMAIL ID                    ksmahesh@jssateb.ac.in
+Date of Joining
+                            13.09.2012
+(JSSATEB)
+
+
+2.    Experience
+
+
+Total Experience in Years       Teaching: 14 Years     Industry: Nil          Research:   Nil
+
+
+3.    Qualifications
+
+COURSES              SPECIALIZATION            Year of Award       INSTITUTION            UNIVERSITY
+
+B.E             Mechanical Engineering     2005                 GCE, Ramanagara       VTU, Belagavi
+
+M.Tech          Maintenance Engineering    2007                 SJCE, Mysuru          VTU, Belagavi
+
+Ph.D.           Pursuing                   -                    SJBIT, Bengaluru      VTU, Belagavi
+
+
+4.    Research & Publications
+
+Papers Published in Web of Science indexed Journals            International: -       National: -
+
+Papers Published in SCOPUS indexed Journals                    International: -       National: -
+
+Papers Published in other Journals                             International: 02      National: -
+
+Papers Presented in Conferences / Symposium                    International:01       National:03
+
+5.    Publications
+         i. International Journals
+
+                                                                      Volume
+                                      Name(s)                                        WOS /
+Sl.                                                  Name of the        No.                       Impact
+             Title of the paper          of                                         Scopus /                 Publisher
+No.                                                    Journal         Issue                      Factor
+                                      Author(s)                                       Both
+                                                                      No. Year
+          Measuring Attainment
+          of Course Outcomes          Bhimsen
+                                                   IOSR Journal of
+          and Program                 Soragaon
+                                                   Research &         Vol. 6,
+ 1        Outcomes--A                                                                  -             -              -
+                                                   Method in          2016
+          Simplified Approach as      KS
+                                                   Education,
+          per Self-Assessment         Mahesh
+          Report-June 2015
+          Effect of Flame
+                                                   International
+          Hardening and Various
+                                      Sabarinath   Journal of
+          Quenching Medium on
+                                      L            Advances in        Vol. 2,
+ 2        the Mechanical and                                                           -             -              -
+                                      KS           Scientific         2016
+          Metallurgical
+                                      Mahesh       Research and
+          Properties of Grey
+                                                   Engineering
+          Cast Iron Lathe Bed
+
+
+         ii. Conferences
+
+                                                                         Volume
+ Sl.           Title of the        Name(s) of        Name of the                      WOS /       Impact
+                                                                        No. Issue                            Publisher
+ No.              paper            Author(s)         Conference                      Scopus       Factor
+                                                                        No. Year
+            Mechanical
+            Characterization      Mahesh R         National
+            of Calcium            Hallur, K S      Conference on                                            Excel
+  1         Silicate              Mahesh,          Emerging Trends              -          -         -      Publishers.
+            (CaSiO3) added        Puttaswamaiah    in Engineering                                           New Delhi
+            Polyester             S                Management 2014
+            Laminae
+            Synthesis and         K S Mahesh, H    National
+            Evaluation of         S                Conference on                                            Excel
+  2         Polyester /           Chetankumar,     Emerging Trends              -          -         -      Publishers.
+            Glass fiber PMC       Puttaswamaiah    in Engineering                                           New Delhi
+            's                    S                Management 2014
+            Conceptual                             National
+            Design \&             Irshad pasha,    Conference on                                            Excel
+  3         fabrication of        Vijaysimha S     Emerging Trends              -          -         -      Publishers.
+            Smart knee            K, K S Mahesh    in Engineering                                           New Delhi
+            brace                                  Management 2013
+
+
+         iii. Workshops /Conferences Attended
+
+Sl. No.          Name of the workshop / Conference                     Organizer                           Date
+              On Some Aspects of Indirect Attainment of
+     1        Course Outcomes and Program Outcomes          WSOA-2018, NBA, New Delhi             August 5 2018
+              in a Tier-II Engineering Institution
+
+         iv. Workshops / Conference (Organized)
+
+Sl.
+                   Name of the workshop / Conference                   Organized by              Date             Role
+No.
+           Two days National Conference in Emerging Trends in        Department of IEM,        May 04-
+ 1                                                                                                          Coordinator
+           Engineering Management-2016                               JSSATE, Bengaluru         05, 2016
+ 2         ATAL one week FDP on 3D Printing & Design –               ATAL Academy,             Feb 01-      Coordinator
+              Technology, Opportunities, Challenges & Applications    New Delhi            05, 2021
+
+         v. Workshops / Conference Attended (those sponsored by AICTE / ISTE/IETE/TEQIP or any other
+            sponsoring body)
+
+
+ Sl.
+                          Name of the workshop / Conference                        Organizer            Date
+ No.
+     1         Implementation of Outcome-based Education                       NITTR, Chennai     Jun 15-19, 2020.
+     2         Research Methodology and LaTeX                                  VTU, Belagavi      Jun 19-21, 2019
+     3         Enhancing Pedagogical Skills, ,                                 NITTR, Chennai     Jan 17-21, 2017
+               Materials Microstructure Characterization using Optical and
+     4                                                                         IIT Hyderabad      Dec 20-24, 2015
+               Scanning Electron Microscopy
+     5         Structural Vibrations-Linear & Non-Linear Approach.             PESIT, Bengaluru   Oct 07-09, 2013
+
+
+
+
+6.       Details of NPTEL / COURSERA / ATAL courses completed
+
+ Sl.                                                   Organized                                        Grade /
+                      Name of the subject                               Date of completion / Award
+ No.                                                      by                                            Marks
+
+     1         Novel Materials                        ATAL             Aug 17-21, 2020.                   70 %
+
+               Materials Science: 10 Things Every
+     2                                                Coursera         May 15, 2020                       85 %
+               Engineer Should Know
+               Accreditation and Outcome based
+     3                                                NPTEL            Aug- Oct 2019                      84%
+               Learning
+               NBA Accreditation and Teaching -
+     4
+               Learning in Engineering (NATE)
+                                                      NPTEL            Jan-Apr 2020                       95%
+
+     5         Engineering Metrology                  NPTEL            Sep-Dec 2020                       78%
+
+
+
+7.       Membership of Professional Bodies:
+
+         1.     Life Membership in The Institution of Engineers (India) - M-164861-0
+         2.     Life Membership in International Association of Advanced Materials (IAAM) - LM-835191914386
+
+
+
+
+Name & Designation of the Faculty Member
+
+K S Mahesh
+Assistant Professor
+                                 JSS Mahavidyapeetha
+           JSS Academy of Technical Education
+          Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                              www.jssateb.ac.in
+
+                                     FACULTY PROFILE
+
+
+Department: Robotics & Automation
+
+1.   Personal Details
+
+ NAME                    Deeksha B S
+ DEPARTMENT              Robotics and Automation
+ DESIGNATION             Assistant Professor
+ PHONE                   9449225138
+ EMAIL ID                deekshabs@jssateb.ac.in
+ Date of Joining         17.09.2025
+ (JSSATEB)
+
+
+
+
+2.   Experience
+
+
+Total Experience in Years   Teaching: 1           Industry: Nil          Research: Nil
+
+
+3.   Qualifications
+
+COURSES            SPECIALIZATION         Year of Award      INSTITUTION            UNIVERSITY
+B. E         Mechanical Engineering       2023            MCE, Hassan            VTU, Belagavi
+MTech        Robotics and AI              2025            NMIT, Bengaluru        VTU, Belagavi
+
+
+4.   Research & Publications
+
+
+Papers Published in Web of Science indexed Journals International: -          National: -
+Papers Published in SCOPUS indexed Journals           International: -        National: -
+Papers Published in other Journals                    International:          National: -
+Papers Presented in Conferences / Symposium           International:01        National:
+5.       Publications
+
+
+         i. Conferences
+
+ Sl.         Title of       Name(s)            Name of the       Volum    WOS / Impact
+ No.                                                            e No.     Scopus Factor           Publisher
+             the paper      of                 Conference
+                            Author(s)                           Issue
+                                                                 No. Year
+           Assessment Deeksha B S         9th International
+           and
+           prediction of Vijay Kumar S    Conference on
+           house price                    Computational
+ 1         using                          Systems and
+           Machine                                                                                     IEEE
+           learning                       Information
+                                          Technology for            -          -            -
+                                          Sustainable
+                                          Solutions
+
+
+         ii. Workshops /Conferences Attended
+
+Sl. No.         Name of the workshop /                         Organizer                        Date
+                Conference
+             9th International Conference on
+             Computational Systems and
+     1       Information Technology for             RV College of Engineering,        November-21-2025
+             Sustainable Solutions
+                                                    Bengaluru
+
+
+
+         iii. Workshops / Conference (Organized)
+
+Sl.
+No.              Name of the workshop / Conference              Organized by         Date          Role
+           Hand’s on training on SCARA ROBOT                 Department of          Nov 13-
+ 1         (workshop)                                                                           Coordinator
+                                                             R&A, JSSATE,
+                                                                                    14, 2025
+                                                             Bengaluru
+           Illuminate “Entrepreneur workshop”                Department of         13.10.2026
+ 2                                                                                                Faculty
+                                                             R&A, JSSATE,                         Advisor
+                                                             Bengaluru
+
+
+
+         iv. Workshops / Conference Attended (those sponsored by AICTE / ISTE/IETE/TEQIP
+             or any other sponsoring body)
+
+
+ Sl.
+                        Name of the workshop / Conference               Organizer               Date
+ No.
+     1      Bengaluru Tech Summit                                   Bengaluru            Nov 20, 2025.
+  6.       Details of NPTEL / COURSERA / ATAL courses completed
+
+   Sl.              Name of the subject         Organized   Date of completion /
+   No.                                             by       Award
+       1      Edge Computing                NPTEL           Jan-Mar 2025
+
+       2      Big Data Computing            NPTEL           Aug-Oct 2024
+
+
+  7.       Membership of Professional Bodies:
+
+           1. IEEE, RAS
+
+
+
+Name & Designation of the Faculty Member
+
+    Deeksha B S
+  Assistant Professor
+

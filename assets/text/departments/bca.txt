@@ -1,0 +1,608 @@
+Bachelor of Computer Applications
+Official source: https://jssateb.ac.in/pview/bca
+
+JSS Mahavidyapeetha
+
+JSS Academy of Technical Education, Bengaluru
+Approved by All India Council for Technical Education (AICTE), New Delhi. Recognized under 2(f) University Grants Commission
+(UGC), New Delhi Affiliated to Visvesvaraya Technological University (VTU) Belagavi, Karnataka. Recognized by Govt. of
+Karnataka.
+Bachelor of Computer Applications
+
+Bachelor of Computer Applications (BCA)
+Bachelor of Computer Applications (BCA)
+Block A
+
+Introduction
+The Department of Bachelor of Computer Applications (BCA) at JSS Academy of Technical Education (JSSATE), Bengaluru, was
+established in 2026 with an annual intake of 60 students. Being affiliated with Visvesvaraya Technological University (VTU),
+Belagavi, the department places equal emphasis on infrastructure and faculty to provide students with a class-apart education.
+The Department aims to be an epicentre for nurturing innovation, research, entrepreneurship, and to build a pool of human
+resources for the growing demand in the IT industry
+
+Message From HOD
+Dr. Rohitaksha K
+Associate Professor & Head
+hodmca@jssateb.ac.in : +91-9632866601
+The department is committed to producing graduates equipped with strong programming skills, knowledge of application
+development, and expertise in emerging areas such as data analytics, cloud computing, and artificial intelligence. The department
+aims to nurture future software professionals who can effectively address the evolving needs of the IT industry while pursuing
+opportunities as entrepreneurs, innovators, and researchers..
+
+VISION
+? To be a Centre of Excellence in Computer Applications education, nurturing competent, ethical, and tailored professionals and
+entrepreneurs who can address real-world computing challenges.
+
+MISSION
+? To provide a strong foundation in computing principles, programming, and application development through effective
+teaching-learning practices.
+? To foster research aptitude, innovative thinking, and entrepreneurial skills among students..
+? To inculcate professional ethics, communication skills, and a spirit of lifelong learning for successful careers in industry,
+academia, and society.
+Program Educational Outcomes
+# | | Program Educational Outcomes :-The Graduates will be able to: |
+PEO-1 | |
+Graduates will be employed as competent software professionals or pursue higher education in Computer Applications and allied
+fields.
+|
+PEO-2 | |
+Graduates will apply computing knowledge, analytical skills, and modern tools to design and develop innovative, quality software
+solutions.
+|
+PEO-3 | |
+Graduates will demonstrate professionalism, ethical responsibility, effective communication, and teamwork in their professional
+and social environments.
+|
+PEO-4 | |
+Graduates will engage in continuous learning, research, and entrepreneurial pursuits to adapt to evolving technologies.
+|
+Program Specific Outcomes
+# | | Program Specific Outcomes :-The Graduates will be able to: |
+PSO-1 | |
+Application Development Competency: Ability to design, develop, and deploy web, mobile, and enterprise applications using
+contemporary programming languages, frameworks, and databases.
+|
+PSO-2 | |
+Emerging Technology Adaptability: Ability to apply concepts of data analytics, cloud computing, and artificial intelligence/machine
+learning to build data-driven and intelligent solutions.
+|
+PSO-3 | |
+Entrepreneurial & Professional Readiness: Ability to demonstrate entrepreneurial thinking, project management skills, and
+professional/ethical conduct to launch startups or excel in the IT industry.
+|
+Knowledge and Attitude Profile (WK)
+# | | Knowledge and Attitude Profile (WK) |
+WK-1: | | A systematic, theory-based understanding of the natural sciences applicable to the discipline and awareness of relevant
+social sciences.
+|
+WK-2: | | Conceptually-based mathematics, numerical analysis, data analysis, statistics and formal aspects of computer and
+information science to support detailed analysis and modelling applicable to the discipline.
+|
+WK-3: | | A systematic, theory-based formulation of engineering fundamentals required in the engineering discipline.
+WK-4: | |
+Engineering specialist knowledge that provides theoretical frameworks and bodies of knowledge for the accepted practice areas
+in the engineering discipline; much is at the forefront of the discipline..
+WK-5: | |
+Knowledge, including efficient resource use, environmental impacts, whole-life cost, re-use of resources, net zero carbon, and
+similar concepts, that supports engineering design and operations in a practice area.
+WK-6: | |
+Knowledge of engineering practice (technology) in the practice areas in the engineering discipline.
+WK-7 | | Knowledge of the role of engineering in society and identified issues in engineering practice in the discipline, such as the
+professional responsibility of an engineer to public safety and sustainable development.
+|
+WK-8 | |
+Engagement with selected knowledge in the current research literature of the discipline, awareness of the power of critical thinking
+and creative approaches to evaluate emerging issues. |
+WK-9 | |
+Ethics, inclusive behavior and conduct. Knowledge of professional ethics, responsibilities, and norms of engineering practice.
+Awareness of the need for diversity by reason of ethnicity, gender, age, physical ability etc. with mutual understanding and
+respect, and of inclusive attitudes. |
+Program Outcomes
+# | | Program Outcomes :-The Graduates will be able to: |
+PO-1 | |
+Engineering Knowledge: Apply knowledge of mathematics, natural science, computing, engineering fundamentals and an
+engineering specialization as specified in WK1 to WK4 respectively to develop to the solution of complex engineering problems..
+|
+PO-2 | |
+Problem Analysis: Identify, formulate, review research literature and analyze complex engineering problems reaching
+substantiated conclusions with consideration for sustainable development. (WK1 to WK4)
+|
+PO-3 | |
+Design/Development of Solutions: Design creative solutions for complex engineering problems and design/develop
+systems/components/processes to meet identified needs with consideration for the public health and safety, whole-life cost, net
+zero carbon, culture, society and environment as required. (WK5)
+PO-4 | |
+Conduct Investigations of Complex Problems: Conduct investigations of complex engineering problems using research-based
+knowledge including design of experiments, modelling, analysis & interpretation of data to provide valid conclusions. (WK8).
+PO-5 | |
+Engineering Tool Usage: Create, select and apply appropriate techniques, resources and modern engineering & IT tools,
+including prediction and modelling recognizing their limitations to solve complex engineering problems. (WK2 and WK6)
+PO-6 | |
+The Engineer and The World: Analyze and evaluate societal and environmental aspects while solving complex engineering
+problems for its impact on sustainability with reference to economy, health, safety, legal framework, culture and environment.
+(WK1, WK5, and WK7).
+PO-7 | |
+Ethics: Apply ethical principles and commit to professional ethics, human values, diversity and inclusion; adhere to national &
+international laws. (WK9)
+|
+PO-8 | |
+Individual and Collaborative Team work: Function effectively as an individual, and as a member or leader in
+diverse/multi-disciplinary teams. |
+PO-9 | |
+Communication: Communicate effectively and inclusively within the engineering community and society at large, such as being
+able to comprehend and write effective reports and design documentation, make effective presentations considering cultural,
+language, and learning differences |
+PO-10 | |
+Project Management and Finance: Apply knowledge and understanding of engineering management principles and economic
+decision-making and apply these to one’s own work, as a member and leader in a team, and to manage projects and in
+multidisciplinary environments. |
+PO-11 | |
+Life-Long Learning: Recognize the need for, and have the preparation and ability for i) independent and life-long learning ii)
+adaptability to new and emerging technologies and iii) critical thinking in the broadest context of technological change. (WK8) |
+WHY BCA PROGRAM?
+The Bachelor of Computer Applications (BCA) program provides students with a strong foundation in computer science,
+programming, software development, database management, networking, and emerging technologies. It combines theoretical
+knowledge with practical learning to develop problem-solving, analytical, communication, and technical skills. The program
+prepares graduates for diverse career opportunities in the IT industry, including roles such as software developer, web developer,
+data analyst, system administrator, database administrator, and cybersecurity professional. It also provides a strong academic
+foundation for pursuing higher studies such as MCA, M.Sc. in Computer Science, MBA, and other specialized programs.
+Career opportunities
+The BCA program opens the door to a wide range of career opportunities in the rapidly growing information technology sector.
+Graduates can pursue roles such as Software Developer, Web Developer, Mobile Application Developer, Data Analyst, Database
+Administrator, System Administrator, Network Administrator, Cybersecurity Analyst, Cloud Support Associate, Software Tester,
+and Technical Support Executive. They can find employment in IT companies, banks, educational institutions, government
+organizations, start-ups, and multinational companies. Graduates may also pursue higher education such as MCA, M.Sc. in
+Computer Science, MBA, or specialized certifications to enhance their knowledge and career prospects. .
+Major Companies recruiting BCA, MCA Graduates
+Adobe, Amazon, IBM, Accenture, Flipkart, Cognizant, Wipro, Mindtree, TCS, Bosch, Infosys, Unisys, HCL, Mphasis
+Companies offering Internships with Stipend
+Samsung, Intel, Cognizant, Onedirect, AOL, Betsol, Textron, Credator, Advanced systems Pvt. Ltd, Headspin, Evertz, mUni
+Campus
+Industry Collaboration for the Program
+• M/s Honeywell • M/s Infosys • M/s. Qualitas Technologies Pvt. Ltd.
+
+NAVIGATION
+? Civil Engineering
+? Computer Science and Engineering
+? Electronics and Communication Engineering
+? Electronics and Instrumentation Engineering
+? Information Science and Engineering
+? Mechanical Engineering
+? Master of Business Administration
+? MTech in VLSI Design
+? Physics Department
+? Chemistry Department
+? Maths Department
+? About JSSATEB Mahavidhyapeetha
+? Courses Offered
+JSSATEB WhatsApp Desk Typically replies quickly × Select enquiry topic: Admissions Courses & Fees Placements General Start
+WhatsApp Chat
+Hello! I'm Zeno, JSSATEB's AI Assistant. ✕
+
+Zeno
+JSSATEB AI Assistant ✕ Z Hello! I'm Zeno, JSSATEB's AI Assistant. I can help you with admissions, courses, fees, placements,
+and more. Courses Placements Admissions Powered by vINe AI · JSSATEB
+                 JSS Academy of Technical Education, Bengaluru
+                                           Profile
+
+
+Dr. Rohitaksha K
+Associate Professor, Department of Computer Science & Engineering
+HoD, Masters in Computer Applications Department
+Email: rohithakshak@jssateb.ac.in
+Ph. No.: +91-9632866601
+
+
+Biography:
+Dr. Rohitaksha K is an accomplished academician and researcher in Artificial Intelligence,
+Machine Learning, and Computer Networks, with research interests spanning network
+programmability and healthcare analytics. He has been guiding Ph.D. scholars in cutting-edge
+areas such as deep learning applications in precision agriculture, health care, and intelligent
+decision systems.
+
+
+Qualification:
+Ph.D. in Computer Science & Technology, VTU.
+M.Tech. in Networking & Internet Engineering, SJCE, Mysuru.
+B.E in Computer Science & Engineering, PESCE, Mandya.
+
+
+Teaching Experience: 13 Years 4 Months
+
+
+Area of Research:
+Machine Learning and Deep Learning applications in healthcare analytics, Software Defined
+Networking, image processing, cloud computing, and intelligent systems.
+
+
+Research Details:
+Web of Science ID: https://www.webofscience.com/wos/author/rid/W-2912-2018
+Scopus ID: https://www.scopus.com/authid/detail.uri?authorId=56126256200
+Google Scholar lD: https://scholar.google.com/citations?hl=en&user=KjxOmh0AAAAJ
+Orcid ID: https://orcid.org/0000-0001-6524-9868
+Subjects Taught:
+Database Systems, Big Data Analytics, Machine Learning, Data Structures, Design & Analysis
+of Algorithms, Operating Systems, Computer Networks, Logic Design, C -Programming,
+Cryptography, Cloud Computing, Internet of Things.
+
+
+Ph.D. Guided: 0        Ph.D. Guiding: 02
+Journal Publication:
+            International: 11               National:
+Book Chapters: 01
+Conference Publication:
+
+            International: 04              National:
+
+Research Funded Projects:
+
+       AI-Powered Health Screening Sticks for Comprehensive Assessment of School-Aged
+       Children – Rs. 3.95 Lakhs, JSSATE, Bengaluru for two years
+
+       AISHA – Artificial Intelligence Powered Student Health Assessment, Rs. 4.38 Lakhs,
+       from Google Cloud Research Credits Program for one year
+
+Patents: 04 Published    Copyright: 02 Granted
+
+Consultancy: Nil
+
+Workshops/FDPs Organized: 05
+
+International/National Conference Organized: 01
+
+Certification (NPTEL/Coursera/Industry): 04
+
+Professional Society Memberships: ISTE, IEEE Life member
+
+Administrative Responsibilities
+
+       Head of the Department – MCA
+       Assistant Warden Boys Hostel
+       IT Infrastructure Coordinator
+                 JSS Academy of Technical Education, Bengaluru
+                                         Profile
+
+
+Dr. Jayasimha S R
+Associate Professor, Department of Masters in Computer Applications
+Email: jayasimhasr@jssateb.ac.in
+Ph. No.:+91-8904200327
+
+
+Biography:
+Dr. Jayasimha S. R. is a distinguished academician and researcher specializing in Cloud
+Computing and Computer Networks, with strong research interests in healthcare applications
+and networking technologies.
+
+
+Qualification:
+
+Ph.D. in Applied Sciences (MCA) from VTU.
+MCA in Computer Applications from ACIT, Bengaluru.
+BCA in Computer Applications from KLE’s College, Bengaluru.
+
+Teaching Experience: 13Years 02 Months.
+
+
+Area of Research:
+
+Computer Networking, Cloud Computing and Image Processing.
+
+
+Research Details:
+Scopus ID: https://www.scopus.com/authid/detail.uri?authorId=57201049516
+Google Scholar lD: https://scholar.google.co.in/citations?user=1vGARCAAAAAJ&hl=en
+
+ORCH ID: https://orcid.org/my-orcid?orcid=0000-0001-9856-4477
+Subjects Taught:
+C Programming, Data Structures, Analysis and Design of Algorithms, Computer Networks,
+Cyber Security, Mobile Application Development, Cloud Computing, Object Oriented
+Programming using JAVA.
+
+
+Ph.D.Guided:0           Ph.D.Guiding:0
+
+Journal Publication:
+            International: 15             National: 03
+
+
+Book Chapters: 02
+
+
+Conference Publication:
+
+            International: 05            National: 02
+
+Research Funded Projects: Nil
+
+
+Patents: 02 Published
+
+Consultancy: Nil
+
+Workshops/FDPs Organized: 06
+
+International/National Conference Organized: Nil
+
+Certification (NPTEL/Coursera/Industry):02
+
+Professional Society Memberships: IEEE member
+
+Administrative Responsibilities
+
+   Nodal Officer
+   NAAC Coordinator
+                JSS Academy of Technical Education, Bengaluru
+                                    Faculty Profile
+
+
+Mrs. Komala H S
+Assistant Professor, Department of Master of Computer Applications
+Email: komalahs@jssateb.ac.in(official email)
+Ph. No.: +91- 8073272041
+
+
+Biography:
+Mrs. Komala H S is an Assistant Professor in the Department of Master Of Computer
+Applications, specializing in Computer Networks, Cryptography and Network Security, Web
+Technologies, AngularJS, and Database Management Systems. With a passion for both teaching
+and research.
+
+Qualification:
+MCA, Department of Computer Applications, JSS Science and Technology University,
+mysuru-2020
+BCA, Department of Computer Applications, JSS College for Women, Mysuru - 2018
+Teaching Experience: 2 years
+
+
+Area of Research:
+Computer Networks, Cryptography, Web Technologies.
+
+
+Research Details:
+
+Web of Science ID:
+Scopus ID:
+Google Scholar lD: https://scholar.google.co.in/citations?user=ceeYcx8AAAAJ&hl=en
+Orcid ID:
+                                Extended Faculty Profile
+
+
+Faculty Name: Mrs. Komala H S
+
+Subjects Taught:
+ Angular JS, Computer Networks, Cryptography and Network Security, Web Technologies,
+ Database Management Systems, Data Visualization, Web Application Development.
+
+
+Ph.D. Guided: NA Ph.D. Guiding: NA
+Journal Publication:
+            International:              National:
+
+Conference Publication:
+
+            International:              National:
+
+Research Funded Projects:
+
+Patents:
+
+Consultancy:
+
+Workshops/FDPs Organized: 2
+
+International/National Conference Organized:
+
+Certification (NPTEL/Coursera/Industry) : 4
+
+Awards & Recognition:
+
+
+Professional Society Memberships: NIL
+                 JSS Academy of Technical Education, Bengaluru
+                                     Faculty Profile
+
+
+Mrs. Monisha B
+Assistant Professor, Department of Master of Computer Applications
+Email: monishab@jssateb.ac.in(official email)
+Ph. No.: +91- 9590969009
+
+
+Biography:
+Mrs. Monisha B is a faculty member in Dept. of Master of Computer Applications at JSSATE
+Bengaluru. She is passionate about teaching and guiding students to apply knowledge to real-
+world challenges. Her expertise spans C Programming, Java Programming, Data Analytics and
+she actively engage in research, workshops, and professional development. Committed to
+fostering an interactive learning environment, Mrs. Monisha strives to inspire innovation,
+critical thinking, and lifelong learning among her students while contributing to academic
+excellence and industry collaboration.
+
+
+
+Qualification:
+MCA, VTU Center for PG Studies, Bengaluru, 2014.
+BCA, DBIT, Bengaluru, 2011.
+
+
+Teaching Experience: 11 Years
+
+
+Area of Research:
+Artificial Intelligence, Machine Learning
+
+
+Research Details:
+
+Web of Science ID:
+Scopus ID:
+Google Scholar lD:
+Orcid ID: https://orcid.org/0009-0003-2240-3169
+                               Extended Faculty Profile
+
+
+Faculty Name: Mrs. Monisha B
+
+Subjects Taught:
+C programming, Data Structures, Database Management Systems, Software Engineering,
+Python Programming, Data Analytics using Python, Softer Testing, IT Project Management,
+UNIX Shell Programming, Object Oriented Programming using Java Programming.
+
+
+
+Ph.D. Guided:NA Ph.D. Guiding: NA
+Journal Publication:
+            International: 1            National:
+
+Conference Publication:
+
+            International: 1            National:
+
+Research Funded Projects:
+
+Patents:
+
+Consultancy:
+
+Workshops/FDPs Organized:
+
+International/National Conference Organized:
+
+Certification (NPTEL/Coursera/Industry) : 1
+
+Awards & Recognition:
+• Best Faculty award in 2017
+
+
+
+
+Professional Society Memberships: NIL
+                 JSS Academy of Technical Education, Bengaluru
+                                           Profile
+
+
+Megha S A
+Assistant Professor in Masters in Computer Applications Department
+Email: meghasa@jssateb.ac.in
+Ph. No.: +91-8310974912
+
+
+Biography:
+Biography:
+Megha S A is an aspiring academician currently pursuing her Ph.D., with growing research
+interest in areas related to Artificial Intelligence, Machine Learning, and emerging computing
+technologies. She is actively engaged in her Ph.D. coursework, building a strong foundation
+in research methodologies, advanced computational concepts, and domain-specific study. Her
+academic journey reflects a commitment to continuous learning, scholarly growth, and
+exploration of innovative research directions that contribute to the advancement of intelligent
+systems and data-driven solutions
+Qualification:
+
+
+MCA National institute of engineering ,Mysore.
+BCA in JSS Collage for Women’s,saraswathipuram mysore
+
+
+Teaching Experience: 2 Years
+
+
+Area of Research:
+Machine Learning and Deep Learning applications in healthcare analytics.
+
+
+Research Details:
+Web of Science ID: https://www.webofscience.com/wos/op/publications/add-suggested-publications
+Google Scholar lD: https://scholar.google.com/citations?user=7WBVefkAAAAJ&hl=en
+Subjects Taught:
+object oriented programming language,operating system,Mobile application development
+Data visualization,IOT
+
+
+Journal Publication:
+              International: 1            National:
+Book Chapters: 00
+Conference Publication:
+
+              International: 01          National:
+
+
+
+Patents: 01               Copyright: 0
+
+Consultancy: Nil
+
+Workshops/FDPs Organized: 01
+
+International/National Conference Organized: 00
+
+Certification (NPTEL/Coursera/Industry): 01
+
+Professional Society Memberships: NIL
+
+Administrative Responsibilities
+
+      Department Project Coordinator
+       ALUMINI Coordinator
+        D e p a r t m e n t KCST
+      Coordinator
+                 JSS Academy of Technical Education, Bengaluru
+                                            Profile
+
+
+Mrs. C M Amrutha
+Assistant Professor,
+Department of Masters of Computer Applications
+Email: cmamrutha@jssateb.ac.in
+Ph. No.: +91-8892990216
+
+
+Biography:
+Mrs. Amrutha C M is an accomplished academician and researcher in Artificial Intelligence,
+Machine Learning. She has been pursuing her Ph.D. in areas such as deep learning
+applications in precision agriculture, and intelligent decision systems.
+
+
+Qualification:
+
+Phd Pursuing from JSS Science and Technology University
+MCA, National Institute of Engineering, Mysuru.
+BSC in PMCs, JSS college of Arts, Commerce and Science, Mysuru
+
+Teaching Experience: 5 Years
+
+
+Area of Research:
+Machine Learning and Deep Learning applications in healthcare analytics, image processing,
+cloud computing, and intelligent systems.
+
+
+Research Details:
+Orcid ID: 0000-0001-9069-7785
+Research_id: RID45938
+Subjects Taught:
+Machine Learning, Data Structures, Design & Analysis of Algorithms, Operating Systems, C
+Programming, Java programming, .Net and C# programming Languages, Python
+programming Language.
+
+
+Ph.D. Guided: 0        Ph.D. Guiding: 0
+Journal Publication:
+            International:01               National:
+Book Chapters:
+Conference Publication:
+
+            International:                National:
+
+
+Consultancy: Nil
+
+Workshops/FDPs Organized: 02
+
+International/National Conference Organized: 00
+
+Certification (NPTEL/Coursera/Industry): 00
+
+Professional Society Memberships: Nil
+
+Administrative Responsibilities: Nil
+

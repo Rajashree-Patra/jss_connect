@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+
 import 'theme/jss_theme.dart';
 import 'screens/home_screen.dart';
 import 'screens/admissions_screen.dart';
 import 'screens/updates_screen.dart';
+import 'screens/academics_screen.dart';
 import 'screens/about_contact_screen.dart';
 import 'screens/external_links_screen.dart';
 import 'screens/more_screen.dart';
@@ -39,6 +41,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
   late final List<Widget> _screens = [
     HomeScreen(onNavigateTab: _onItemTapped),
     const AdmissionsScreen(),
+    const AcademicsScreen(),
     const UpdatesScreen(),
     const AboutContactScreen(),
     const ExternalLinksScreen(),
@@ -59,7 +62,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
         onSelectTab: _onItemTapped,
       ),
       // Only home page blends with top (appBar: null); other sections have a clean, visible AppBar with menu button
-      appBar: selectedIndex == 00
+      appBar: selectedIndex == 0
           ? null
           : AppBar(
               backgroundColor: JSSColors.surfaceWhite,
@@ -73,7 +76,10 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
                       color: JSSColors.surfaceWhite,
-                      border: Border.all(color: JSSColors.goldenAccent, width: 1.5),
+                      border: Border.all(
+                        color: JSSColors.goldenAccent,
+                        width: 1.5,
+                      ),
                     ),
                     clipBehavior: Clip.antiAlias,
                     child: Image.asset(
@@ -82,16 +88,17 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
                       errorBuilder: (context, error, stackTrace) => Image.asset(
                         'assets/images/logo.jpeg',
                         fit: BoxFit.cover,
-                        errorBuilder: (context, error2, stackTrace2) => const Center(
-                          child: Text(
-                            'JSS',
-                            style: TextStyle(
-                              color: JSSColors.primaryMaroon,
-                              fontWeight: FontWeight.bold,
-                              fontSize: 11,
+                        errorBuilder: (context, error2, stackTrace2) =>
+                            const Center(
+                              child: Text(
+                                'JSS',
+                                style: TextStyle(
+                                  color: JSSColors.primaryMaroon,
+                                  fontWeight: FontWeight.bold,
+                                  fontSize: 11,
+                                ),
+                              ),
                             ),
-                          ),
-                        ),
                       ),
                     ),
                   ),
@@ -127,15 +134,24 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
                 IconButton(
                   onPressed: () {
                     ScaffoldMessenger.of(context).showSnackBar(
-                      const SnackBar(content: Text('Search feature'), behavior: SnackBarBehavior.floating),
+                      const SnackBar(
+                        content: Text('Search feature'),
+                        behavior: SnackBarBehavior.floating,
+                      ),
                     );
                   },
-                  icon: const Icon(Icons.search, color: JSSColors.primaryMaroon),
+                  icon: const Icon(
+                    Icons.search,
+                    color: JSSColors.primaryMaroon,
+                  ),
                   tooltip: 'Search',
                 ),
                 IconButton(
-                  onPressed: () => _onItemTapped(2), // Updates tab
-                  icon: const Icon(Icons.notifications_outlined, color: JSSColors.primaryMaroon),
+                  onPressed: () => _onItemTapped(3), // Circular tab
+                  icon: const Icon(
+                    Icons.notifications_outlined,
+                    color: JSSColors.primaryMaroon,
+                  ),
                   tooltip: 'Notifications',
                 ),
                 const SizedBox(width: 4),
@@ -143,7 +159,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
             ),
       body: _screens[selectedIndex],
       bottomNavigationBar: NavigationBar(
-        selectedIndex: selectedIndex < 4 ? selectedIndex : 0,
+        selectedIndex: selectedIndex < 5 ? selectedIndex : 4,
         onDestinationSelected: _onItemTapped,
         destinations: const [
           NavigationDestination(
@@ -154,17 +170,22 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
           NavigationDestination(
             icon: Icon(Icons.assignment_outlined),
             selectedIcon: Icon(Icons.assignment),
-            label: 'Admissions',
+            label: 'Admission',
           ),
           NavigationDestination(
-            icon: Icon(Icons.campaign_outlined),
-            selectedIcon: Icon(Icons.campaign),
-            label: 'Updates',
+            icon: Icon(Icons.school_outlined),
+            selectedIcon: Icon(Icons.school),
+            label: 'Academics',
+          ),
+          NavigationDestination(
+            icon: Icon(Icons.description_outlined),
+            selectedIcon: Icon(Icons.description),
+            label: 'Circular',
           ),
           NavigationDestination(
             icon: Icon(Icons.info_outline),
             selectedIcon: Icon(Icons.info),
-            label: 'About & Social',
+            label: 'About Us',
           ),
         ],
       ),
@@ -174,14 +195,16 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
   String _getScreenTitle(int index) {
     switch (index) {
       case 1:
-        return 'Admissions 2026-27';
+        return 'Admission';
       case 2:
-        return 'Circulars & Updates';
+        return 'Academics';
       case 3:
-        return 'About & Social Media';
+        return 'Circular';
       case 4:
-        return 'External Links';
+        return 'About Us';
       case 5:
+        return 'External Links';
+      case 6:
         return 'More Sections';
       default:
         return 'JSS Connect';

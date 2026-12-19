@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../theme/jss_theme.dart';
 import '../widgets/jss_section_header.dart';
 import '../widgets/jss_hero_section.dart';
@@ -86,7 +87,9 @@ class HomeScreen extends StatelessWidget {
                     decoration: BoxDecoration(
                       color: Colors.white.withValues(alpha: 0.95),
                       borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                      border: Border.all(
+                        color: JSSColors.goldenAccent.withValues(alpha: 0.5),
+                      ),
                       boxShadow: [
                         BoxShadow(
                           color: Colors.black.withValues(alpha: 0.08),
@@ -145,7 +148,9 @@ class HomeScreen extends StatelessWidget {
                     decoration: BoxDecoration(
                       color: Colors.white.withValues(alpha: 0.95),
                       borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                      border: Border.all(
+                        color: JSSColors.goldenAccent.withValues(alpha: 0.5),
+                      ),
                       boxShadow: [
                         BoxShadow(
                           color: Colors.black.withValues(alpha: 0.08),
@@ -223,12 +228,36 @@ class HomeScreen extends StatelessWidget {
                           spacing: 10,
                           runSpacing: 10,
                           children: [
-                            _buildFacilityChip(context, Icons.menu_book_outlined, 'Library'),
-                            _buildFacilityChip(context, Icons.home_outlined, 'Hostel'),
-                            _buildFacilityChip(context, Icons.directions_bus_outlined, 'Transport'),
-                            _buildFacilityChip(context, Icons.science_outlined, 'Labs'),
-                            _buildFacilityChip(context, Icons.sports_soccer_outlined, 'Sports'),
-                            _buildFacilityChip(context, Icons.local_cafe_outlined, 'Cafeteria'),
+                            _buildFacilityChip(
+                              context,
+                              Icons.menu_book_outlined,
+                              'Library',
+                            ),
+                            _buildFacilityChip(
+                              context,
+                              Icons.home_outlined,
+                              'Hostel',
+                            ),
+                            _buildFacilityChip(
+                              context,
+                              Icons.directions_bus_outlined,
+                              'Transport',
+                            ),
+                            _buildFacilityChip(
+                              context,
+                              Icons.science_outlined,
+                              'Labs',
+                            ),
+                            _buildFacilityChip(
+                              context,
+                              Icons.sports_soccer_outlined,
+                              'Sports',
+                            ),
+                            _buildFacilityChip(
+                              context,
+                              Icons.local_cafe_outlined,
+                              'Cafeteria',
+                            ),
                           ],
                         ),
                         const SizedBox(height: 18),
@@ -302,7 +331,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.campaign_outlined,
                           'Circulars & Notices',
                           'VTU & Examination',
-                          () => onNavigateTab(2),
+                          () => onNavigateTab(3),
                         ),
                       ),
                     ],
@@ -313,10 +342,10 @@ class HomeScreen extends StatelessWidget {
                       Expanded(
                         child: _buildEditorialLink(
                           context,
-                          Icons.business_center_outlined,
-                          'Placements',
-                          'Recruiters & Stats',
-                          () => onNavigateTab(3),
+                          Icons.school_outlined,
+                          'Academics',
+                          'Departments & Calendar',
+                          () => onNavigateTab(2),
                         ),
                       ),
                       const SizedBox(width: 12),
@@ -324,9 +353,9 @@ class HomeScreen extends StatelessWidget {
                         child: _buildEditorialLink(
                           context,
                           Icons.info_outline,
-                          'About & Campus',
+                          'About Us',
                           'Vision, Mission & Map',
-                          () => onNavigateTab(3),
+                          () => onNavigateTab(4),
                         ),
                       ),
                     ],
@@ -340,7 +369,9 @@ class HomeScreen extends StatelessWidget {
                     decoration: BoxDecoration(
                       color: Colors.white.withValues(alpha: 0.95),
                       borderRadius: BorderRadius.circular(16),
-                      border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                      border: Border.all(
+                        color: JSSColors.goldenAccent.withValues(alpha: 0.5),
+                      ),
                       boxShadow: [
                         BoxShadow(
                           color: Colors.black.withValues(alpha: 0.08),
@@ -355,49 +386,56 @@ class HomeScreen extends StatelessWidget {
                         JSSSectionHeader(
                           title: 'Circulars & Announcements',
                           actionText: 'View All',
-                          onActionPressed: () => onNavigateTab(2),
+                          onActionPressed: () => onNavigateTab(3),
                         ),
                         const SizedBox(height: 12),
-                        ...announcements.map((item) => Padding(
-                              padding: const EdgeInsets.only(bottom: 14),
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Row(
-                                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                                    children: [
-                                      Expanded(
-                                        child: Text(
-                                          item.title,
-                                          style: JSSTypography.cardTitle,
-                                        ),
+                        ...announcements.map(
+                          (item) => Padding(
+                            padding: const EdgeInsets.only(bottom: 14),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Row(
+                                  mainAxisAlignment:
+                                      MainAxisAlignment.spaceBetween,
+                                  children: [
+                                    Expanded(
+                                      child: Text(
+                                        item.title,
+                                        style: JSSTypography.cardTitle,
                                       ),
-                                      const SizedBox(width: 8),
-                                      Text(
-                                        item.date,
-                                        style: const TextStyle(
-                                          fontSize: 11.5,
-                                          fontWeight: FontWeight.w700,
-                                          color: Color(0xFF8A650D),
-                                        ),
-                                      ),
-                                    ],
-                                  ),
-                                  const SizedBox(height: 4),
-                                  Text(
-                                    item.description,
-                                    style: const TextStyle(
-                                      fontSize: 13,
-                                      fontWeight: FontWeight.w600,
-                                      color: JSSColors.textDark,
-                                      height: 1.45,
                                     ),
+                                    const SizedBox(width: 8),
+                                    Text(
+                                      item.date,
+                                      style: const TextStyle(
+                                        fontSize: 11.5,
+                                        fontWeight: FontWeight.w700,
+                                        color: Color(0xFF8A650D),
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                                const SizedBox(height: 4),
+                                Text(
+                                  item.description,
+                                  style: const TextStyle(
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.w600,
+                                    color: JSSColors.textDark,
+                                    height: 1.45,
                                   ),
-                                  const SizedBox(height: 8),
-                                  Divider(color: JSSColors.primaryMaroon.withValues(alpha: 0.2)),
-                                ],
-                              ),
-                            )),
+                                ),
+                                const SizedBox(height: 8),
+                                Divider(
+                                  color: JSSColors.primaryMaroon.withValues(
+                                    alpha: 0.2,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                        ),
                       ],
                     ),
                   ),
@@ -419,7 +457,13 @@ class HomeScreen extends StatelessWidget {
     );
   }
 
-  Widget _buildEditorialLink(BuildContext context, IconData icon, String title, String subtitle, VoidCallback onTap) {
+  Widget _buildEditorialLink(
+    BuildContext context,
+    IconData icon,
+    String title,
+    String subtitle,
+    VoidCallback onTap,
+  ) {
     return InkWell(
       onTap: onTap,
       borderRadius: BorderRadius.circular(12),
@@ -428,7 +472,9 @@ class HomeScreen extends StatelessWidget {
         decoration: BoxDecoration(
           color: Colors.white.withValues(alpha: 0.95),
           borderRadius: BorderRadius.circular(12),
-          border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+          border: Border.all(
+            color: JSSColors.goldenAccent.withValues(alpha: 0.5),
+          ),
           boxShadow: [
             BoxShadow(
               color: Colors.black.withValues(alpha: 0.05),
@@ -442,10 +488,7 @@ class HomeScreen extends StatelessWidget {
           children: [
             const Icon(Icons.explore, color: JSSColors.primaryMaroon, size: 26),
             const SizedBox(height: 10),
-            Text(
-              title,
-              style: JSSTypography.cardTitle,
-            ),
+            Text(title, style: JSSTypography.cardTitle),
             const SizedBox(height: 2),
             const Text(
               'View Details',

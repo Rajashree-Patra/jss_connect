@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+
 import '../theme/jss_theme.dart';
 import 'jss_logo_emblem.dart';
 import 'jss_social_media_section.dart';
@@ -64,17 +65,60 @@ class JSSDrawer extends StatelessWidget {
             const SizedBox(height: 10),
 
             // Navigation Items
-            _buildDrawerItem(context, Icons.home_outlined, Icons.home, 'Home', 0),
-            _buildDrawerItem(context, Icons.assignment_outlined, Icons.assignment, 'Admissions', 1),
+            _buildDrawerItem(
+              context,
+              Icons.home_outlined,
+              Icons.home,
+              'Home',
+              0,
+            ),
+            _buildDrawerItem(
+              context,
+              Icons.assignment_outlined,
+              Icons.assignment,
+              'Admission',
+              1,
+            ),
+            _buildDrawerItem(
+              context,
+              Icons.school_outlined,
+              Icons.school,
+              'Academics',
+              2,
+            ),
+            _buildDrawerItem(
+              context,
+              Icons.description_outlined,
+              Icons.description,
+              'Circular',
+              3,
+            ),
+            _buildDrawerItem(
+              context,
+              Icons.info_outline,
+              Icons.info,
+              'About Us',
+              4,
+            ),
             _buildFacilitiesDrawerItem(context),
             _buildStudentSupportDrawerItem(context),
             _buildResearchDrawerItem(context),
             _buildNaacDrawerItem(context),
             _buildPlacementsDrawerItem(context),
-            _buildDrawerItem(context, Icons.campaign_outlined, Icons.campaign, 'Updates & Circulars', 2),
-            _buildDrawerItem(context, Icons.info_outline, Icons.info, 'About & Contact', 3),
-            _buildDrawerItem(context, Icons.link_outlined, Icons.link, 'External Links', 4),
-            _buildDrawerItem(context, Icons.widgets_outlined, Icons.widgets, 'More', 5),
+            _buildDrawerItem(
+              context,
+              Icons.link_outlined,
+              Icons.link,
+              'External Links',
+              5,
+            ),
+            _buildDrawerItem(
+              context,
+              Icons.widgets_outlined,
+              Icons.widgets,
+              'More',
+              6,
+            ),
 
             const SizedBox(height: 24),
             Divider(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
@@ -103,10 +147,7 @@ class JSSDrawer extends StatelessWidget {
         borderRadius: BorderRadius.circular(10),
       ),
       child: ListTile(
-        leading: const Icon(
-          Icons.apartment_outlined,
-          color: Colors.white70,
-        ),
+        leading: const Icon(Icons.apartment_outlined, color: Colors.white70),
         title: const Text(
           'Facilities',
           style: TextStyle(
@@ -119,9 +160,7 @@ class JSSDrawer extends StatelessWidget {
           Navigator.pop(context);
           Navigator.push(
             context,
-            MaterialPageRoute(
-              builder: (context) => const FacilitiesPage(),
-            ),
+            MaterialPageRoute(builder: (context) => const FacilitiesPage()),
           );
         },
       ),
@@ -152,9 +191,7 @@ class JSSDrawer extends StatelessWidget {
           Navigator.pop(context);
           Navigator.push(
             context,
-            MaterialPageRoute(
-              builder: (context) => const StudentSupportPage(),
-            ),
+            MaterialPageRoute(builder: (context) => const StudentSupportPage()),
           );
         },
       ),
@@ -169,10 +206,7 @@ class JSSDrawer extends StatelessWidget {
         borderRadius: BorderRadius.circular(10),
       ),
       child: ListTile(
-        leading: const Icon(
-          Icons.biotech_outlined,
-          color: Colors.white70,
-        ),
+        leading: const Icon(Icons.biotech_outlined, color: Colors.white70),
         title: const Text(
           'Research',
           style: TextStyle(
@@ -185,9 +219,7 @@ class JSSDrawer extends StatelessWidget {
           Navigator.pop(context);
           Navigator.push(
             context,
-            MaterialPageRoute(
-              builder: (context) => const ResearchPage(),
-            ),
+            MaterialPageRoute(builder: (context) => const ResearchPage()),
           );
         },
       ),
@@ -202,10 +234,7 @@ class JSSDrawer extends StatelessWidget {
         borderRadius: BorderRadius.circular(10),
       ),
       child: ListTile(
-        leading: const Icon(
-          Icons.verified_outlined,
-          color: Colors.white70,
-        ),
+        leading: const Icon(Icons.verified_outlined, color: Colors.white70),
         title: const Text(
           'NAAC',
           style: TextStyle(
@@ -218,9 +247,7 @@ class JSSDrawer extends StatelessWidget {
           Navigator.pop(context);
           Navigator.push(
             context,
-            MaterialPageRoute(
-              builder: (context) => const NaacPage(),
-            ),
+            MaterialPageRoute(builder: (context) => const NaacPage()),
           );
         },
       ),
@@ -235,10 +262,7 @@ class JSSDrawer extends StatelessWidget {
         borderRadius: BorderRadius.circular(10),
       ),
       child: ListTile(
-        leading: const Icon(
-          Icons.work_outline,
-          color: Colors.white70,
-        ),
+        leading: const Icon(Icons.work_outline, color: Colors.white70),
         title: const Text(
           'Training & Placements',
           style: TextStyle(
@@ -251,21 +275,27 @@ class JSSDrawer extends StatelessWidget {
           Navigator.pop(context);
           Navigator.push(
             context,
-            MaterialPageRoute(
-              builder: (context) => const PlacementsPage(),
-            ),
+            MaterialPageRoute(builder: (context) => const PlacementsPage()),
           );
         },
       ),
     );
   }
 
-  Widget _buildDrawerItem(BuildContext context, IconData icon, IconData selectedIcon, String label, int index) {
+  Widget _buildDrawerItem(
+    BuildContext context,
+    IconData icon,
+    IconData selectedIcon,
+    String label,
+    int index,
+  ) {
     final isSelected = selectedIndex == index;
     return Container(
       margin: const EdgeInsets.only(bottom: 8),
       decoration: BoxDecoration(
-        color: isSelected ? JSSColors.goldenAccent.withValues(alpha: 0.25) : Colors.transparent,
+        color: isSelected
+            ? JSSColors.goldenAccent.withValues(alpha: 0.25)
+            : Colors.transparent,
         borderRadius: BorderRadius.circular(10),
       ),
       child: ListTile(

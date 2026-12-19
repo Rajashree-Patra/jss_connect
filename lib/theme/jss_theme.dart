@@ -7,9 +7,13 @@ class JSSColors {
   static const Color lightMaroon = Color(0xFFA72B21);
   static const Color goldenAccent = Color(0xFFC99619);
   static const Color darkBlueGrey = Color(0xFF2A3E48);
-  static const Color background = Color(0xFFFAF8F3); // Clean, airy, premium warm ivory canvas
+  static const Color background = Color(
+    0xFFFAF8F3,
+  ); // Clean, airy, premium warm ivory canvas
   static const Color surfaceWhite = Color(0xFFFFFFFF);
-  static const Color textDark = Color(0xFF1A1A1A); // Crisp high-contrast dark text
+  static const Color textDark = Color(
+    0xFF1A1A1A,
+  ); // Crisp high-contrast dark text
   static const Color textMuted = Color(0xFF4A4A4A);
   static const Color borderGrey = Color(0xFFDCD6CE);
 }
@@ -71,27 +75,24 @@ class JSSTheme {
         centerTitle: false,
       ),
       navigationBarTheme: NavigationBarThemeData(
-        backgroundColor: JSSColors.surfaceWhite.withValues(alpha: 0.95),
-        indicatorColor: JSSColors.primaryMaroon.withValues(alpha: 0.15),
+        backgroundColor: JSSColors.primaryMaroon,
+        indicatorColor: JSSColors.goldenAccent.withValues(alpha: 0.25),
         elevation: 8,
         iconTheme: WidgetStateProperty.resolveWith((states) {
           if (states.contains(WidgetState.selected)) {
-            return const IconThemeData(color: JSSColors.primaryMaroon);
+            return const IconThemeData(color: JSSColors.goldenAccent);
           }
-          return const IconThemeData(color: JSSColors.textMuted);
+          return IconThemeData(color: Colors.white.withValues(alpha: 0.75));
         }),
         labelTextStyle: WidgetStateProperty.resolveWith((states) {
           if (states.contains(WidgetState.selected)) {
             return const TextStyle(
-              color: JSSColors.primaryMaroon,
+              color: Colors.white,
               fontWeight: FontWeight.bold,
               fontSize: 11,
             );
           }
-          return const TextStyle(
-            color: JSSColors.textMuted,
-            fontSize: 11,
-          );
+          return const TextStyle(color: Colors.white70, fontSize: 11);
         }),
       ),
     );

@@ -1,0 +1,1208 @@
+Computer Science & Engineering (AI & ML)
+Official source: https://jssateb.ac.in/pview/aiml
+
+JSS Mahavidyapeetha
+
+JSS Academy of Technical Education, Bengaluru
+Approved by All India Council for Technical Education (AICTE), New Delhi. Recognized under 2(f) University Grants Commission
+(UGC), New Delhi Affiliated to Visvesvaraya Technological University (VTU) Belagavi, Karnataka. Recognized by Govt. of
+Karnataka.
+
+Computer Science & Engineering (Artifical Intelligence & Machine Learning)
+WELCOME TO JSS ACADEMY OF TECHNICAL EDUCATION, BENGALURU-560060
+X
+
+................................................
+................................................
+................................................
+................................................
+................................................
+................................................
+................................................
+................................................ Close Block A
+
+Introduction
+JSS Academy of Technical Education, Bengaluru is proud to start Bachelor of Engineering (B.E) program in Artificial Intelligence
+and Machine Learning from the current year 2021 with an intake of 60. This can be attributed as a result of the Institutions’
+potential and also the significant contributions made to AI & ML field.The emergence of the department is also the consequence of
+the huge demand from the industry, and the need to address emerging real world applications and research problems arising in
+this rapidly evolving field. The current intake for the program is 120. Faculty with expertise in AI & ML and allied fields have good
+teaching and research experience to impart quality education in AI & ML through state-of-the-art learning environment. Funded
+projects related to AI & ML applications and research is being implemented at the Institution. Several Patents and publications are
+accomplished in AI & ML domain. Awards and recognitions are conferred from reputed organizations to faculty for their
+contributions to the field. Workshops, seminars and National/International conferences on AI & ML are organized regularly. To
+keep abreast with Industry requirements and standards, Industry Experts are involved in curriculum development and course
+delivery. Several MoUs with Industries are established for Students Training, Seminars, Internships and Project works. Well
+established teaching-learning processes will be practiced to effectively implement student-centric outcome based education. The
+department will offer various Students’ forum/clubs for students to exhibit their talent in curricular and co-curricular activities.
+Mentoring system exists to help students at the individual level for Professional guidance, career advancement, course work
+specific issues and for all-round development. With these strengths, the department's endeavor is to train the students on strong
+foundations of AI and ML to meet the emerging challenges of industry and society.
+
+Message From HOD
+Dr. Anil B C
+Professor & Head
+hodaiml@jssateb.ac.in : +91-9886519295
+A major goal of the Department is to provide students with hands-on training, project-based classes, research projects and
+internships that can be integrated into interdisciplinary teams in order to invent the future. Among the many demands of the IT
+industry, the curriculum at the Department of AI&ML is meticulously planned and continuously updated by university.In this era of
+technology, exposure to real world problems is a must, and every student is provided with an environment which shapes them into
+a confident individual with the necessary skills to fit into any role in the industrial world.
+
+VISION
+? To emerge as center of academic and research excellence by producing graduates to lead the Artificial Intelligence-driven
+technological revolution.
+
+MISSION
+? Impart quality education in Artificial Intelligence & Machine Learning through state-of-the-art learning environment.
+? To build a vibrant community of faculty and students equipped with interdisciplinary Artificial Intelligence & Machine Learning
+knowledge and skills to solve real industry specific problems.
+? To facilitate socially responsive research and innovation center to serve the needs of society.
+Program Educational Outcomes
+# | | Program Educational Outcomes :-The Graduates will be able to: |
+PEO-1 | |
+Graduates shall possess vital skills to familiarize to emergent technologies & environment to solve tangible world problems.
+|
+PEO-2 | |
+Graduates shall have the ability to carry out research in the advanced areas of AI & ML and address the needs of the society.
+|
+PEO-3 | |
+Graduates shall have essential managerial skills to become competent professionals and entrepreneurs.
+|
+Program Specific Outcomes
+# | | Program Specific Outcomes :-The Graduates will be able to: |
+PSO-1 | |
+Apply the ideologies of Basic Engineering Science to gain the hardware and software features of Computer Science.
+|
+PSO-2 | |
+Ability to design and develop AIML applications using numerous software and hardware tools.
+|
+PSO-3 | |
+Exhibit the real-world competence using extensive range of programming languages.
+|
+Program Outcomes
+# | | Program Outcomes :-The Graduates will be able to: |
+PO-1 | |
+Engineering Knowledge: Apply knowledge of mathematics, natural science,computing, engineering fundamentals and an
+engineering specialization asspecified in WK1 to WK4 respectively to develop to the solution of complexengineering problems.
+|
+PO-2 | |
+Problem analysis: Identify, formulate, review research literature and analyzecomplex engineering problems reaching
+substantiated conclusions withconsideration for sustainable development. (WK1 to WK4)
+|
+PO-3 | |
+Design/development of solutions: Design creative solutions for complexengineering problems and design/develop
+systems/components/processes tomeet identified needs with consideration for the public health and safety,whole life cost, net
+zero carbon, culture, society and environment as required.(WK5)
+PO-4 | |
+Conduct investigations of complex problems: Conduct investigations ofcomplex engineering problems using research-based
+knowledge includingdesign of experiments, modelling, analysis
+PO-5 | |
+Engineering Tool Usage: Create, select and apply appropriate techniques,resources and modern engineering
+PO-6 | |
+The Engineer and The World: Analyze and evaluate societal andenvironmental aspects while solving complex engineering
+problems for itsimpact on sustainability with reference to economy, health, safety, legalframework, culture and environment.
+(WK1, WK5, and WK7).
+PO-7 | |
+Ethics: Apply ethical principles and commit to professional ethics, humanvalues, diversity and inclusion; adhere to national
+|
+PO-8 | |
+Individual and Collaborative Team work: Function effectively as an individual,and as a member or leader in
+diverse/multi-disciplinary teams. |
+PO-9 | |
+Communication: Communicate effectively and inclusively within theengineering community and society at large, such as being
+able tocomprehend and write effective reports and design documentation, makeeffective presentations considering cultural,
+language, and learning differences |
+PO-10 | |
+Project Management and Finance: Apply knowledge and understanding ofengineering management principles and economic
+decision-making and applythese to ones own work, as a member and leader in a team, and to manageprojects and in
+multidisciplinary environments |
+PO-11 | |
+Life-Long Learning: Recognise the need for, and have the preparation andability for i) independent and life-long learning ii)
+adaptability to new andemerging technologies and iii) critical thinking in the broadest context oftechnological change. (WK8) |
+About AI & ML
+Artificial Intelligence (AI) and its applications have brought enormous changes to our lives. AI attempts to bring in intelligence into
+machines artificially by mimicking the human intelligence. AI refers to machines and solutions that imitate "cognitive" functions that
+humans associate with the human mind, such as "learning" and "problem solving”. Machine learning (ML) is the study of computer
+algorithms that improve through experience and by the use of data. It is seen as a part of artificial intelligence which tries to build
+self-learning ability into the machines. It is about machines improving from data, knowledge, experience, and interaction. AI & ML
+is an upcoming field in the area of computer science that is rapidly expanding its boundaries to variety of fields like manufacturing,
+agriculture, healthcare, data security, entertainment, education, gaming, finance, social media, autonomous transportation,
+robotics, e-commerce, natural language processing and many more.
+Why AI & ML program?
+As the requirement for technology and its problem-solving abilities continues to grow, more companies have recognized the need
+to adopt AI and ML algorithms to create smarter, more personalized and insightful solutions. Every impactful technology company
+now has an Artificial Intelligence team in place. These companies are investing billions to build intelligent systems. Companies
+such as Google, Facebook, and Amazon are not just employing AI, but have made it a central part of their core intellectual
+property. Machine learning and deep learning will create a new set of jobs in the coming years. An under graduate degree in this
+discipline would make the graduates industry-relevant and also enable them for higher studies, research and entrepreneurship in
+the most sought-after AI and ML field. This program provides cutting-edge mathematical foundations, programming skills and AI
+tools & techniques required to create smart solutions to drive innovation across all spheres. Through this program, Graduates are
+equipped with the knowledge and skills of computer science & engineering and advanced technologies of AI & ML and are in a
+favorable position to be part of the AI-driven technological revolution to create meaningful change and measurable impact for
+businesses and society.
+Teaching Faculty
+# | | Faculty Name | | Qualification (Specialization) | | Desig. | | Exp. Yrs | | DOJ | | Nature of Association | | Profile | | Email-Id |
+1 | | Dr. ANIL B.C | | B.E.,M.Tech.,Ph.D. (Image Processing/Big Data/Machine Learning) | | Professor & Head | | 13.6 | |
+13-02-2013 | | Regular | | Click Here | | hodaiml @jssateb.ac.in |
+2 | | Dr. ABHILASH. C.B | | B.E,M.Tech,Ph.D. (AI and ML) | | Professor | | 13 | | 14-12-2013 | | Regular | | Click Here | | abhilashcb
+@jssateb.ac.in |
+3 | | Ms. SNEHA Y.S | | B.E.,M.Tech (Ph.D) | | Assistant Professor | | 1 | | 23-05-2024 | | Regular | | Click Here | | yssneha
+@jssateb.ac.in |
+4 | | Mrs. GEETHANJALI C.M | | B.E.,M.Tech (Ph.D) | | Assistant Professor | | 2 | | 07-10-2024 | | Regular | | Click Here | |
+geethanjalicm @jssateb.ac.in |
+5 | | Ms. PRIYANKA. S | | B.E.,M.Tech | | Assistant Professor | | 0 | | 13-09-2025 | | Regular | | Click Here | | priyankas
+@jssateb.ac.in |
+6 | | Mr. MANJUNATH S.R | | B.E.,M.Tech | | Assistant Professor | | 10 | | 10-12-2025 | | Regular | | Click Here | | manjunathsr
+@jssateb.ac.in |
+7 | | Mr. CHANNAPPA GOWDA D.V | | B.E.,M.Tech (Ph.D) | | Assistant Professor | | 12 | | 15-12-2025 | | Regular | | Click Here | |
+channappagowdadv @jssateb.ac.in |
+8 | | Ms. GAGANA G.R NAYAKA | | B.E.,M.Tech | | Assistant Professor | | 1.5 | | 12-01-2026 | | Regular | | Click Here | | gaganagr
+@jssateb.ac.in |
+9 | | Mrs. B GAYATHRI KAMATH | | B.E.,M.Tech.,(Ph.D) | | Assistant Professor | | 16 | | 01-12-2023 | | Regular | | Click Here | |
+gayathrikamath @jssateb.ac.in |
+Technical Staff
+# | | Name | | Qualification | | Designation | | Exp.Yrs | | Email-ID |
+1 | | Mr. Manuraj L | | Diploma | | Instructor | | 9 | | manurajl@jssateb.ac.in |
+2 | | Mrs. Pooja M | | Diploma | | Instructor | | 5 | | poojam@jssateb.ac.in |
+3 | | Mr. Shreyas A K | | Diploma | | Instructor | | 6 | | shreyasak@jssateb.ac.in |
+4 | | Mr.MahadevaPrasad H P | | Diploma | | Instructor | | 8 | | mahadevaprasadhp@jssateb.ac.in |
+5 | | Mr. Nagendra Swamy M | | Bsc., IT(MCA) | | Instructor | | 15.5 | | nagendraswamym@jssateb.ac.in |
+Supporting Staff
+# | | Name | | Qualification | | Designation | | Exp.Yrs | | Email-ID |
+1 | | Mr. Veerabhadraswamy. R | | ITI | | Lab Helper | | 10 | | rveerabhadraswamy@jssateb.ac.in |
+Career opportunities
+AI and ML are important drivers of digital transformation and have created plethora of job opportunities. There is a huge demand
+for skilled engineers trained in these technologies. AI & ML has created several roles like AI developer, Data Engineer, Data
+Analysts, Data scientist, Automation and Optimization Engineer, Natural Language Processing Scientist, Game developer,
+Robotics Engineer, Computer vision Engineer, Research Scientist, Machine Learning developer, Data warehouse engineer, AI
+Consultant, Machine Learning Architect etc. The program equips students for careers in corporate sector, R & D and government
+organizations in various computer science & engineering jobs and AI & ML jobs in particular. Further through various initiatives
+students will be encouraged for higher education and research.
+Major Companies recruiting AI & ML Engineers
+Adobe, Amazon, IBM, Accenture, Flipkart, Cognizant, Wipro, Mindtree, TCS, Bosch, Infosys, Onedirect, avenseus, Huawei,
+Licious, HSBC, Unisys, HCL, Mphasis
+Companies offering Internships with Stipend
+Samsung, Intel, Cognizant, Onedirect, AOL, Betsol, Textron, Prnston, Credator, Advanced systems Pvt. Ltd, Headspin, Evertz,
+mUni Campus
+Program Curriculum
+The four year B.E program in Artificial Intelligence and Machine learning comprises fundamentals of computer science courses
+along with necessary courses pertaining to AI and ML. This course helps to gain primary knowledge and skills in mathematics and
+core computer science courses like computer architectures, data structures and algorithms, operating systems, programming
+languages like Java and Python, Database technologies, communication networks. Students are imparted with basic and
+advanced courses related to AI & ML like principles of AI, advanced machine learning, digital image processing, neural networks
+and deep learning. Apart from the core courses, Students get to exposure to learn advanced and multidisciplinary courses
+relevant to AI & ML like computer vision, natural language processing, Internet of Things, Robotic process automation etc. The
+program includes good number of practical courses, mini and major projects and Internships.
+AI & ML Scheme and Syllabus:Click Here to view Industry Collaboration for the Program
+• M/s.Wipro • M/s Honeywell • M/s Intel • M/s. Qualitas Technologies Pvt. Ltd. • M/s.Tequed Labs Pvt. Ltd.
+Infrastructure and Facilities Infrastructure and Facilities:Click Here to view Placement
+Particulars | | 2024-25 |
+No of students | | 69 |
+No of students placed | | 40 |
+Higher studies | | 05 |
+Internship | | 08 |
+Extra curricular Activities:Click here to view Events CSE (AI&ML):Click here to view
+
+NAVIGATION
+? Civil Engineering
+? Computer Science and Engineering
+? Electronics and Communication Engineering
+? Electronics and Instrumentation Engineering
+? Information Science and Engineering
+? Mechanical Engineering
+? Master of Business Administration
+? MTech in VLSI Design
+? Physics Department
+? Chemistry Department
+? Maths Department
+? About JSSATEB Mahavidhyapeetha
+? Courses Offered
+? Departments
+? Library & Information Center
+? Research & Developments
+? NAAC Accreditation
+? JSSATE Community
+? JSSATE Alumni
+JSSATEB WhatsApp Desk Typically replies quickly × Select enquiry topic: Admissions Courses & Fees Placements General Start
+WhatsApp Chat
+Hello! I'm Zeno, JSSATEB's AI Assistant. ✕
+
+Zeno
+JSSATEB AI Assistant ✕ Z Hello! I'm Zeno, JSSATEB's AI Assistant. I can help you with admissions, courses, fees, placements,
+and more. Courses Placements Admissions Powered by vINe AI · JSSATEB
+                                        JSS Mahavidyapeetha
+                                 JSS Academy of Technical Education
+                     Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                         www. Jssateb.ac.in
+
+                                                         PROFILE
+1. Personal Details
+
+NAME                              Dr. Anil B C
+
+EDUCATION                         B.E (CSE), M.Tech(CSE), Ph.D (CSE),(PDF)
+DEPARTMENT                      CSE(AIML), JSSATEB
+DESIGNATION                     Professor & Head
+PHONE                           +91 9886519295
+                               anil.bc2@gmail.com
+EMAIL ID                       anilbc@jssateb.ac.in
+                               hodaiml@jssateb.ac.in
+Date of Joining (JSSATEB)       2013
+IEEE                            SENIOR Member
+
+
+2. Experience
+Total Experience in Years          Teaching: 13 Years                  Research: 07
+
+
+
+
+3. Qualifications
+COURSES             SPECIALIZATION Year of                  INSTITUTION                          UNIVERSITY
+                                     Award
+PhD                 Computer science 2022                   JSSATE, Bengaluru                    VTU, Belagavi
+                    and Engineering
+M.Tech              Computer science        2012            SBMJCE, Bengaluru                    Jain, Bengaluru
+                    and Engineering
+BE                  Computer science        2010            RYMEC, Bellary                       VTU, Belagavi
+                    and Engineering
+
+
+4. Research & Publications
+Papers Published in Web of           International: 04                           National: 00
+Science indexed Journals
+Papers Published in SCOPUS           International: 12                           National: 00
+indexed Journals
+Papers Published in other            International: 01                           National: 01
+Journals
+Papers Presented in Conferences      International:01                            National: 01
+/ Symposium
+
+5. Consultancy
+Title of the work                    Amount in         Date of               Duration   Grant issuing authority/ Body /
+                                     Rs.               receiving the                    Organization
+                                                       Grant
+Areapedia – Web based                1,20,000/- +      20/02/2020            Eight      M/s. INTARCS Technologies Pvt
+application                          18 % GST                                months     Ltd., Global Village Tech Park,
+                                                                                        Kengeri, Bangalore
+6. Major Publications
+
+    1.  Anil, B.C., Rajkumar, J.S., Gowdru, A.K., Rakshitha, K.P., Khaiyum, S., Lathamani,
+        B. and Ramadoss, B. 2025. Interpretable AI for Liver Cancer Detection: Cascaded
+        CNN & GLCM Integration. Engineering, Technology & Applied Science Research.
+        15, 2 (Apr. 2025), 21243–21248. DOI:https://doi.org/10.48084/etasr.10147.
+    2. B. C., Anil ., Savita, S., Shubhan, S., Mahrach, Y. ., Vidhate, D. A. ., & Babu, M. S.
+        . (2024). Application of Nanotechnology in Agricultural Systems: Improving
+        Efficiency and Sustainability. International Journal of Intelligent Systems and
+        Applications        in    Engineering,    12(10s),     07–12.     Retrieved     from
+        https://ijisae.org/index.php/IJISAE/article/view/4343.
+    3. Anil, B. C., Gowdru, A. K., Prithviraja, D., Kundur, N. C., & Ramadoss, B. (2023).
+        Identifying liver cancer cells using cascaded convolutional neural network and gray
+        level co-occurrence matrix techniques. IAES International Journal of Artificial
+        Intelligence (IJ-AI), 13(4), 3083–3091. https://doi.org/10.11591/ijai.v13.i3.pp3083-
+        3091.
+    4. Anil B C, Alpna Sharma, Surya Pratap Singh, Dr. P Joel Josephson, 2024. Predicting
+        Chronic Diseases and Measuring Drug Effectiveness in Diabetes using Machine
+        Learning and Statistical Methods to aid Clinical Decision Making. Library Progress
+        International. Vol. 44 No. 3 (2024): LIB PRO. 44(3), JUL-DEC 2024 (Published: 31-
+        07-2024)
+    5. Lathamani, B., Kundur, N.C., Swamy, C.J., Hanumanthaiah, P.K., Dhulavvagol,
+        P.M. and Anil, B.C. 2024. Enhancing the Scalability of Blockchain Networks using
+        a Data Partitioning Technique. Engineering, Technology & Applied Science
+        Research. 14, 6 (Dec. 2024), 17711–17716. https://doi.org/10.48084/etasr.8760.
+    6. Anil BC and Dayananda P(2021),Automatic Liver Tumor Segmentation based on
+        Multi-level Deep Convolutional Networks and Fractal Residual Network, IETE
+        Journal of Research,. pp. 1-10.https://doi.org/10.1080/03772063.2021.1878066
+        (IF:1.24)( WoS and Scopus).
+    7. Anil. B.C., Dayananda P, Nethravathi B and Raisinghani, M.S (2021), Efficient
+        Local Cloud-Based Solution for Liver Cancer Detection using Deep Learning,
+        International Journal of Cloud Applications and Computing, IGI Global. (IF: 0.43)
+        (WoS and Scopus).
+    8. Anil B C, Dr. Dayananda P,” Study on Segmentation and Liver Tumor Detection
+        Methods”, International Journal of Engineering & Technology, 2018, , Volume 7,
+        PP.28-33. DOI: 10.14419/ijet.v7i3.4.14670. ( Scopus Indexed).
+    9. Dayananda P, Anil BC, Sowmyarani CN, “Efficient Local Cloud Based Solution for
+        Diabetic Retinopathy Detection”, International Journal of Web-Based Learning and
+        Teaching Technologies, IGI global, Volume 16, Issue 3, Article 3, 2021.(Scopus
+        Indexed)
+    10. Shyam Sunder Bahety, Vishwadeep Tejaswi, Kishan Kumar, Sharad R Balagar, BC
+        Anil Journal, I. J. E. R. T. (2020). IJERT-Implementation of Automated Attendance
+        System using Facial Identification from Deep Learning Convolutional Neural
+        Networks. International Journal of Engineering Research and Technology (IJERT).
+        ISSN: 2278-0181.Special Issue 2020.
+          11. Nethravathi, B., Sinchana, S. S., & Anil B. C. (2019). Advanced face recognition-
+              based door unlock system using arduino. International Journal of Recent Technology
+              and Engineering (IJRTE), 8(3). ISSN: 2277-3878, Volume-8 Issue-3, September
+              2019. DOI:10.35940/ijrte.C6541.098319.
+          12. Kanakambika, P. N., Priyanka, S. S., & Anil, B. C. An Optimised Eye Blink
+              Detection Mechanism for Disabled Persons. Journal of Signal Processing, Volume 5,
+              issue 3. https://doi.org/10.5281/zenodo.3540429.
+
+13. Membership of Professional Bodies:
+                     1. ISTE Member
+                     2. Computer Society of India (CSI)
+14. Workshops /Conferences Attended
+
+ Sl.            Name of Co-            Title of Paper/workshop            Publisher/Organizer
+ No           Author/workshop
+
+     1.           Workshop           Workshop on Neural Systems -             IISc, Bangalore
+                                       Science and Engineering
+
+     2.           Workshop             Python and R programming              IARE HYD & NIT,
+                                                                                Warangal
+     3.           Workshop               Theory of computation                NIT, Warangal
+
+     4.           Workshop            Computational Data Science                JSSATEB
+
+     5.       National Symposium        Data Science – Trends &                 JSSATEB
+                                              opportunity
+     6.           Workshop          “ Microsoft Azura and cognitive      Microsoft & JSSATEB
+                                               services”
+
+
+     7.         Technical Talk           “Big Data Analytics ”                  JSSATEB
+
+
+
+     8.           Workshop                Cognitive computing            Accenture , Tower A,
+                                                                              Pritech Park,
+                                                                        Eco space Business Park,
+
+15. Details of NPTEL / COURSERA courses completed (Important)
+ Sl. No.     Name of the subject        Organised by                  Date of completion /      Grade /
+                                                                      Award                     Marks
+ 1           Azure ML: Deploying,      COURSERA                       2026                      90%
+             Managing, and
+             Experimenting with Models
+             on Coursera
+ 2           Accreditation and         NPTEL                          2020                      Elite (79%)
+             outcome based learning
+ 3           Introduction to IoT and   COURSERA                       2020                      91%
+             Embedded system
+ 4           COVID-19: What You        COURSERA                       2020                      100%
+             Need to Know (CME
+             Eligible)
+Irins Link : https://jssateb.irins.org/profile/98675
+Scopus Link : https://www.scopus.com/authid/detail.uri?authorId=57211910162
+Google Scholar Link : https://scholar.google.co.in/citations?user=Nf9XSlYAAAAJ
+                                                    JSS Mahavidyapeetha
+                        JSS Academy of Technical Education
+                        Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                            www. jssateb.ac.in
+
+                                                    FACULTY PROFILE
+Department: Computer Science & Engineering
+1.   Personal Details
+
+       NAME                              Abhilash C B
+       DEPARTMENT                        Computer Science and Engineering
+       DESIGNATION                       Associate Professor
+       PHONE                             9986721751
+       EMAIL ID                          abhilashcb@jssateb.ac.in
+       Date of
+       Joining
+       (JSSATEB)                         14th February 2013
+
+
+
+
+2.   Experience
+
+Total Experience in Years            Teaching: 10              Industry: 01            Research: 03
+
+
+
+3.   Qualifications
+
+COURSES               SPECIALIZATION Year of INSTITUTION                                UNIVERSITY
+                                       Award
+                      Computer Science
+B.E.                                   2010  SJCE, Mysore                               VTU, Belagavi
+                      and Engineering
+MTech                 Software         2012                                             VTU, Belagavi
+                                             SJCE, Mysore
+                      Engineering
+                      Artificial              In
+Ph.D.                                                                                   IIIT Dharwad
+                      Intelligence            process IIIT Dharwad
+
+
+4.   Research & Publications
+
+Papers Published in Web of             International: 02                National: 00
+Science indexed Journals
+Papers Published in SCOPUS             International: 10                National: 00
+indexed Journals
+Papers Published in other              International: 03                National: 00
+Journals
+Papers Presented in                    International: 07                National:
+Conferences / Symposium
+Books / Book chapters                  Name of the book: 02
+Published                        Publisher: CRC Press
+                                 Year of Publication: 2022 and 2023
+5.   Research Guidance
+
+PhD Guide? Give field &          NIL
+University
+
+
+PhDs / Projects Guided           Ph.D.                                Projects at Master’s Level:
+                                 Awarded:                             Projects at Bachelor’s Level:
+                                 Guiding:
+
+
+6.   Grants
+
+     i. Funds Received (Projects): NIL
+
+
+
+     ii. Consultancy
+Title of the work                Amount in    Date of            Duration Grant issuing authority/ Body /
+                                 Rs.          receiving                   Organization
+                                              the Grant
+
+
+
+7.   Publications
+     i. International Journals
+
+Sl. No.     Title                Autho        Journal        Volume / WOS/                 Impact       Publisher
+                                                             issue
+                                 rs           Name                    Scopus               factor
+1           Ontology-            Abhila       Connection     35, 1          WOS            1.97
+                                                                                                        Taylor and
+            based semantic       sh CB,       Science 35                                                Francsis
+            data                 Kavi         (1),
+            interestingness      Mahes        2190499
+            using BERT           h,
+            models               Nihar
+                                 Sanda
+2           Ontology is          CB           Journal of     1              WOS            3.28
+                                                                                                        SAGE
+            what makes           Abhilas      Information                                               Publications
+            data                 h, K         Science
+            interesting:         Mahesh
+            Interestingness
+            framework for
+            COVID-19
+            corpora
+3           Semantic             CB           Internationa   16, 1          Scopus         0.51
+                                                                                                        Inderscience
+            association          Abhilas      l Journal of                                              Publishers
+            rules for data       h, K         Metadata,                                                 (IEL)
+            interestingness      Mahesh       Semantics
+            using domain                      and
+            ontology                          Ontologies
+     ii. National Journals
+
+Sl. No.   Title of the       Name(s) of Author(s)   Name of       Volume       WOS /         Impact       Publisher
+          paper                                     the Journal   No. Issue    Scopus        Factor
+                                                                  No.          / Both
+                                                                  Year
+
+
+
+
+     iii. Conferences
+
+Sl. No.    Title of the      Name(s) of        Name of the        Volume      WOS /          Impact       Publisher
+                             Author(s)                                        Scopus
+           paper                               Conference         No. Issue                  Factor
+                                                                  No.
+                                                                  Year
+1          Ontology-         CB Abhilash,      TENCON             2022        Scopus                      IEEE
+           based             Kavi Mahesh
+           Methods for
+           Healthcare
+           System
+2                            CB Abhilash,      MTSR 2021          2021        Scopus                      Springer
+                                                                                                          Internatio
+           Ontology-         Kavi Mahesh                                                                  nal
+           based                                                                                          Publishing
+           interestingness
+           in covid-19
+           data
+
+     iv. Workshops /Conferences Attended
+
+Sl. No.     Name of the workshop / Conference          Organiser                 Date
+1           ICON – International Conference on         IIIT Delhi                2022
+            Natural Language Processing
+
+     v. Workshops / Conference (Organized)
+
+Sl. No. Name of the workshop /                 Organised by                   Date              Role
+        Conference
+
+
+8.   Details of NPTEL / COURSERA courses completed
+
+Sl. No. Name of the subject                   Organised by            Date of completion /      Grade /
+                                                                      Award                     Marks
+
+
+
+
+9.   Membership of Professional Bodies: IFERP
+                                    JSS Mahavidyapeetha
+                             JSS Academy of Technical Education
+                  Dr.Vishnuvardhan Road, Srinivasapura post Bangalore-560060
+
+                                                PROFILE
+
+1. Personal Details
+
+NAME                        Sneha Y S
+EDUCATION                   B.E (CSE), M.Tech (CSE)
+DEPARTMENT                  CSE(AIML), JSSATEB
+DESIGNATION                 Assistant Professor
+PHONE NO                    9449034419
+EMAIL ID                    yssneha@jssateb.ac.in
+
+
+Date of Joining             23-05-2024
+(JSSATEB)
+
+2. Experience
+
+     Total Experience in       Teaching: 1.8 Years                   Research: -
+            Years
+
+SL
+                  Organization                   Department             Duration               Designation
+NO
+           JSS Academy of Technical           Department of CSE
+ 1                                                                 May, 2024 - present      Assistant Professor
+              Education, Bengaluru                 (AIML)
+        Kalpataru Institute of Technology,                           September, 2023 -
+ 2                                            Department of CSE         May, 2024
+                                                                                            Assistant Professor
+                      Tiptur
+
+3. Qualifications
+
+                                             Year of
+COURSES         SPECIALIZATION                                    INSTITUTION                  UNIVERSITY
+                                             Award
+                  Computer science                     Maharaja Institute of Technology,       VTU, Belagavi
+  M.Tech          And Engineering             2023                 Mysore
+                  Computer science                     Kalpataru Institute of Technology,
+     B.E                                      2021                   Tiptur                    VTU, Belagavi
+                  And Engineering
+4. Workshops/Conferences Attended
+
+
+        Name of Co-
+                                                       Name of the
+Sl.No Author/workshop       Title of Paper/workshop                   Publisher/Organizer
+                                                       Conference
+  1. 4    Workshop          Innovation in Artificial                 MS Ramaiah University,
+     .                           Intelligence           FDP               Bengaluru
+
+  2. 6                    Leadership Development          FDP
+     .     Workshop              Program                                   JSSATEB
+
+  3. 7                                                    FDP
+     .     Workshop             Generative AI                          RVITM, Bengaluru
+
+  4. 8                         AI & Emerging
+                                                          FDP
+     .     Workshop             Technologies                            JSS STU, Mysore
+                                     JSSMahavidyapeetha
+                               JSSAcademyofTechnicalEducation
+                   Dr.VishnuvardhanRoad,SrinivasapurapostBangalore560060ww
+                                        w.Jssateb.ac.in
+
+                                                      PROFILE
+1. PersonalDetails
+
+NAME                        Geethanjali CM
+
+EDUCATION                    B.E (CSE), M.Tech(CNE)
+DEPARTMENT                   CSE(AIML), JSSATEB
+DESIGNATION                  Assistant Professor
+PHONE                        9590150166
+
+EMAIL ID                    geethanjalicm@jssateb.ac.in
+
+Date of Joining (JSSATEB)    7-10-2024
+2. Experience
+Total Experience in Years    Teaching:2.5Years               Research:
+
+
+
+
+3. Qualifications
+COURSES          SPECIALIZATION Yearof                 INSTITUTION                     UNIVERSITY
+                                  Award
+M.Tech           Computer         2017                NIE,Mysore                       VTU, Belagavi
+                 Networking And
+                 Engineering
+BE               Computer science 2015                 VVCE,Mysore                     VTU, Belagavi
+                 And Engineering
+
+
+
+
+1. Workshops/Conferences Attended
+
+
+Sl.No        Name of Co-             Title ofPaper/workshop              Name of the            Publisher/Organizer
+           Author/workshop                                               Conference
+
+  1.           Workshop              Current trends in ML with               FDP                 Dayanand Sagar
+                                              Python                                            University,Bangalore
+
+
+  2.           Workshop                    Cyber Security                    FDP                  KBT College of
+                                                                                                Engineering ,Nashik
+  3.           Workshop                Data Science & Docker                 FDP                  ACS College of
+                                            Technology                                          Enginering,Bangalore
+  4.           Workshop                   Innovation in AI                   FDP                    MS Ramaiah
+                                                                                                University,Bengaluru
+ 6.           Workshop              Intense Leadership              FDP                  JSSATEB
+                                   Development Program
+
+ 7.           Workshop            DevOps and Generative AI          FDP                  JSSATEB
+
+
+
+ 8.           Workshop            Recent Trends in AI&ML            FDP                 SJCE,Mysore
+
+
+
+
+15. Details of NPTEL/COURSERA courses completed
+Sl.No.      Name of the subject          Organised by        Date of completion/Award
+
+  1      C Programming                     NPTEL                      2020
+
+  2      Introduction to HTML            COURSERA                     2023
+                                    JSSMahavidyapeetha
+                             JSS Academy of Technical Education
+                  Dr.VishnuvardhanRoad,SrinivasapurapostBangalore-560060
+                                            PROFILE
+1. PersonalDetails
+
+NAME                       Priyanka S
+EDUCATION                  B.E(CSE),M.Tech (CNE)
+DEPARTMENT                 CSE(AIML),JSSATEB
+DESIGNATION                Assistant Professor
+PHONENO                    9108855161
+EMAILID                    priyankas@jssateb.ac.in
+
+
+Date of Joining            13-09-2025
+(JSSATEB)
+
+2. Experience
+
+     Total Experience in     Teaching:0 Years                     Research:-
+            Years
+
+SL
+                  Organization                  Department           Duration             Designation
+NO
+ 1
+
+ 2
+
+
+3. Qualifications
+
+                                        Yearof
+COURSES         SPECIALIZATION                               INSTITUTION                   UNIVERSITY
+                                        Award
+                  Computer                           RV College of engineering,             VTU,Belagavi
+ M.Tech           Network And            2025                    Bangalore
+                  Engineering
+                  Computer science                   Maharaja Institute of Technology ,
+     B.E                                 2022                      ,Mysore                 VTU, Belagavi
+                  And Engineering
+4. Workshops/ConferencesAttended
+
+
+        Name of Co-
+                                                       Nameofthe
+Sl.No Author/workshop         TitleofPaper/workshop                    Publisher/Organizer
+                                                       Conference
+  1.      9th international   SDN Integrated ML                      RV College of
+                              Approach for Efficient    IEEE         Engineering , Bangalore
+       Conference on CSITSS   DDOS Detection and        Conference
+                              Mitigation
+                                     JSS Mahavidyapeetha
+                              JSS Academy of Technical Education
+                   Dr.Vishnuvardhan Road, Srinivasapura post Bangalore-560060
+                                               PROFILE
+1. Personal Details
+
+NAME                        Mr.Manjunath S R
+EDUCATION                   B.E(CSE),M.Tech (CSE),(Ph D)
+DEPARTMENT                  CSE(AIML),JSSATEB
+DESIGNATION                 Assistant Professor
+PHONE NO                    9353913758
+EMAIL ID                    manjunathsr@jssateb.ac.in
+
+                            10-12-2025
+Date of Joining
+(JSSATEB)
+
+2. Experience
+
+      Total Experience in       Teaching: 10 Years                  Research: -
+             Years
+
+SL
+                   Organization                 Department             Duration              Designation
+NO
+            JSS Academy of Technical             CSE (AIML)
+ 1                                                               Dec 2025 - Present       Assistant Professor
+              Education, Bengaluru
+                 CMR University                                  Jan 2025 to Dec 2025
+ 2                                                   CSE                                  Assistant Professor
+                  REVA University                                Feb-2023 to March 2024
+ 3                                                   CSIT                                 Assistant Professor
+                         RRCE                                     Sep 2020 to Feb 2023
+ 4                                                   CSE                                  Assistant Professor
+
+
+3. Qualifications
+
+                                           Year of
+COURSES          SPECIALIZATION                                 INSTITUTION                  UNIVERSITY
+                                           Award
+                   CSE                                  GSSIT, Bangalore                      VTU,Belagavi
+M.Tech                                      2014
+                   CSE                                  JSSATE, Bangalore
+B.E                                         2012                                             VTU, Belagavi
+
+                   CSE                                  REVA University
+ Pursuing                                   2023                                            REVA University
+   PhD
+4. Workshops/Conferences Attended
+
+
+        Name of Co-
+                                                             Name of the
+Sl.No Author/workshop       Title of Paper/workshop                          Publisher/Organizer
+                                                             Conference
+  1. Workshop               “Artificial Intelligence                        SJCIT, Chikaballapur
+                                  and                  FDP
+                            Machine Learning”
+  2.                       Research Issues and         FDP
+       Workshop                                                            VIT, Vellore
+                           Challenges in Big Data
+                                  and
+                           Analytics: Tools,
+                                   Techniques,
+                           and Applications
+  3.                                                   FDP
+       Workshop                  Arduino                                   ACS College of
+                                                                           Engineering
+  4.                     Advanced Database
+       Workshop                                        FDP                 REVA University
+                         Techniques
+  5. Workshop            Latex
+                                                       FDP                 REVA University
+                                      JSS Mahavidyapeetha
+                               JSS Academy of Technical Education
+                    Dr.Vishnuvardhan Road, Srinivasapura post Bangalore-560060
+
+                                                PROFILE
+ 1. Personal Details
+
+ NAME                         Channappa Gowda D V
+ EDUCATION                    B.E (ISE), M.Tech (Software Engineering), (Ph.D)
+ DEPARTMENT                   CSE(AIML), JSSATEB
+ DESIGNATION                  Assistant Professor
+ PHONE NO                     9844321094
+ EMAIL ID                    channappagowdadv@jssateb.ac.in
+
+
+ Date of Joining              15-12-2025
+ (JSSATEB)
+
+
+ 2. Experience
+
+Total Experience in Years        Teaching: 12 Years               Research: 6-8 Years
+
+
+ SL
+                   Organization                  Department               Duration                 Designation
+ NO
+    JSS Academy of Technical            Department of CSE
+  1                                                                  Dec, 2025- present         Assistant Professor
+    Education, Bengaluru-60                  (AIML)
+     The Oxford college of Engineering,                              July, 2013-Dec, 2025
+  2                                     Department of ISE                                       Assistant Professor
+     Bommanahalli, Bengaluru-68
+
+ 3. Qualifications
+
+                                            Year of
+COURSES          SPECIALIZATION                                   INSTITUTION                      UNIVERSITY
+                                            Award
+      (Ph.D)     Image Processing           Pursuing Research center (The Oxford college           VTU, Belagavi
+                                                     of Eng.)
+               Software Engineering                     P.E.S Institute of
+   M.Tech                                     2012                                                 VTU, Belagavi
+                                                        Technology (PESIT), Bangalore
+               Information Science and                   Jawaharlal Nehru National College Of
+       B.E     Engineering                    2010                                                 VTU, Belagavi
+                                                         Engineering (JNNCE), Shimoga
+   4. Journal papers: International:2 National:3
+
+1. The article" Video Semantic Segmentation Network with Low Latency Based on Deep Learning" has been
+published successfully on Volume 15 Issue 03 Year 2023 of IJCNIS (International Journal of Communication
+Networks and Information Security). Q3
+2. The article "Video Semantic Segmentation with Low Latency" is published on the TELKOMNIKA
+Telecommunication Computing Electronics and Control, ISSN 1693-6930; a SCOPUS/ScimagoJR indexed journal,
+CiteScore: 3.8 (Q2 CiteScore Quartile in Electrical and Electronic Engineering); SNIP: 0.558 and SJR:0.286.
+3.Published a research paper titled “Robust and Secure Access Schema using Dual Factor Authentication and OTP
+using Android Interface” in IJIRCCE, Volume 5, Issue 6, June 2017
+4.Published a paper entitled “Voice Control Chatbot for Ticket Booking Using NLP” in IJIRCCE, Volume 8, issue
+6, June 2020
+5.Published a paper entitled “Personal Assistant Robot System Using Node MCU” In IJIRCCE, Volume 8, issue 6,
+June 2020
+
+   5. Conference papers: International:1 National:1
+
+1. Published a paper entitled “Detecting and tracking of multiple objects in a single frame with YOLO”. 2021 6th
+IEEE International conference on recent trends on Electronics, Information, Communication and Technology
+(RTEICT)
+2. Presented a paper entitled “Application of Robotics for Hazardous or Warfield Activities”. in “National
+Conference on Sustainable Engineering and Management”
+
+
+   6. NPTEL Course Completed
+
+1. Introduction to the Internet of Things.
+
+
+   7. Book Publication
+
+1. Published a book titled “Infinite Depth: Exploring Deep Learning”, Alpha International Publication, First
+Edition, September 25, 2024 (ASIN: B0DHZW5R1X).
+                                    JSSMahavidyapeetha
+                             JSS Academy of Technical Education
+                  Dr.VishnuvardhanRoad,SrinivasapurapostBangalore-560060
+
+                                             PROFILE
+1. PersonalDetails
+
+NAME                       GAGANA G R NAYAKA
+EDUCATION                  B.E(CSE),M.Tech (CSE)
+DEPARTMENT                 CSE(AIML),JSSATEB
+DESIGNATION                Assistant Professor
+PHONENO                    8217699531
+EMAILID                     gaganagr@jssateb.ac.in
+
+
+Date of Joining             12-01-2026
+(JSSATEB)
+
+2. Experience
+
+     Total Experience in      Teaching: 1.5Years                   Research:-
+            Years
+
+SL
+                  Organization                Department              Duration           Designation
+NO
+           PESITM. Shivamogga                        CSE
+ 1                                                                       1.5          Assistant Professor
+
+ 2
+
+
+3. Qualifications
+
+                                         Year of
+COURSES         SPECIALIZATION                                INSTITUTION                  UNIVERSITY
+                                         Award
+                  Computer Science                    SSIT College Tumkur         Sri Siddhartha Academy
+ M.Tech           And Engineering          2022
+                                                                                    of higher Education.
+                  Information science                Alva’s institute of
+     B.E                                   2020      Engineering and Technology       VTU, Belagavi
+                  And Engineering
+4. Workshops/Conferences Attended
+
+
+        Name of Co-
+                                                      Name of the
+Sl.No Author/workshop       Title of Paper/workshop                 Publisher/Organizer
+                                                      Conference
+  1.
+                                                  JSS Mahavidyapeetha
+                                           JSS Academy of Technical Education
+                               Dr. Vishnuvardhan Road, Srinivasapura post Bangalore 560060
+                                                   www. Jssateb.ac.in
+
+
+
+                                                   FACULTY PROFILE
+Department: Information Science & Engineering
+
+1. Personal Details
+ NAME                              Mrs B Gayathri Kamath
+
+ DEPARTMENT                        Information Science & Engineering
+ DESIGNATION                       Assistant Professor
+ PHONE                             +91 9886282882
+ EMAIL ID                          gayathrikamath@jssateb.ac.in
+
+ Date of Joining (JSSATEB)         01/12/2023
+
+
+
+2. Experience
+ Total Experience in Years         Teaching: 16 years               Industry: NIL             Research: 3 Years
+
+
+
+
+3. Qualifications
+ COURSES           SPECIALIZATION           Year of       INSTITUTION                          UNIVERSITY
+                                            Award
+B. E               Computer Science         2001          Manipal Institute of Technology,     Mangalore University
+                   & Engineering                          Manipal
+ M.Tech            Computer Science         2007          Vinayaka Mission, Salem             Vinayaka Mission
+                   & Engineering                                                              University
+
+ Ph. D             Computer Science         Pursuing      University of Visvesvaraya College Bangalore Univerisity
+                   & Engineering                          of Engineering, Bangalore
+
+4. Research & Publications
+ Papers Published in Web of           International:01                         National:NIL
+ Science indexed Journals
+ Papers Published in SCOPUS           International:5                          National:NIL
+ indexed Journals
+ Papers Published in other            International:NIL                        National:NIL
+ Journals
+ Papers Presented in Conferences      International:05                         National:
+ / Symposium
+    Books / Book chapters Published   Name of the book:
+                                      Complete reference to
+                                      Microprocessor Manual
+                                      Publisher:Star-Tech
+                                      Year of Publication: 2009
+
+
+  5. Awards Received
+    Sl. No     Awards
+
+    1          Received BEST PAPER AWARD at BHTC 2023 onference held at JSS Research Center, JSS Hospital, Mysuru.
+
+    2.         Received BEST PAPER AWARD at INDISCON 2024 conference held at Punjab Engineering College, Chandigarh
+
+
+
+
+6. Publications
+         i. International Journals
+    Sl.        Title of the      Name(s) of          Name of the       Volume       WOS /       Impact     Publisher
+    No.        paper             Author(s)           Journal           No. Issue    Scopus /    Factor
+                                                                       No. Year     Both
+         1.    A Comparative                        International     2015         WOS    0.8
+                   Study of                         Journal of
+                   Network                          Computer
+                  Bandwidth          B Gayathri     Applications
+                  Allocation           Kamath
+                 Protocols for H S RameshBabu
+                 Data Center
+                 Networks in
+                    Cloud.
+         2.    A Deep Learning                                      Volume 7,    Scopus   9.53            Elsevier
+                Framework for Gayathri Hegde M,         Healthcare  100398,
+                                   P Deepa Shenoy,
+                Chronic Kidney                          Analytics   June 2025
+                                    Venugopal K R
+                 Disease stage     Dr Arvind Canchi
+                 classification
+         3.       A Privacy-                        Engineering,    Vol. 15, No.   Scopus 1.5
+                  Preserving                        Technology &    4, 26019-
+                   Federated     Gayathri Hegde M, Applied Science 26026
+               Learning Method     P Deepa Shenoy, Research         2025,
+                                    Venugopal K R
+                      with
+                                      Ruthu Jain
+                Homomorphic
+                                       Ruthvika
+                Encryption for      Arvind Canchi
+                Chronic Kidney
+                 Disease Stage
+                   Prediction
+         4.   Two-level Security Gayathri Hegde M, International    Vol. 10, No.   Scopus                 5.627
+              Approach for       P Deepa Shenoy,    Journal of      06; 2025
+              Secure EHR         Venugopal K R      Advanced
+              Sharing via                           Engineering and
+              Blockchain and                        Management
+              Cryptography                          Research
+         5.   Safeguarding       Gayathri Hegde M, Journal of       Volume 21      Scopus
+              Electronic Health P Deepa Shenoy,     Computer        No. 11, 2025
+              Records: A         Venugopal K R      Science
+              Review on Privacy
+              and Security in
+              EHR Workflows
+     ii. Conferences
+Sl.     Title of the       Name(s) of         Name of the      Volume No.   WOS /    Impact   Publisher
+No.     paper              Author(s)          Conference       Issue No.    Scopus   Factor
+                                                               Year
+1       Performance       Gayathri Hegde M,   International    2022         Scopus            IEEE
+        Analysis of       P Deepa Shenoy,     Conference on                                   Xplore
+        Real and          Venugopal K R       Electronics,
+        Synthetic Data                        Computing and
+        using                                 Communication
+        Supervised ML                         Technologies
+        Algorithms for                        (CONECCT)
+        Prediction of
+        Chronic Kidney
+        Disease.
+2       Analysis of       Gayathri Hegde M,   2022 IEEE 7th   Vol -7        Scopus            IEEE
+        Secure EHR        Shrishti Bekal,     International   2022                            Xplore
+        Storage           Srinidhi Prasad,    Conference on
+        Methods on        P Deepa Shenoy,     Recent Advances
+        Blockchain and
+                          Venugopal K R       and Innovations
+        Integrating ML                        in Engineering
+                                              (ICRAIE)
+        to Predict
+        Chronic Kidney
+        Disease.
+3       Application of     Gayathri Hegde    IEEE BHTC -2023 2023                             Presneted
+        Cryptogaphy in     M, Shrishti
+        Blockchain to      Bekal, Srinidhi S
+        Share EHR in       Prasad, Priyanka
+        Voting             G, P Deepa
+                           Shenoy,
+        Mechanism for
+                           Venugopal K R,
+        Second
+        Opinion and
+        Emergency in
+        Healthcare”
+4.      Preserving         Gayathri Hegde IEEE R-10 HTC        2023         Scopus            IEEE
+        Privacy and        M, Shrishti                                                        Xplore
+        Security of        Bekal M, P
+        Electronic         Deepa Shenoy, K
+        Health Records     R Venugopal,
+        using
+        Blockchain-
+        based
+        Federated
+        Learning(BFL)
+        Framework
+5.      A Comparative      Gayathri Hegde     IEEE             2023         Scopus            IEEE
+        Study of Neural    M, P Deepa         Technology and                                  Xplore
+        Network and        Shenoy,            Engineering
+                           Venugopal K R
+        Machine                               Management
+        Learning on                           Society
+        Privacy                               Conference:
+        Preserving                            Asia-Pacific
+        Federated                             (TEMSCON)
+        Learning for
+        Healthcare
+          Applications
+
+
+
+
+6.        A WebApp            Gayathri Hegde     IEEE 5th India      2024            Scopus             IEEE
+          Framework for       M,                 Council                                                Xplore
+          the prediction of   Priyanka,          International
+                              P Deepa Shenoy,
+          e-GFR value and     Venugopal K R      Subsections
+          CKD stage using                        Conference
+          Regression-                            (INDISCON)
+          based Machine
+          Learning
+          Algorithms
+7      Secure Chronic            Ruthu Jain,   3rd International     26-27th        Scopus              IEEEXplor
+       Kidney Disease             Ruthvika     Conference for        September 2025
+       Classification:       B Gayathri Kamath Women in
+       Homomorphic                             Innovation,
+       Encryption vs                           Technology, and
+       Differential Privacy                    Entrepreneurship
+       in Federated                            (ICWITE-
+       Learning                                  2025).
+8      Exploring Quantum International            7th & 8th April,
+       SVM for              Conference on Data          2025
+       Cybersecurity :      Science and
+       Benchmarking         Exploration in
+       Against Traditional Artificial
+       Machine Learning Intelligence- CODE
+       Models               AI-2025
+
+
+
+     iii. Workshops /Conferences Attended
+Sl. No.        Name of the workshop / Conference             Organizer                      Date
+1            FDP in Quantum Computing Tools and its          Dayanand Sagar University      13-17th Feb, 2023
+             Applications
+2            AICTE ATAL FDP on Blockchain Technologies Department of CSE, MIT,              6th – 10th Dec, 2021
+             and its Applications                            Manipal
+3            AICTE ATAL FDP on Introduction to Deep          UVCE, Bangalore               20th to 24th December
+             Learning                                                                      2021.
+4             3rd International Conference for              IEEE Women in Engineering 26-27th September 2025
+             Women in Innovation, Technology,
+             and Entrepreneurship(ICWITE-
+             2025).
+5            Six days online FDP on & Quantum Machine Vel Tech Multi Tech, Tamil           7/7/2025 to 12/7/2025
+             Learning                                      Nadu
+6            “From Transformation to Protection:           Indian Institute of Information 5/7/2025 to 14/7/2025
+             Mastering Cybersecurity Challenges in Digital Technology Kottayam (IIIT-
+             Era”                                          K), Kottayam, Kerala, India
+7            Artificial Intelligence and Emerging          JSS Science and Technology      18-22 March, 2025
+             Technologies                                  University, Mysuru
+        iv. Workshops / Conference (Organized)
+    Sl. No.    Name of the workshop /                Organized by                      Date           Role
+               Conference
+1             CSI TECHNICAL SYMPOSIUM             Department of CSE, Acharya           25/4/2018 CSI Coordinator
+                                                  Institute of Technology, Bangalore
+2             National Level 2-day workshop       Department of CSE, Acharya           28 & 29th CSI Coordinator
+              on Ethical hacking &                Institute of Technology, Bangalore   September,
+              Information Security                                                        2011
+
+3                                                 Acharya Institutes                                 Resource person
+              ICT workshop                                                                2010
+4                                                 Acharya Institues                       2009       Resource person
+              ICT workshop
+
+5             National Conference on        Department of CSE, Acharya                    2009       Coordinator, Website
+              Information Processing,       Institute of Technology, Bangalore                       design
+              Communication, Networking and
+              Embedded Systems
+        v. Conference Attended (those sponsored by AICTE / ISTE /IETE /TEQIP or any other sponsoring body)
+    Sl. No.      Name of the workshop / Conference              Organizer      Date
+                 NIL
+
+
+
+
+        7. Details of NPTEL / COURSERA courses completed
+    Sl. No.     Name of the subject        Organized by                 Date of completion / Award           Grade /
+                                                                                                             Marks
+    1           Blockchain and its         Department of CSE,           April 2022/Successfully              50%
+                Applications               IIT Kharagpur                Completed
+
+
+              Membership of Professional Bodies:
+
+         IEEE Professional member, IEEE WIE AG member .Life Membership in Indian Society for Technical Education (
+         MISTE)
+
+
+
+
+Mrs B Gayathri Kamath
+Assistant Professor
+Information Science and Engineering
+JSS Academy of Technical Education
+Bengaluru - 560060
+
