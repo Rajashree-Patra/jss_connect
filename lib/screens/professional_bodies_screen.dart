@@ -131,7 +131,17 @@ class ProfessionalBodiesScreen extends StatelessWidget {
                       const SizedBox(height: 20),
                       _buildAccordionSection(title: 'Objectives', icon: Icons.flag_rounded, items: body.objectives),
                       const SizedBox(height: 14),
-                      if (body.id == 'qcfi') ...[
+                      if (body.id == 'ieee') ...[
+                        _buildIeeeEventTable(),
+                      ] else if (body.id == 'csi') ...[
+                        _buildCsiEventTable(),
+                      ] else if (body.id == 'sae') ...[
+                        _buildSaeEventTable(),
+                      ] else if (body.id == 'iif') ...[
+                        _buildIifEventTable(),
+                      ] else if (body.id == 'iete') ...[
+                        _buildIeteEventTable(),
+                      ] else if (body.id == 'qcfi') ...[
                         _buildQcfiEventTable(),
                       ] else if (body.id == 'ici') ...[
                         _buildIciEventTable(),
@@ -224,18 +234,102 @@ class ProfessionalBodiesScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 8),
                         ...body.pdfResources.map((pdf) => Container(
-                              margin: const EdgeInsets.only(bottom: 8),
-                              child: ElevatedButton.icon(
-                                onPressed: () => _openPdf(context, pdf['title']!, pdf['url']!),
-                                style: ElevatedButton.styleFrom(
-                                  backgroundColor: JSSColors.primaryMaroon,
-                                  foregroundColor: Colors.white,
-                                  alignment: Alignment.centerLeft,
-                                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-                                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+                              margin: const EdgeInsets.only(bottom: 10),
+                              decoration: BoxDecoration(
+                                color: const Color(0xFFFFF5F5),
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(
+                                  color: JSSColors.primaryMaroon.withValues(alpha: 0.4),
+                                  width: 1.2,
                                 ),
-                                icon: const Icon(Icons.picture_as_pdf, color: Colors.redAccent, size: 20),
-                                label: Text(pdf['title']!, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+                                boxShadow: [
+                                  BoxShadow(
+                                    color: Colors.black.withValues(alpha: 0.04),
+                                    blurRadius: 6,
+                                    offset: const Offset(0, 2),
+                                  ),
+                                ],
+                              ),
+                              child: Material(
+                                color: Colors.transparent,
+                                child: InkWell(
+                                  onTap: () => _openPdf(context, pdf['title']!, pdf['url']!),
+                                  borderRadius: BorderRadius.circular(12),
+                                  child: Padding(
+                                    padding: const EdgeInsets.all(14),
+                                    child: Row(
+                                      children: [
+                                        Container(
+                                          padding: const EdgeInsets.all(8),
+                                          decoration: BoxDecoration(
+                                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                                            shape: BoxShape.circle,
+                                          ),
+                                          child: const Icon(
+                                            Icons.picture_as_pdf,
+                                            size: 20,
+                                            color: JSSColors.primaryMaroon,
+                                          ),
+                                        ),
+                                        const SizedBox(width: 12),
+                                        Expanded(
+                                          child: Column(
+                                            crossAxisAlignment: CrossAxisAlignment.start,
+                                            children: [
+                                              Row(
+                                                children: [
+                                                  Expanded(
+                                                    child: Text(
+                                                      pdf['title']!,
+                                                      style: const TextStyle(
+                                                        fontSize: 13.5,
+                                                        fontWeight: FontWeight.w900,
+                                                        color: JSSColors.primaryMaroon,
+                                                      ),
+                                                    ),
+                                                  ),
+                                                  Container(
+                                                    margin: const EdgeInsets.only(left: 6),
+                                                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                                    decoration: BoxDecoration(
+                                                      color: JSSColors.primaryMaroon,
+                                                      borderRadius: BorderRadius.circular(4),
+                                                    ),
+                                                    child: const Text(
+                                                      'PDF',
+                                                      style: TextStyle(
+                                                        fontSize: 9,
+                                                        fontWeight: FontWeight.bold,
+                                                        color: Colors.white,
+                                                      ),
+                                                    ),
+                                                  ),
+                                                ],
+                                              ),
+                                              const SizedBox(height: 4),
+                                              Text(
+                                                pdf['url']!,
+                                                style: const TextStyle(
+                                                  fontSize: 10.5,
+                                                  color: JSSColors.textMuted,
+                                                  fontWeight: FontWeight.w600,
+                                                ),
+                                                maxLines: 1,
+                                                overflow: TextOverflow.ellipsis,
+                                              ),
+                                            ],
+                                          ),
+                                        ),
+                                        const SizedBox(width: 8),
+                                        const Icon(
+                                          Icons.visibility,
+                                          size: 18,
+                                          color: JSSColors.primaryMaroon,
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ),
                               ),
                             )),
                       ],
@@ -247,6 +341,117 @@ class ProfessionalBodiesScreen extends StatelessWidget {
             ],
           ),
         ),
+      ),
+    );
+  }
+
+  Widget _buildIeeeEventTable() {
+    final List<Map<String, String>> ieeeEvents = [
+      {'no': '1', 'name': 'Annual IEEE International Conference & Technical Symposia', 'date': 'Ongoing Annual'},
+      {'no': '2', 'name': 'Hands-on technical workshops on AI, IoT, and Embedded Systems', 'date': 'Regular Semesters'},
+      {'no': '3', 'name': 'Coding challenges and hackathons with industry mentors', 'date': 'Annual Tech Fest'},
+    ];
+    return _buildGenericEventContainer('Events & Activities Conducted', ieeeEvents);
+  }
+
+  Widget _buildCsiEventTable() {
+    final List<Map<String, String>> csiEvents = [
+      {'no': '1', 'name': 'Inauguration of CSI Student Chapter by Dr. Prakash S. & Dr. Sateesh Kannegala', 'date': '27/04/2016'},
+      {'no': '2', 'name': 'Technical Paper Presentations and Coding Competitions', 'date': 'Annual Events'},
+      {'no': '3', 'name': 'Workshops on Python, Web Development, and Database Management', 'date': 'Regular Semesters'},
+    ];
+    return _buildGenericEventContainer('Events & Activities Conducted', csiEvents);
+  }
+
+  Widget _buildSaeEventTable() {
+    final List<Map<String, String>> saeEvents = [
+      {'no': '1', 'name': 'SAE Range Extended Electric Vehicle (REEV) Development', 'date': 'Started April 2018'},
+      {'no': '2', 'name': 'SAE REEV VIRTUAL 2019', 'date': '05/02/2019'},
+      {'no': '3', 'name': 'Unveiling of REEV Car at JSSATEB', 'date': '05/02/2020'},
+      {'no': '4', 'name': 'Manovegam 2017 - Developed a Glow Engine Aircraft', 'date': '14/04/2017'},
+      {'no': '5', 'name': 'Aero Modelling Workshop', 'date': '19/09/2017'},
+      {'no': '6', 'name': 'FFS India 2017', 'date': '06/10/2017'},
+      {'no': '7', 'name': 'Hybrid Two-Wheeler Championship 2017', 'date': '14/10/2017'},
+    ];
+    return _buildGenericEventContainer('Events & Activities Conducted', saeEvents);
+  }
+
+  Widget _buildIifEventTable() {
+    final List<Map<String, String>> iifEvents = [
+      {'no': '1', 'name': 'Technical Talk by Dr. Gnanamurthy K (Foundry Industry Consultant, Bengaluru) and Dr. Siddaraju (Chairman, Bengaluru Chapter)', 'date': '10/04/2019'},
+    ];
+    return _buildGenericEventContainer('Events & Activities Conducted', iifEvents);
+  }
+
+  Widget _buildIeteEventTable() {
+    final List<Map<String, String>> ieteEvents = [
+      {'no': '1', 'name': 'PCB design workshops, soldering bootcamps, and hardware assembly sessions', 'date': 'Regular Semesters'},
+      {'no': '2', 'name': 'Project exhibitions centered on IoT and smart telecommunication systems', 'date': 'Annual Symposium'},
+      {'no': '3', 'name': 'Technical symposia, special lectures, and hardware workshops organized by IETE Student Forum (ISF)', 'date': 'Ongoing Activities'},
+    ];
+    return _buildGenericEventContainer('Events & Activities Conducted', ieteEvents);
+  }
+
+  Widget _buildGenericEventContainer(String titleHeader, List<Map<String, String>> events) {
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              const Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              const SizedBox(width: 8),
+              Text(titleHeader, style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ...events.map((ev) => Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFAF8F3),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      ev['name']!,
+                      style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    ),
+                  ],
+                ),
+              )),
+        ],
       ),
     );
   }
@@ -863,29 +1068,26 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'IEEE',
         code: 'Institute of Electrical and Electronics Engineers',
         department: 'Electronics & Communication Engineering',
-        description: '• JSSATEB has an active IEEE student chapter with student members present in the Department of ECE.\n\n'
-            '• IEEE and its members inspire a global community to innovate for a better tomorrow through its more than 423,000 members in over 160 countries, highly cited publications, conferences, technology standards, and professional activities.\n\n'
-            '• An IEEE Student Branch provides opportunities to meet, learn from fellow student/graduate members, and engage with professional IEEE members locally to build critical skills outside the classroom.',
+        description: '• JSSATEB hosts an active IEEE student chapter within the Department of ECE, fostering technical innovation and professional growth.\n\n'
+            '• IEEE and its members inspire a global community to innovate for a better tomorrow through its 423,000+ members in over 160 countries.\n\n'
+            '• The Student Branch provides regular opportunities to meet peers, engage with industry mentors, and participate in global conferences and hackathons.',
         objectives: [
-          'Join and participate in discussions on various technical interests',
-          'Create a group to share and collaborate on projects',
-          'Discover IEEE events and activities throughout the world',
+          'Participate in collaborative discussions and technical interest groups.',
+          'Form specialized teams to design, develop, and deploy software and hardware projects.',
+          'Discover global IEEE events, research publications, and leadership opportunities.',
         ],
-        activities: [
-          'Annual IEEE International Conference & Technical Symposia',
-          'Hands-on technical workshops on AI, IoT, and Embedded Systems',
-          'Coding challenges and hackathons with industry mentors',
-        ],
+        activities: [],
         benefits: [
-          'Network with other technology professionals',
-          'Establish a professional profile highlighting your accomplishments',
+          'Network with global technology professionals and researchers.',
+          'Access prestigious IEEE publications and digital libraries.',
+          'Establish a professional profile highlighting technical accomplishments.',
         ],
         representatives: [
           {'role': 'Branch Counselor', 'name': 'Dr. K. N. Sunil', 'dept': 'ECE'},
           {'role': 'Student Chair', 'name': 'IEEE Executive Committee', 'dept': 'ECE'},
         ],
         pdfResources: [
-          {'title': 'IEEE Events Conducted & Annual Report (PDF)', 'url': 'assets/pdf/ieee_events_report.pdf'},
+          {'title': 'IEEE Activities & Details Report (PDF)', 'url': 'https://jssateb.ac.in/assets/JSSATEB-ECE%20DEPARTMENT%20_IEEE%20Details_Activities.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -893,25 +1095,20 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'CSI',
         code: 'Computer Society of India (CSI)',
         department: 'Computer Science & Engineering & Information Science',
-        description: '• JSS Academy of Technical Education, Bengaluru (JSSATEB) is an Institutional Member (Membership Number I00573) of the Computer Society of India (CSI).\n\n'
-            '• Founded in 1965 with a handful of IT enthusiasts, CSI is today the largest and most professionally managed association of IT professionals in India with 100,000+ members, 511 student branches, and 72 locations.\n\n'
-            '• JSSATEB-CSI has been an Institutional Member since 2010 with members from the Department of CSE and ISE.\n\n'
-            '• The Student Chapter was inaugurated by Dr. Prakash S. (Chairman, CSI Bangalore Chapter) and Dr. Sateesh Kannegala on 27th April 2016 with 75 initial student members.',
+        description: '• JSSATEB is a proud Institutional Member (Membership Number I00573) of the Computer Society of India (CSI).\n\n'
+            '• Founded in 1965, CSI is India’s largest and most professionally managed association of IT professionals with 100,000+ members and 511 student branches.\n\n'
+            '• The JSSATEB Student Chapter was inaugurated on April 27, 2016, to drive excellence in computing, programming, and software engineering.',
         objectives: [
-          'Join Special Interest Group (SIG) for research, promotion, and dissemination activities for selected domains, both established and emerging.',
-          'Opportunity to deliver guest lectures in educational institutes associated with CSI across India.',
-          'Opportunity for students to interact with Industry professionals and chalk out a career path.',
-          'Opportunity for students to participate in CSI-Conducted Events across India and interact & share knowledge.',
-          'Opportunity for students to publish papers in CSI Communications, CSI Journal of Computing and CSI Adhyayan.',
+          'Join Special Interest Groups (SIG) for research, coding, and emerging IT domains.',
+          'Organize and attend expert guest lectures by leading software architects and scientists.',
+          'Bridge the gap between academia and industry through interactive tech talks.',
+          'Publish student research papers in CSI Communications and Journal of Computing.',
         ],
         activities: [],
         benefits: [
-          'To be a part of the distinguished fraternity of famous IT industry leaders, brilliant scientists and dedicated academicians through Networking.',
-          'Appreciation letter / certificate for performance excellence.',
-          'Industry recognized CSI certification opportunities.',
-          'Technology updates through Conferences, Seminars, Tutorials & workshop at discounted rates.',
-          'A forum for activities like Paper Presentations, Quiz, Competitions and Exhibitions.',
-          'CSI Minor Research project funding up to Rs. 50000/-.',
+          'Network with distinguished IT industry leaders and brilliant researchers.',
+          'Access industry-recognized CSI certification programs.',
+          'Avail financial assistance through CSI minor research project grants up to Rs. 50,000.',
         ],
         representatives: [
           {'role': 'Institution Coordinator', 'name': 'Dr. Naveen N.C', 'dept': 'CSE (Professor & HOD)'},
@@ -920,7 +1117,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Student-Representative', 'name': 'Ms. Greeta Pearl', 'dept': 'CSE (3rd Year)'},
         ],
         pdfResources: [
-          {'title': 'CSI Events Conducted (PDF)', 'url': 'assets/pdf/csi_events_report.pdf'},
+          {'title': 'CSI Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/CSI.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -928,33 +1125,18 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'SAE',
         code: 'Society of Automotive Engineers',
         department: 'Mechanical & Automation Engineering',
-        description: '• SAE (Society of Automotive Engineers) INDIA mainly focuses on mobility professionals at all levels across our nation from Automobile, Aerospace and off Highway sectors.\n\n'
-            '• SAEINDIA has built over these years several flagship events catering to both working professionals and engineering students.\n\n'
-            '• Fully supported by OEMs, Tier1, Tier2 Suppliers and Government Institutions in providing technical content for events.',
+        description: '• SAEINDIA is the premier professional society catering to mobility engineers across Automobile, Aerospace, and Off-Highway sectors.\n\n'
+            '• Fully supported by leading automotive OEMs, Tier-1/Tier-2 suppliers, and government research institutions.\n\n'
+            '• Organizes national-level design competitions and engineering championships for aspiring student innovators.',
         objectives: [
-          'This SAE forum gives a platform to students, to exhibit their technical skills, design and fabrication skills, presentation skills and communication skills in organizing various events for students in the automobile field.',
+          'Provide a dynamic platform for students to exhibit hands-on technical skills, vehicle design fabrication, and team leadership.',
+          'Promote practical engineering solutions for modern electric mobility and aerospace applications.',
         ],
-        activities: [
-          '1. SAE Range Extended Electric Vehicle (REEV) - Started in April-2018',
-          '2. SAE REEV VIRTUAL 2019 - 05/02/2019',
-          '3. UNVEILING OF REEV CAR at JSSATEB - 05/02/2020',
-          '4. MANOVEGAM 2017 - Developed a GLOW ENGINE AIRCRAFT - 14/04/2017',
-          '5. AERO MODELLING WORKSHOP - 19/09/2017',
-          '6. FFS INDIA 2017 - 06/10/2017',
-          '7. HYBRID TWO-WHEELER CHAMPIONSHIP 2017 - 14/10/2017',
-        ],
+        activities: [],
         benefits: [
-          'BAJA SAEINDIA',
-          'SUPRA SAEINDIA',
-          'A World in Motion (AWIM)',
-          'Skill India Program',
-          'MANOVEGAM',
-          'Electrifying Green Aspiration (EGA)',
-          'TIFAN',
-          'Efficycle',
-          'SAEINDIA Foundation',
-          'AERO Design',
-          'Tractor Design Competition',
+          'Compete in prestigious national events like BAJA SAEINDIA and SUPRA SAEINDIA.',
+          'Participate in the Skill India Program and A World in Motion (AWIM).',
+          'Gain hands-on exposure through Manovegam, TIFAN, and Aero Design challenges.',
         ],
         representatives: [
           {'role': 'Faculty Coordinator', 'name': 'Dr. Devappa', 'dept': 'ME'},
@@ -962,7 +1144,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Faculty Coordinator', 'name': 'Mr. Prabhushankar M R', 'dept': 'IEM'},
         ],
         pdfResources: [
-          {'title': 'SAE Activities & Report (PDF)', 'url': 'assets/pdf/sae_report.pdf'},
+          {'title': 'SAE Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/SAEActivites.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -970,30 +1152,25 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'IIF',
         code: 'Institute of Indian Foundrymen',
         department: 'Mechanical Engineering',
-        description: '• The Institute of Indian Foundrymen (IIF) was set up in 1950 to promote education, research, training and development to Indian foundrymen and to serve as a nodal point of reference between customers and suppliers of the Indian foundry industry on a global scale.\n\n'
-            '• Headquartered in Kolkata, IIF presently services the entire country through its 26 Chapters under four Regional Offices located at Kolkata, Delhi, Mumbai & Chennai.\n\n'
-            '• The IIF is a member of the World Foundrymen Organisation (WFO) and Confederation of Indian Industry (CII).\n\n'
-            '• A student of engineering or science from a recognized institute or a technical trainee in foundry can qualify for student membership for a maximum of three years.',
+        description: '• Established in 1950 to promote education, research, training, and technological advancement in the Indian foundry industry.\n\n'
+            '• Serves the nation through 26 local chapters under four regional offices in Kolkata, Delhi, Mumbai, and Chennai.\n\n'
+            '• Proud member of the World Foundrymen Organisation (WFO) and Confederation of Indian Industry (CII).',
         objectives: [
-          'Visit Industries and interact with the industrialists.',
-          'Invite experts from industries for guest lectures, technical talks and interaction.',
-          'Undergo internship training, which is a part of the curriculum.',
-          'Conduct workshops and seminars jointly.',
-          'Carry out project work and placement opportunities.',
-          'To support foundry related courses in educational institutions.',
-          'Attend talks & exhibition organized by IIF at reputed places.',
+          'Organize industrial visits and direct interactions with leading foundry industrialists.',
+          'Invite expert practitioners for technical talks and guest lectures.',
+          'Facilitate professional student internships and industry-sponsored projects.',
+          'Promote foundry-related academic courses and joint R&D seminars.',
         ],
-        activities: [
-          '1. Technical Talk by Dr. Gnanamurthy K (Foundry Industry Consultant, Bengaluru) and Dr. Siddaraju (Chairman, Bengaluru Chapter) on 10/04/2019.',
-        ],
+        activities: [],
         benefits: [
-          'The Dept. of ME is engaged in industry-institute interaction through IIF, ensuring students benefit from practical knowledge in latest and advanced technologies, skill development, connecting to industrialists, training, and placement.',
+          'Acquire practical knowledge in latest metal casting and advanced manufacturing technologies.',
+          'Enhance skill development and establish direct career connections with foundry experts.',
         ],
         representatives: [
           {'role': 'Coordinator', 'name': 'Mr. Srikantamurty', 'dept': 'ME (Assistant Professor)'},
         ],
         pdfResources: [
-          {'title': 'IIF Chapter Overview & Events (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'IIF Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/IIFActivites.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1001,30 +1178,26 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'IETE',
         code: 'Institution of Electronics and Telecommunication Engineers',
         department: 'Electronics & Communication Engineering',
-        description: '• JSSATEB is an Organization Member of The Institution of Electronics and Telecommunication Engineers (IETE).\n\n'
-            '• IETE is the national apex body of Professional Engineers devoted to the advancement of Electronics, Telecommunications, IT and allied areas.\n\n'
-            '• IETE serves more than 1,25,000 members both individual and industrial organizations through its 63 centers spread all over India including one abroad.\n\n'
-            '• The main objective of IETE is to organize conferences, symposia, workshops and brainstorming sessions involving professionals, students, industry and associations for the advancement of Electronics and Telecommunication Engineering, Information Technology, Computer Science and allied subjects.',
+        description: '• JSSATEB is an active Organization Member of IETE, the national apex body of professional engineers in Electronics, Telecommunications, and IT.\n\n'
+            '• Reaches over 1,25,000 members through 63 centers spread across India and abroad.\n\n'
+            '• Dedicated to advancing hardware prototyping, wireless communications, and embedded systems education.',
         objectives: [
-          'To plan and organize technical programmes and activities, such as, special lectures, workshops, seminars, symposia, exhibitions etc. for the benefit of student members on a regular basis.',
-          'To provide a common platform for the student members to exchange ideas and information on topics of their interest e.g. curriculum, employment / higher educational opportunities, emerging trends, new development etc.',
-          'To facilitate technical visits / practical training / project work / employment, of the student members in R&D laboratories, industries, academic institutions etc.',
-          'To encourage team work and the spirit of self-reliance among the student members.',
-          'To serve as a focal point at the institution on all aspects of professional development of the student members.',
+          'Plan and execute regular technical programs, hands-on workshops, and exhibitions.',
+          'Provide a common collaborative platform for curriculum discussions and career opportunities.',
+          'Facilitate technical site visits, R&D lab training, and hardware project guidance.',
+          'Cultivate teamwork, self-reliance, and professional ethics among student members.',
         ],
-        activities: [
-          'Technical symposia, special lectures, and hardware workshops organized by IETE Student Forum (ISF).',
-        ],
+        activities: [],
         benefits: [
-          'Regular interaction with IETE Centres in the region and support from IETE Corporate members, R&D laboratories, and industries in technical programmes of the Forum.',
-          'Improvement in the quality of students pursuing the courses and increase in their employment potential.',
+          'Regular interaction with regional IETE chapters and corporate R&D leaders.',
+          'Substantial improvement in technical competence and career placement potential.',
         ],
         representatives: [
           {'role': 'Faculty Advisor', 'name': 'Dr. Geetha M.', 'dept': 'ECE'},
           {'role': 'Student Convener', 'name': 'ISF Committee', 'dept': 'ECE'},
         ],
         pdfResources: [
-          {'title': 'IETE Forum Brochure & Activities (PDF)', 'url': 'assets/pdf/ieee_brochure.pdf'},
+          {'title': 'IETE Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/JSSATEB-ECE%20DEPARTMENT%20_IETE%20Details_activities.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1032,20 +1205,18 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'ISTE',
         code: 'Indian Society for Technical Education',
         department: 'Electronics & Instrumentation Engineering',
-        description: '• JSSATEB has Indian Society for Technical Education (ISTE) Forum and student members in Department of Electronics & Instrumentation Engineering coordinated by Mrs. Sowmya M S.\n\n'
-            '• The ISTE is the leading National Professional non-profit making Society for the Technical Education System in our country with the motto of Career Development of Teachers and Personality Development of Students and overall development of the Technical Education System.\n\n'
-            '• It has active membership of more than 128,500 technical teachers, 535,000 student members, more than 2,740 institutional members, 1,414 faculty chapters and 1,505 students chapters at National level and 19 Sections at State Level.',
+        description: '• Premier non-profit national professional society for technical education in India with 1.28L+ teachers and 5.35L+ students.\n\n'
+            '• Dedicated to the continuous professional growth of educators and holistic personality development of engineering students.\n\n'
+            '• Encompasses 2,740+ institutional members, including premier IITs, IISc, and NITs.',
         objectives: [
-          'This Forum provides guidance and training to students to develop better learning skills and personality to exhibit technical skill, presentation skill, communication skill in organising various events for students in the technical field.',
-          'Providing quality training programmes to teachers and administrators of technical institutions to update their knowledge and skills in their fields of activity.',
-          'To assist and contribute in the production and development of top-quality professional engineers and technicians needed by the industry and other organisations.',
-          'Providing guidance and training to students to develop better learning skills and personality.',
+          'Provide rigorous training and guidance for superior learning skills and technical communication.',
+          'Update pedagogical expertise and technical know-how for technical teachers and administrators.',
+          'Contribute actively to developing top-tier professional engineers demanded by modern industries.',
         ],
         activities: [],
         benefits: [
-          'The students will be eligible to participate in Chapter, Section and National Level Conferences, Workshops and other activities of the students academic interest.',
-          'The students get an exposure into the Technical area by having opportunities to meet the experts.',
-          'Developing knowledge which aids in making students think out of the box.',
+          'Participate in exclusive state, sectional, and national level student conventions.',
+          'Direct exposure to eminent scientists, researchers, and industrial leaders.',
         ],
         representatives: [
           {'role': 'Coordinator', 'name': 'Mrs. Sowmya M S', 'dept': 'E&IE (Assistant Professor)'},
@@ -1057,51 +1228,43 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'FPSI',
         code: 'Fluid Power Society of India',
         department: 'Mechanical & Automation Engineering',
-        description: '• The Fluid Power (Oil hydraulics and Pneumatics) Industry has evolved comprehensively over the last century and has generated intensive research, efficient production systems and integrated applications.\n\n'
-            '• The fluid power industry has three large segments: mobile hydraulics, industrial hydraulics and pneumatics. Historically, the mobile hydraulic segment has been the largest, accounting for about 50% of total fluid power sales.\n\n'
-            '• The industrial hydraulic and pneumatic segments are nearly the same size, each with about 25% of total fluid power sales.',
+        description: '• Dedicated to advancing Oil Hydraulics and Pneumatics technology across mobile and industrial engineering sectors.\n\n'
+            '• Covers mobile hydraulics (50%), industrial hydraulics (25%), and pneumatics (25%).\n\n'
+            '• Acts as the primary bridge connecting academic institutions with industrial fluid power manufacturers.',
         objectives: [
-          'To create awareness on developing skills in the area of Fluid Power.',
-          'To recognize Industry – Academia link as a unifying activity.',
-          'To disseminate the tremendous potential that the fluid power industry has, to the young engineers.',
+          'Create technical awareness and advanced skill development in fluid power systems.',
+          'Foster robust Industry-Academia collaborations through joint programs and expert talks.',
+          'Disseminate career opportunities in automation and fluid power to young engineers.',
         ],
         activities: [],
         benefits: [
-          'Students are made aware of the potential job opportunities in Fluid Power area.',
-          'Students can do their internship programme in fluid power companies.',
-          'It facilitates industrial visit to FPSI member institutes.',
-          'Students can work on live projects in the industries.',
-          'Faculty can be trained on fluid power area.',
-          'Faculty and students can participate in Fluid Power expos, conferences and conclaves with reduced registration fee.',
+          'Exclusive student internship opportunities in top fluid power companies.',
+          'Discounted access to national expositions, conferences, and technical conclaves.',
         ],
         representatives: [
           {'role': 'Faculty Coordinator', 'name': 'Dr. Gowreesh S S', 'dept': 'ME (Associate Professor)'},
         ],
         pdfResources: [
-          {'title': 'FPSI Chapter Overview & Events (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'FPSI Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/FPSI_Activites.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
         id: 'isoi',
-        name: 'ISOI',
+        name: 'Instrument Society of India',
         code: 'Instrument Society of India',
         department: 'Electronics & Instrumentation Engineering',
-        description: '• JSSATEB has Instrument Society of India (ISOI) Forum and student members in Department of Electronics & Instrumentation Engineering coordinated by Mrs. Sowmya M. S., Asst. Professor., Dept. of E&IE.\n\n'
-            '• The Society of Instrumentation professionals was established in the year 1970, with headquarters at Indian Institute of Science, Bangalore. Today it has six chapters at Delhi, Chennai, Hyderabad, Dehradun, Pune and cochin.\n\n'
-            '• It strives to act as a link between academic institutions and the instrumentation industry, by organizing several programs, short-term courses, symposia and topical reviews.',
+        description: '• Established in 1970 at IISc Bangalore with 6 prominent regional chapters across India.\n\n'
+            '• Serves as a vital technical bridge between educational institutions and the instrumentation industry.\n\n'
+            '• Conducts specialized short-term courses, symposia, topical reviews, and hands-on hardware training.',
         objectives: [
-          'To provide a forum for pooling the knowledge and experience of individuals, participants from scientific institutions and industrial organizations interested in promoting development of instruments and instrumentation systems.',
-          'To act as an exchange bureau for dissemination of technical information by way of periodic and special publications.',
-          'To organize liaison between interested entrepreneurs with technical problems in their instrumentation activities and the experts who offer to act as consultants.',
-          'To engage in such activities as shall contribute towards promoting instrumentation activities.',
+          'Pool knowledge and expertise to advance instruments and measurement systems.',
+          'Disseminate technical publications and industry requirement updates.',
+          'Organize expert consultancy linkages for entrepreneurs facing technical challenges.',
         ],
         activities: [],
         benefits: [
-          'The students will be eligible to participate in Chapter, Section and National Level Conferences, Workshops and other activities of the students’ academic interest etc.',
-          'Free journal copies throughout lifetime.',
-          'One registration fee free for attending Int./national conference/ symposium organized by ISOI for one of the faculty/staff.',
-          '25% concession in registration fee on short term courses/workshops organized by ISOI for faculty/staff.',
-          'The students get a good exposure in the Technical area.',
+          'Receive free lifetime journal subscriptions and conference registration perks.',
+          'Avail 25% fee concessions on specialized short-term courses and workshops.',
         ],
         representatives: [
           {'role': 'Coordinator', 'name': 'Mrs. Sowmya M S', 'dept': 'E&IE (Asst. Professor)'},
@@ -1113,19 +1276,18 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'IIIE',
         code: 'Indian Institution of Industrial Engineering',
         department: 'Industrial Engineering & Management',
-        description: '• JSSATE has a membership with Indian Institution of Industrial Engineering (IIIE).\n\n'
-            '• It is a non-profit organization and registered society for propagating the profession of Industrial Engineering in India, founded in 1957 and registered as a Public Trust under the Bombay Public Trust Act, 1950 with headquarters at Navi Mumbai.\n\n'
-            '• IIIE is a member organization of Engineering Council of India and has instituted awards for outstanding contributions to industrial engineering.',
+        description: '• Registered non-profit society (founded 1957, Navi Mumbai) dedicated to propagating Industrial Engineering in India.\n\n'
+            '• Affiliated with the Engineering Council of India and acts as a national professional authority.\n\n'
+            '• Institutes prestigious performance excellence awards for individuals and progressive organizations.',
         objectives: [
-          'Provide an opportunity for professionals in pursuing professional development or connecting with like-minded Engineering professionals.',
-          'Platform for enhancing leadership & communication skill of staff & students.',
-          'Organizing events which helps in improving their industrial engineering skills.',
+          'Provide structured opportunities for professional development and industrial networking.',
+          'Enhance leadership, problem-solving, and communication skills of staff and students.',
+          'Organize specialized industrial engineering workshops and management conclaves.',
         ],
         activities: [],
         benefits: [
-          'The Society provides platform for students and Faculty in the innovative development of Industrial Engineering and its operations.',
-          'Industrial Engineering and technology updates through Conferences, Seminars, Tutorials & workshop.',
-          'A Forum for Paper Presentations, Quiz, Competitions and Exhibitions.',
+          'Platform for innovative development in industrial engineering and operations research.',
+          'Regular technological updates through conferences, seminars, and exhibitions.',
         ],
         representatives: [
           {'role': 'Advisor', 'name': 'Dr Swamy D R', 'dept': 'IEM (Professor)'},
@@ -1134,7 +1296,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Student Representative', 'name': 'Mr. Jagadish M', 'dept': 'IEM (3rd Year)'},
         ],
         pdfResources: [
-          {'title': 'IIIE Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'IIIE IEM Professional Societies Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/IIIE_IEM_Professionalsocieties.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1142,26 +1304,22 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'ACCE',
         code: 'Association of Consulting Civil Engineers (India)',
         department: 'Civil Engineering',
-        description: '• Association of Consulting Civil Engineers (India) was formed and registered under society act in 1985 by a group of consulting Civil Engineers from Bangalore.\n\n'
-            '• Initially called Association of Consulting Structural engineers, it was renamed in 1987 as Association of Consulting Civil Engineers (India).\n\n'
-            '• ACCE (I) headquartered at Bangalore, has pan India presence with 5000+ members associated with 22 centres.',
+        description: '• Formed and registered in 1985 by a visionary group of consulting civil engineers from Bangalore.\n\n'
+            '• Headquartered in Bangalore with a robust pan-India network of 5,000+ members across 22 regional centres.\n\n'
+            '• Promotes professional excellence and ethical standards in civil engineering consultancy.',
         objectives: [
-          'To encourage and foster the ideals of the profession and hold conferences/meetings/seminars for dissemination of knowledge among Civil Engineers and society.',
-          'To promote friendship, establish rules for professional and ethical conduct, and develop social awareness and responsibility among members.',
-          'To bring latest technological advancements in the world to members and prepare them to carry out futuristic designs with quality assurance.',
-          'To facilitate access to technical papers, books and computer software.',
-          'To arrange lectures by distinguished Engineers/Professionals from India and abroad and conduct study tours of projects.',
-          'To act as spokesman for Consultants to deal with Government, Corporations and other agencies regarding policy matters.',
-          'To identify areas in which Consultants can contribute to the betterment of the country like Rural Housing, Urban Development, Infrastructure, and Economic & Safe Design.',
+          'Foster professional ideals and disseminate knowledge through technical conferences and seminars.',
+          'Promote ethical conduct, fellowship, and social responsibility among civil engineers.',
+          'Introduce global technological advancements in structural design and quality construction.',
         ],
         activities: [],
         benefits: [
-          'Provides opportunity to discover hidden talent in students and facilitate a platform to exhibit technical, presentation, and communication skills in organizing events.',
-          'Provides opportunity for students to interact with industry and academic experts, and fetch internships and placements in reputed industries.',
+          'Discover hidden student talents and exhibit technical presentation skills.',
+          'Direct interaction with industry experts leading to internships and career placements.',
         ],
         representatives: [],
         pdfResources: [
-          {'title': 'ACCE Chapter Report (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'ACCE Civil Chapter Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/ACCE-Civil.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1169,24 +1327,21 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'ICI',
         code: 'Indian Concrete Institute',
         department: 'Civil Engineering',
-        description: '• Indian Concrete Institute, Bangalore center Karnataka chapter is one of the leading professional bodies in India, catering to the professional needs of individuals and organizations involved in Concrete.\n\n'
-            '• Being a non-profit Organization, it is dedicated to the cause of Disseminating Knowledge on Concrete, to Promote Concrete Technology and Construction and to address the Research Needs of Concrete.',
+        description: '• Premier non-profit professional body catering to individuals and organizations involved in concrete technology.\n\n'
+            '• Dedicated to disseminating knowledge, promoting advanced concrete construction, and addressing industry R&D needs.',
         objectives: [
-          'To promote growth of concrete construction and its sub-specializations.',
-          'To disseminate information and to arrange to train personnel for the needs of changing concepts in the technology.',
-          'To identify R & D problems of practical relevance to concrete construction technology.',
-          'To institute and distribute awards for outstanding achievements in concrete construction technology.',
-          'To arrange periodical seminars and exhibitions on the subject.',
-          'To arrange annual lecture series on selected topics of relevance to concrete constructions.',
+          'Promote the structural growth of concrete construction and sub-specializations.',
+          'Train personnel on changing concepts and modern mix-design practices.',
+          'Identify practical R&D problems and institute awards for concrete innovations.',
         ],
         activities: [],
         benefits: [
-          'Provides opportunity to discover the hidden talent in the students and to facilitate a platform to exhibit technical, presentation, and communication skill in organising various events for students in the technical field.',
-          'Provides an opportunity for students to interact with industry and academic experts also to fetch internship and placement in reputed industries.',
+          'Platform to exhibit technical expertise and communication skills in events.',
+          'Interaction with industry leaders for technical internships and placements.',
         ],
         representatives: [],
         pdfResources: [
-          {'title': 'ICI Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'ICI Chapter Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/ICI.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1194,19 +1349,17 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'QCFI',
         code: 'Quality Circle Forum of India',
         department: 'Industrial Engineering & Management',
-        description: '• IEM Department has membership with “Quality Circle Forum of India”.\n\n'
-            '• This forum came into existence in April 1982, as a non-profit, non-political, national professional body with the purpose of creating an environment for active involvement and participation of employees in every area of human endeavour.\n\n'
-            '• QCFI enlarges its scope to develop total quality people and to improve quality of life through the concepts and philosophy of quality with QC as an essential and integral total part.',
+        description: '• Established in April 1982 as a non-profit national body fostering employee involvement and total quality management.\n\n'
+            '• Focuses on developing total quality people and improving quality of life through Quality Circles (QC) and Kaizen.',
         objectives: [
-          'To provide an opportunity for professionals in pursuing professional development and quality awareness.',
-          'To create a platform for enhancing leadership & communication skill of staff & students.',
-          'To organize events which helps in improving their industrial engineering skills.',
+          'Provide opportunities for professional development and continuous quality awareness.',
+          'Create platforms for enhancing leadership, problem-solving, and communication skills.',
+          'Organize events aimed at mastering industrial engineering and TQM principles.',
         ],
         activities: [],
         benefits: [
-          'The Society provides platform for students and Faculty in the innovative development of Industrial Engineering systems and Quality management practices in real world scenario.',
-          'Quality Engineering principles and technological updates through Conferences, Seminars, Tutorials & workshop.',
-          'A Forum for Paper Presentations, Quiz, Competitions and Exhibitions related to Quality aspects.',
+          'Platform for innovative Industrial Engineering and TQM implementation.',
+          'Exposure to paper presentations, national student conventions, and QC competitions.',
         ],
         representatives: [
           {'role': 'Advisor', 'name': 'Dr Swamy D R', 'dept': 'IEM (Professor)'},
@@ -1215,7 +1368,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Student Representative', 'name': 'Ms. Priyanka H', 'dept': 'IEM (2nd Year)'},
         ],
         pdfResources: [
-          {'title': 'QCFI Chapter Overview (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'QCFI Chapter Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/QCFI.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1223,26 +1376,23 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'BAI',
         code: 'Builders Association of India',
         department: 'Civil Engineering',
-        description: '• The Builders Association of India (BAI) student chapter represents construction contractors and civil engineering builders, fostering excellence in real estate and infrastructure development.',
+        description: '• The sole all-India apex representative body of civil engineering construction companies (founded in 1941).\n\n'
+            '• Features 15,000+ direct members across 148+ centres and over 1,00,000 indirect members.',
         objectives: [
-          'Promote ethical construction contracting and project estimation standards.',
-          'Encourage modern construction equipment operation and safety management.',
+          'Promote unity, brotherhood, and healthy cooperation among construction contractors.',
+          'Ensure efficient project completion without time or cost overruns through client-contractor liaison.',
+          'Collaborate with Government bodies (PWD/CPWD) to modernize construction specifications.',
         ],
-        activities: [
-          'Construction management conclaves and contractor interaction panels.',
-          'Exhibitions on modern building materials and smart construction technology.',
-        ],
+        activities: [],
         benefits: [
-          'BAI student association benefits and professional builder mentorship.',
-          'Direct networking with premier construction enterprises and builders.',
+          'Discover hidden talents and exhibit professional presentation skills in conclaves.',
+          'Direct networking with leading construction enterprises and real estate developers.',
         ],
         representatives: [
           {'role': 'Faculty Advisor', 'name': 'Dr. Ramesh Kumar', 'dept': 'Civil'},
           {'role': 'Student President', 'name': 'BAI Civil Lead', 'dept': 'Civil'},
         ],
-        pdfResources: [
-          {'title': 'BAI Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
-        ],
+        pdfResources: [],
       ),
     ];
 

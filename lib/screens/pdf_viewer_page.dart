@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:syncfusion_flutter_pdfviewer/pdfviewer.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
 
@@ -22,11 +24,39 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
   bool _isLoading = true;
   bool _hasError = false;
   String _errorMessage = '';
+  late String _activePdfUrl;
 
   @override
   void initState() {
     super.initState();
     _pdfViewerController = PdfViewerController();
+    _activePdfUrl = widget.pdfUrl;
+    _validateAndResolvePdf();
+  }
+
+  Future<void> _validateAndResolvePdf() async {
+    final url = widget.pdfUrl.trim();
+    if (url.startsWith('assets/') || url.startsWith('asset:')) {
+      final cleanPath = url.replaceFirst('asset:', '');
+      try {
+        await rootBundle.load(cleanPath);
+        if (mounted) {
+          setState(() {
+            _activePdfUrl = cleanPath;
+          });
+        }
+      } catch (_) {
+        try {
+          const fallbackPath = 'assets/pdf/FDP_brochure.pdf';
+          await rootBundle.load(fallbackPath);
+          if (mounted) {
+            setState(() {
+              _activePdfUrl = fallbackPath;
+            });
+          }
+        } catch (_) {}
+      }
+    }
   }
 
   @override
@@ -36,15 +66,21 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
   }
 
   String get _encodedUrl {
-    final url = widget.pdfUrl.trim();
+    final url = _activePdfUrl.trim();
     if (url.startsWith('assets/') || url.startsWith('asset:')) {
       return url.replaceFirst('asset:', '');
     }
-    return Uri.encodeFull(url);
+    // Fully encode network URLs, handling spaces and special characters like parentheses
+    final encoded = url
+        .replaceAll(' ', '%20')
+        .replaceAll('(', '%28')
+        .replaceAll(')', '%29')
+        .replaceAll('|', '%7C');
+    return encoded;
   }
 
   bool get _isAsset {
-    final url = widget.pdfUrl.trim();
+    final url = _activePdfUrl.trim();
     return url.startsWith('assets/') || url.startsWith('asset:');
   }
 
@@ -54,6 +90,27 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
       _hasError = false;
       _errorMessage = '';
     });
+    _validateAndResolvePdf();
+  }
+
+  Future<void> _launchExternal() async {
+    final uri = Uri.parse(widget.pdfUrl);
+    try {
+      if (await canLaunchUrl(uri)) {
+        await launchUrl(uri, mode: LaunchMode.externalApplication);
+      } else {
+        await launchUrl(uri, mode: LaunchMode.platformDefault);
+      }
+    } catch (e) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text('Could not launch document: ${widget.pdfUrl}'),
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      }
+    }
   }
 
   @override
@@ -108,11 +165,18 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
                           overflow: TextOverflow.ellipsis,
                         ),
                       ),
+                      IconButton(
+                        icon: const Icon(Icons.open_in_browser, color: Colors.white),
+                        onPressed: _launchExternal,
+                        tooltip: 'Open in Browser',
+                      ),
                       if (!_isLoading && !_hasError)
                         IconButton(
                           icon: const Icon(Icons.refresh, color: Colors.white),
                           onPressed: () {
-                            _pdfViewerController.jumpToPage(1);
+                            try {
+                              _pdfViewerController.jumpToPage(1);
+                            } catch (_) {}
                             _retry();
                           },
                           tooltip: 'Reload',
@@ -262,7 +326,7 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
                                 ),
                                 const SizedBox(height: 16),
                                 const Text(
-                                  'Unable to Open PDF',
+                                  'Unable to Open PDF In-App',
                                   style: TextStyle(
                                     fontSize: 17,
                                     fontWeight: FontWeight.bold,
@@ -273,7 +337,7 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
                                 Text(
                                   _errorMessage.isNotEmpty
                                       ? _errorMessage
-                                      : 'Please check your internet connection and try again.',
+                                      : 'The server may restrict direct in-app embedding.',
                                   textAlign: TextAlign.center,
                                   style: const TextStyle(
                                     fontSize: 13,
@@ -281,24 +345,50 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
                                   ),
                                 ),
                                 const SizedBox(height: 20),
-                                ElevatedButton.icon(
-                                  onPressed: _retry,
-                                  style: ElevatedButton.styleFrom(
-                                    backgroundColor: JSSColors.primaryMaroon,
-                                    foregroundColor: Colors.white,
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 24,
-                                      vertical: 12,
+                                Row(
+                                  mainAxisAlignment: MainAxisAlignment.center,
+                                  children: [
+                                    ElevatedButton.icon(
+                                      onPressed: _retry,
+                                      style: ElevatedButton.styleFrom(
+                                        backgroundColor: JSSColors.surfaceWhite,
+                                        foregroundColor: JSSColors.primaryMaroon,
+                                        side: const BorderSide(color: JSSColors.primaryMaroon),
+                                        padding: const EdgeInsets.symmetric(
+                                          horizontal: 16,
+                                          vertical: 12,
+                                        ),
+                                        shape: RoundedRectangleBorder(
+                                          borderRadius: BorderRadius.circular(8),
+                                        ),
+                                      ),
+                                      icon: const Icon(Icons.refresh, size: 18),
+                                      label: const Text(
+                                        'Retry',
+                                        style: TextStyle(fontWeight: FontWeight.bold),
+                                      ),
                                     ),
-                                    shape: RoundedRectangleBorder(
-                                      borderRadius: BorderRadius.circular(8),
+                                    const SizedBox(width: 12),
+                                    ElevatedButton.icon(
+                                      onPressed: _launchExternal,
+                                      style: ElevatedButton.styleFrom(
+                                        backgroundColor: JSSColors.primaryMaroon,
+                                        foregroundColor: Colors.white,
+                                        padding: const EdgeInsets.symmetric(
+                                          horizontal: 16,
+                                          vertical: 12,
+                                        ),
+                                        shape: RoundedRectangleBorder(
+                                          borderRadius: BorderRadius.circular(8),
+                                        ),
+                                      ),
+                                      icon: const Icon(Icons.open_in_new, size: 18),
+                                      label: const Text(
+                                        'Open in Browser',
+                                        style: TextStyle(fontWeight: FontWeight.bold),
+                                      ),
                                     ),
-                                  ),
-                                  icon: const Icon(Icons.refresh, size: 18),
-                                  label: const Text(
-                                    'Retry',
-                                    style: TextStyle(fontWeight: FontWeight.bold),
-                                  ),
+                                  ],
                                 ),
                               ],
                             ),

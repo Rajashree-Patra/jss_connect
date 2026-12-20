@@ -3,22 +3,10 @@ import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
 import 'calendar_of_events_screen.dart';
 import 'professional_bodies_screen.dart';
-import 'pdf_viewer_page.dart';
+import 'jss_collaborations_screen.dart';
 
 class AcademicsScreen extends StatelessWidget {
   const AcademicsScreen({super.key});
-
-  void _openPdf(BuildContext context, String title, String pdfUrl) {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (context) => PdfViewerPage(
-          title: title,
-          pdfUrl: pdfUrl,
-        ),
-      ),
-    );
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -68,7 +56,12 @@ class AcademicsScreen extends StatelessWidget {
         'icon': Icons.handshake_rounded,
         'category': 'JSS Collaborations',
         'onTap': (BuildContext ctx) {
-          _openPdf(ctx, 'JSSATEB Industry MOU Documents (PDF)', 'assets/pdf/mou_documents.pdf');
+          Navigator.push(
+            ctx,
+            MaterialPageRoute(
+              builder: (context) => const JssCollaborationsScreen(),
+            ),
+          );
         },
       },
     ];
