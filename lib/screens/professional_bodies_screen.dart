@@ -131,69 +131,87 @@ class ProfessionalBodiesScreen extends StatelessWidget {
                       const SizedBox(height: 20),
                       _buildAccordionSection(title: 'Objectives', icon: Icons.flag_rounded, items: body.objectives),
                       const SizedBox(height: 14),
-                      _buildAccordionSection(title: 'Events & Activities Conducted', icon: Icons.event_available_rounded, items: body.activities),
+                      if (body.id == 'qcfi') ...[
+                        _buildQcfiEventTable(),
+                      ] else if (body.id == 'ici') ...[
+                        _buildIciEventTable(),
+                      ] else if (body.id == 'acce') ...[
+                        _buildAcceEventTable(),
+                      ] else if (body.id == 'iiie') ...[
+                        _buildIiieEventTable(),
+                      ] else if (body.id == 'isoi') ...[
+                        _buildIsoiEventTable(),
+                      ] else if (body.id == 'iste') ...[
+                        _buildIsteEventTable(),
+                      ] else if (body.id == 'fpsi') ...[
+                        _buildFpsiEventTable(),
+                      ] else ...[
+                        _buildAccordionSection(title: 'Events & Activities Conducted', icon: Icons.event_available_rounded, items: body.activities),
+                      ],
                       const SizedBox(height: 14),
                       _buildAccordionSection(title: 'Benefits', icon: Icons.star_rounded, items: body.benefits),
-                      const SizedBox(height: 14),
-                      Container(
-                        padding: const EdgeInsets.all(16),
-                        decoration: BoxDecoration(
-                          color: Colors.white.withValues(alpha: 0.95),
-                          borderRadius: BorderRadius.circular(14),
-                          border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
-                        ),
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            const Row(
-                              children: [
-                                Icon(Icons.person_pin_rounded, color: JSSColors.primaryMaroon, size: 20),
-                                SizedBox(width: 8),
-                                Expanded(
-                                  child: Text(
-                                    'Chapter Representatives & Faculty Coordinators',
-                                    style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
-                                    maxLines: 1,
-                                    overflow: TextOverflow.ellipsis,
+                      if (body.representatives.isNotEmpty) ...[
+                        const SizedBox(height: 14),
+                        Container(
+                          padding: const EdgeInsets.all(16),
+                          decoration: BoxDecoration(
+                            color: Colors.white.withValues(alpha: 0.95),
+                            borderRadius: BorderRadius.circular(14),
+                            border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const Row(
+                                children: [
+                                  Icon(Icons.person_pin_rounded, color: JSSColors.primaryMaroon, size: 20),
+                                  SizedBox(width: 8),
+                                  Expanded(
+                                    child: Text(
+                                      'Chapter Representatives & Faculty Coordinators',
+                                      style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                                      maxLines: 1,
+                                      overflow: TextOverflow.ellipsis,
+                                    ),
                                   ),
-                                ),
-                              ],
-                            ),
-                            const SizedBox(height: 12),
-                            ...body.representatives.map((rep) => Container(
-                                  margin: const EdgeInsets.only(bottom: 8),
-                                  padding: const EdgeInsets.all(10),
-                                  decoration: BoxDecoration(
-                                    color: const Color(0xFFFAF8F3),
-                                    borderRadius: BorderRadius.circular(8),
-                                    border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
-                                  ),
-                                  child: Column(
-                                    crossAxisAlignment: CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        rep['name']!,
-                                        style: const TextStyle(
-                                          color: JSSColors.primaryMaroon,
-                                          fontSize: 13,
-                                          fontWeight: FontWeight.w900,
+                                ],
+                              ),
+                              const SizedBox(height: 12),
+                              ...body.representatives.map((rep) => Container(
+                                    margin: const EdgeInsets.only(bottom: 8),
+                                    padding: const EdgeInsets.all(10),
+                                    decoration: BoxDecoration(
+                                      color: const Color(0xFFFAF8F3),
+                                      borderRadius: BorderRadius.circular(8),
+                                      border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                                    ),
+                                    child: Column(
+                                      crossAxisAlignment: CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          rep['name']!,
+                                          style: const TextStyle(
+                                            color: JSSColors.primaryMaroon,
+                                            fontSize: 13,
+                                            fontWeight: FontWeight.w900,
+                                          ),
                                         ),
-                                      ),
-                                      const SizedBox(height: 3),
-                                      Text(
-                                        '${rep['role']} • Dept: ${rep['dept']}',
-                                        style: const TextStyle(
-                                          color: JSSColors.textMuted,
-                                          fontSize: 11.5,
-                                          fontWeight: FontWeight.w600,
+                                        const SizedBox(height: 3),
+                                        Text(
+                                          '${rep['role']} • Dept: ${rep['dept']}',
+                                          style: const TextStyle(
+                                            color: JSSColors.textMuted,
+                                            fontSize: 11.5,
+                                            fontWeight: FontWeight.w600,
+                                          ),
                                         ),
-                                      ),
-                                    ],
-                                  ),
-                                )),
-                          ],
+                                      ],
+                                    ),
+                                  )),
+                            ],
+                          ),
                         ),
-                      ),
+                      ],
                       const SizedBox(height: 16),
                       if (body.pdfResources.isNotEmpty) ...[
                         const Text(
@@ -233,6 +251,567 @@ class ProfessionalBodiesScreen extends StatelessWidget {
     );
   }
 
+  Widget _buildQcfiEventTable() {
+    final List<Map<String, String>> qcfiEvents = [
+      {'no': '1', 'name': 'National Conference on Emerging Trends in Engineering Management (NCETEM) - 2018', 'date': '12/12/2018'},
+      {'no': '2', 'name': 'Invited talk on “Quality Concepts in Industries” by Mr A.L. Kishen, Honorary Vice Chairman, QCFI, Bengaluru Chapter', 'date': '02/05/2017'},
+      {'no': '3', 'name': 'QCFI Student Chapter Inauguration', 'date': '2016-2017'},
+    ];
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              SizedBox(width: 8),
+              Text('Events & Activities Conducted', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ...qcfiEvents.map((ev) => Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFAF8F3),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      ev['name']!,
+                      style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    ),
+                  ],
+                ),
+              )),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildIciEventTable() {
+    final List<Map<String, String>> iciEvents = [
+      {'no': '1', 'name': 'International webinar on topic “Smart and Sustainable Cities in India (Issues and Challenges)”', 'date': '19/09/2020'},
+      {'no': '2', 'name': 'One-day state-level inter college model making competition - KAUSHALYA - 2017', 'date': '03/05/2017'},
+    ];
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              SizedBox(width: 8),
+              Text('Events & Activities Conducted', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ...iciEvents.map((ev) => Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFAF8F3),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      ev['name']!,
+                      style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    ),
+                  ],
+                ),
+              )),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildAcceEventTable() {
+    final List<Map<String, String>> acceEvents = [
+      {'no': '1', 'name': 'One-day webinar on “Green Campus”', 'date': '29/01/2021'},
+      {'no': '2', 'name': 'One - Week Online FDP On “Image and Signal Processing”', 'date': '4th to 8th January 2021'},
+      {'no': '3', 'name': 'Webinar on “Writing a Research Article – Vital tips for beginners”', 'date': '19/08/2020'},
+      {'no': '4', 'name': 'Webinar on topic “Green campus and Green buildings”', 'date': '25/07/2020'},
+    ];
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              SizedBox(width: 8),
+              Text('Events & Activities Conducted', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ...acceEvents.map((ev) => Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFAF8F3),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      ev['name']!,
+                      style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    ),
+                  ],
+                ),
+              )),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildIiieEventTable() {
+    final List<Map<String, String>> iiieEvents = [
+      {'no': '1', 'name': 'Two Day National Conference on “Emerging Trends in Engineering Management” (ETEM – 2016)', 'date': '04-05-2016 and 05-05-2016'},
+    ];
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              SizedBox(width: 8),
+              Text('Events & Activities Conducted', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ...iiieEvents.map((ev) => Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFAF8F3),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      ev['name']!,
+                      style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    ),
+                  ],
+                ),
+              )),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildIsoiEventTable() {
+    final List<Map<String, String>> isoiEvents = [
+      {'no': '1', 'name': 'Webinar on "Building AI on ARM Cortex Devices for IoT Applications"', 'resource': 'Mr. Rohit Prajapathi, CTO, Digitoad Technologies', 'date': '21.12.20'},
+      {'no': '2', 'name': 'Webinar on “The Most Valuable Resource in the World is Data!”', 'resource': 'Mr. Lokesh Banagir, Digital Transformation Leader, Senior IT Professional, Bengaluru', 'date': '25.09.20'},
+    ];
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              SizedBox(width: 8),
+              Text('Events & Activities Conducted', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          Container(
+            margin: const EdgeInsets.symmetric(vertical: 4),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+            decoration: BoxDecoration(
+              color: JSSColors.primaryMaroon,
+              borderRadius: BorderRadius.circular(6),
+            ),
+            child: const Text(
+              'Academic Year 2020 – 2021',
+              style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 12.5),
+            ),
+          ),
+          const SizedBox(height: 8),
+          ...isoiEvents.map((ev) => Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFAF8F3),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      ev['name']!,
+                      style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      'Resource Person: ${ev['resource']}',
+                      style: const TextStyle(color: JSSColors.textDark, fontSize: 12, height: 1.3, fontWeight: FontWeight.w500),
+                    ),
+                  ],
+                ),
+              )),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildFpsiEventTable() {
+    final List<Map<String, String>> fpsiEvents = [
+      {'no': '1', 'name': 'Industrial Visit', 'resource': 'Walvoil, Electronic City Bangalore and Hydax, Electronic City, Bengaluru', 'date': '03/05/2019'},
+      {'no': '2', 'name': 'Technical talk', 'resource': 'Dr. Prasanna Kumar, Advisor FPSI and Former President FPSI', 'date': '28/02/2019'},
+    ];
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              SizedBox(width: 8),
+              Text('Events & Activities Conducted', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ...fpsiEvents.map((ev) => Container(
+                margin: const EdgeInsets.only(bottom: 10),
+                padding: const EdgeInsets.all(12),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFAF8F3),
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                        ),
+                        const Spacer(),
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                          decoration: BoxDecoration(
+                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                            borderRadius: BorderRadius.circular(4),
+                          ),
+                          child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Text(
+                      ev['name']!,
+                      style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      'Resource Person: ${ev['resource']}',
+                      style: const TextStyle(color: JSSColors.textDark, fontSize: 12, height: 1.3, fontWeight: FontWeight.w500),
+                    ),
+                  ],
+                ),
+              )),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildIsteEventTable() {
+    final Map<String, List<Map<String, String>>> isteData = {
+      'Academic Year 2019 – 2020': [
+        {'no': '1', 'name': 'Webinar on “The world of Circuit Simulation”', 'resource': 'Dr. Pramod K B Rangaiah, Researcher, Dept. of Eng. Sciences, Uppsala Universitet, Sweden.', 'date': '04/07/2020'},
+        {'no': '2', 'name': 'Webinar on “Embedded Skill Development”', 'resource': 'Mr. Javad Baig D, Embedded Engineer, Edgate Technologies Pvt Ltd, Bengaluru.', 'date': '02/07/2020'},
+        {'no': '3', 'name': 'Webinar on “VLSI Standard Cell Design”', 'resource': 'Mr. Gadila Prashanth Reddy, Functional Safety Engineer, Intel Technology, Bengaluru.', 'date': '01/02/2020'},
+        {'no': '4', 'name': 'Webinar on “Geo-Spatial Technology applications”', 'resource': 'Dr. S Rama Subramoniam, Scientist, Regional Remote Sensing Center-South, NRSC, ISRO, Bengaluru.', 'date': '03/06/2020'},
+        {'no': '5', 'name': 'Webinar on “E-Mobility Roadmap”', 'resource': 'Mr. P. Arjun Raj, Technical committee member in imperial society of innovative Engineers.', 'date': '13/06/2020'},
+        {'no': '6', 'name': 'Webinar on “Data Science Innovations”', 'resource': 'Mr. Chetan Shetty, Lead Data Scientist, HCL Technologies & Mrs. Sowmya B J, Assistant Professor, MSRIT.', 'date': '13/06/2020'},
+        {'no': '7', 'name': 'Webinar on “Internet Of Things”', 'resource': 'Mr. Mohan H M, Educational Technical Evangelist / Researcher.', 'date': '12/06/2020'},
+        {'no': '8', 'name': 'Webinar on “5G Technologies”', 'resource': 'Mr. Pramod Naik & Mr. Parameshwara Naik L, Directors, Agimus Technologies Pvt. Ltd., Bengaluru.', 'date': '11/06/2020'},
+        {'no': '9', 'name': 'Webinar “IPR and Patent Filing”', 'resource': 'Dr. Dinesh K Anvekar, Professor & Director of ECE R&D, Sapthagiri College of Engineering, Bengaluru.', 'date': '10/06/2020'},
+        {'no': '10', 'name': 'Technical Seminar on “Employability & Integrated Skill Development Program”', 'resource': 'Mr. Nandakumar, MD, Sadhana Engineering and Business Consultancies, Bengaluru.', 'date': '20/02/2020'},
+        {'no': '11', 'name': 'Technical Seminar on “IC Fabrication-Process & Material”', 'resource': 'Dr. S B Bhanu Prashanth, Professor, Dept. of Medical Electronics, BMSCE, Bengaluru.', 'date': '08/11/2019'},
+        {'no': '12', 'name': 'Technical Seminar on “Types of Industry and Job Market for Engineers”', 'resource': 'Mr. Pradeep Kumar B K, Technical Manager, Netta Tech., Bengaluru.', 'date': '22/10/2019'},
+        {'no': '13', 'name': 'Technical Seminar on “Bridge the gap between Institution and Industry by providing insights of Instrumentation & Control Systems”', 'resource': 'Mr. Srinivas & Mr. Aswath Narayan Bhargava, Director, Saadhana Engg. & Business Consulting Services.', 'date': '11/10/2019'},
+        {'no': '14', 'name': 'Technical Seminar on “Entrepreneur is Born or Made”', 'resource': 'Dr. M. S. Rangaraju, Prof. & Head, Dept. of MBA, JSSATE, Bengaluru.', 'date': '27/09/2019'},
+        {'no': '15', 'name': 'Technical Seminar on “Entrepreneur is Born or Made”', 'resource': 'Dr. K. Rajanna, Hon. Prof., Dept. of Instrumentation & Applied Physics IISc., Bengaluru.', 'date': '25/09/2019'},
+      ],
+      'Academic Year 2018 – 2019': [
+        {'no': '1', 'name': 'Technical Seminar on “Industrial and process Automation solution, PLC, SCADA and HMI”', 'resource': 'Mr. Venugopal, Senior Manager, Venjay Institute of Automation.', 'date': '09/04/2019'},
+        {'no': '2', 'name': 'Technical Seminar on “MATLAB/Simulink modern tool for Project Based Learning of Power Electronics Circuits”', 'resource': 'Dr. B.G. Shivaleelavathi, Professor, JSS Academy of Technical Education, Bengaluru.', 'date': '01/04/2019'},
+        {'no': '3', 'name': 'Technical Seminar on “LabVIEW and its Applications in Core Engineering”', 'resource': 'Mr. Sunil Kumar V, Managing Director, VI Solutions, Bengaluru.', 'date': '22/03/2019'},
+        {'no': '4', 'name': 'Technical Seminar on “Introduction to workshop and internship on IOT and Embedded Systems”', 'resource': 'Mr. Manoj Kumar and team, Sr. Application Engineer, Digital Shark Technology PVT Ltd., Bengaluru.', 'date': '18/03/2019'},
+        {'no': '5', 'name': 'Technical Seminar on “Dive into World of Embedded and Software”', 'resource': 'Mr. Prashanth Kumar T L and Mr. Janardhan, Engineers from Bidmas Pvt. Ltd.', 'date': '16/03/2019'},
+        {'no': '6', 'name': 'Technical Seminar on “Awareness of GATE and invitation for National Engineering Challenge-1”', 'resource': 'Mr. Sanjeev Kumar and team, The GATE Academy PVT Ltd., Bengaluru.', 'date': '14/02/2019'},
+      ],
+      'Academic Year 2017 – 2018': [
+        {'no': '1', 'name': 'Technical Seminar on “Embedded Systems and their advancement”', 'resource': 'Mr. Siddesh, CTO, Openapps, Bengaluru.', 'date': '10/03/2018'},
+        {'no': '2', 'name': 'Seminar on “Strategies to prepare for Civil Services Examinations”', 'resource': 'Ms. Savitri Krishnamurthy, Chief IAS Mentor, Clenten IAS, Bengaluru.', 'date': '17/02/2018'},
+        {'no': '3', 'name': 'Technical seminar on “Power systems using Power Electronic Devices”', 'resource': 'Dr. H.V. Manjunath, Professor, Dept. of ECE, DSCE, Bengaluru.', 'date': '07/11/2017'},
+        {'no': '4', 'name': 'Technical seminar on “Emerging Trends in Process Automation”', 'resource': 'Mr. Vinay Raj, Training Manager, YOKOGAWA India Ltd., Bengaluru.', 'date': '14/10/2017'},
+      ],
+    };
+
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.95),
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Icon(Icons.event_available_rounded, color: JSSColors.primaryMaroon, size: 20),
+              SizedBox(width: 8),
+              Text('Events & Activities Conducted', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+            ],
+          ),
+          const SizedBox(height: 12),
+          ...isteData.entries.map((entry) {
+            return Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Container(
+                  margin: const EdgeInsets.symmetric(vertical: 8),
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                  decoration: BoxDecoration(
+                    color: JSSColors.primaryMaroon,
+                    borderRadius: BorderRadius.circular(6),
+                  ),
+                  child: Text(
+                    entry.key,
+                    style: const TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 12.5),
+                  ),
+                ),
+                ...entry.value.map((ev) => Container(
+                      margin: const EdgeInsets.only(bottom: 10),
+                      padding: const EdgeInsets.all(12),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFFAF8F3),
+                        borderRadius: BorderRadius.circular(10),
+                        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.3)),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Row(
+                            children: [
+                              Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                decoration: BoxDecoration(
+                                  color: JSSColors.goldenAccent.withValues(alpha: 0.3),
+                                  borderRadius: BorderRadius.circular(4),
+                                ),
+                                child: Text('Sl. ${ev['no']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10)),
+                              ),
+                              const Spacer(),
+                              Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                decoration: BoxDecoration(
+                                  color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                                  borderRadius: BorderRadius.circular(4),
+                                ),
+                                child: Text('Date: ${ev['date']}', style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.bold, fontSize: 10.5)),
+                              ),
+                            ],
+                          ),
+                          const SizedBox(height: 6),
+                          Text(
+                            ev['name']!,
+                            style: const TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13.5),
+                          ),
+                          const SizedBox(height: 4),
+                          Text(
+                            'Resource Person: ${ev['resource']}',
+                            style: const TextStyle(color: JSSColors.textDark, fontSize: 12, height: 1.3, fontWeight: FontWeight.w500),
+                          ),
+                        ],
+                      ),
+                    )),
+              ],
+            );
+          }),
+        ],
+      ),
+    );
+  }
+
   Widget _buildAccordionSection({required String title, required IconData icon, required List<String> items}) {
     return Container(
       padding: const EdgeInsets.all(16),
@@ -253,20 +832,6 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           ...items.map((item) {
-            final isHeading = item.startsWith('===') || item.isEmpty;
-            if (isHeading) {
-              return Padding(
-                padding: const EdgeInsets.symmetric(vertical: 4),
-                child: Text(
-                  item,
-                  style: const TextStyle(
-                    color: JSSColors.primaryMaroon,
-                    fontWeight: FontWeight.w900,
-                    fontSize: 13,
-                  ),
-                ),
-              );
-            }
             final isNumbered = RegExp(r'^\d+\.').hasMatch(item);
             return Padding(
               padding: const EdgeInsets.only(bottom: 6),
@@ -435,11 +1000,11 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         id: 'iete',
         name: 'IETE',
         code: 'Institution of Electronics and Telecommunication Engineers',
-        department: 'Electronics & Instrumentation Engineering',
-        description: '• JSSATEB has Indian Society for Technical Education (ISTE) Forum and student members in Department of Electronics & Instrumentation Engineering coordinated by Mrs. Sowmya M S (Note: IETE Chapter details below).\n\n'
+        department: 'Electronics & Communication Engineering',
+        description: '• JSSATEB is an Organization Member of The Institution of Electronics and Telecommunication Engineers (IETE).\n\n'
             '• IETE is the national apex body of Professional Engineers devoted to the advancement of Electronics, Telecommunications, IT and allied areas.\n\n'
             '• IETE serves more than 1,25,000 members both individual and industrial organizations through its 63 centers spread all over India including one abroad.\n\n'
-            '• The main objective of IETE is to organize conferences, symposia, workshops and brainstorming sessions involving concerned professionals, students, industry and associations for the advancement of Electronics and Telecommunication Engineering, Information Technology, Computer Science and allied subjects.',
+            '• The main objective of IETE is to organize conferences, symposia, workshops and brainstorming sessions involving professionals, students, industry and associations for the advancement of Electronics and Telecommunication Engineering, Information Technology, Computer Science and allied subjects.',
         objectives: [
           'To plan and organize technical programmes and activities, such as, special lectures, workshops, seminars, symposia, exhibitions etc. for the benefit of student members on a regular basis.',
           'To provide a common platform for the student members to exchange ideas and information on topics of their interest e.g. curriculum, employment / higher educational opportunities, emerging trends, new development etc.',
@@ -448,43 +1013,15 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           'To serve as a focal point at the institution on all aspects of professional development of the student members.',
         ],
         activities: [
-          '=== Academic Year 2019 – 2020 ===',
-          '1. Webinar on “The world of Circuit Simulation” – Dr. Pramod K B Rangaiah, Researcher, Dept. of Eng. Sciences, Uppsala Universitet, Sweden (04/07/2020)',
-          '2. Webinar on “Embedded Skill Development” – Mr. Javad Baig D, Embedded Engineer, Edgate Technologies Pvt Ltd, Bengaluru (02/07/2020)',
-          '3. Webinar on “VLSI Standard Cell Design” – Mr. Gadila Prashanth Reddy, Functional Safety Engineer, Intel Technology, Bengaluru (01/02/2020)',
-          '4. Webinar on “Geo-Spatial Technology applications” – Dr. S Rama Subramoniam, Scientist, Regional Remote Sensing Center-South, NRSC, ISRO, Bengaluru (03/06/2020)',
-          '5. Webinar on “E-Mobility Roadmap” – Mr. P. Arjun Raj, Technical committee member in imperial society of innovative Engineers (13/06/2020)',
-          '6. Webinar on “Data Science Innovations” – Mr. Chetan Shetty, Lead Data Scientist, HCL Technologies & Mrs. Sowmya B J, Assistant Professor, MSRIT (13/06/2020)',
-          '7. Webinar on “Internet Of Things” – Mr. Mohan H M, Educational Technical Evangelist / Researcher (12/06/2020)',
-          '8. Webinar on “5G Technologies” – Mr. Pramod Naik & Mr. Parameshwara Naik L, Directors, Agimus Technologies Pvt. Ltd., Bengaluru (11/06/2020)',
-          '9. Webinar “IPR and Patent Filing” – Dr. Dinesh K Anvekar, Professor & Director of ECE R&D, Sapthagiri College of Engineering, Bengaluru (10/06/2020)',
-          '10. Technical Seminar on “Employability & Integrated Skill Development Program” – Mr. Nandakumar, MD, Sadhana Engineering (20/02/2020)',
-          '11. Technical Seminar on “IC Fabrication-Process & Material” – Dr. S B Bhanu Prashanth, Professor, BMSCE (08/11/2019)',
-          '12. Technical Seminar on “Types of Industry and Job Market for Engineers” – Mr. Pradeep Kumar B K, Technical Manager, Netta Tech (22/10/2019)',
-          '13. Technical Seminar on “Bridge the gap between Institution and Industry” – Mr. Srinivas & Mr. Aswath Narayan Bhargava (11/10/2019)',
-          '14. Technical Seminar on “Entrepreneur is Born or Made” – Dr. M. S. Rangaraju, Prof. & Head, Dept. of MBA, JSSATEB (27/09/2019)',
-          '15. Technical Seminar on “Entrepreneur is Born or Made” – Dr. K. Rajanna, Hon. Prof., Dept. of Instrumentation & Applied Physics, IISc (25/09/2019)',
-          '',
-          '=== Academic Year 2018 – 2019 ===',
-          '1. Technical Seminar on “Industrial & Process Automation solution, PLC, SCADA & HMI” – Mr. Venugopal, Senior Manager, Venjay Institute of Automation (09/04/2019)',
-          '2. Technical Seminar on “MATLAB/Simulink modern tool for Project Based Learning” – Dr. B.G. Shivaleelavathi, Professor, JSSATEB (01/04/2019)',
-          '3. Technical Seminar on “LabVIEW and its Applications in Core Engineering” – Mr. Sunil Kumar V, Managing Director, VI Solutions (22/03/2019)',
-          '4. Technical Seminar on “Workshop & internship on IOT and Embedded Systems” – Mr. Manoj Kumar & team, Senior Application Engineer, Digital Shark Technology (18/03/2019)',
-          '5. Technical Seminar on “Dive into World of Embedded and Software” – Mr. Prashanth Kumar T L & Mr. Janardhan, Bidmas Pvt. Ltd (16/03/2019)',
-          '6. Technical Seminar on “GATE Awareness & National Engineering Challenge-1” – Mr. Sanjeev Kumar & team, The GATE Academy (14/02/2019)',
-          '',
-          '=== Academic Year 2017 – 2018 ===',
-          '1. Technical Seminar on “Embedded Systems and their advancement” – Mr. Siddesh, CTO, Openapps, Bengaluru (10/03/2018)',
-          '2. Seminar on “Strategies for Civil Services Examinations” – Ms. Savitri Krishnamurthy, Chief IAS Mentor, Clenten IAS (17/02/2018)',
-          '3. Technical seminar on “Power systems using Power Electronic Devices” – Dr. H.V. Manjunath, Professor, Dept. of ECE, DSCE (07/11/2017)',
-          '4. Technical seminar on “Emerging Trends in Process Automation” – Mr. Vinay Raj, Training Manager, YOKOGAWA India Ltd. (14/10/2017)',
+          'Technical symposia, special lectures, and hardware workshops organized by IETE Student Forum (ISF).',
         ],
         benefits: [
           'Regular interaction with IETE Centres in the region and support from IETE Corporate members, R&D laboratories, and industries in technical programmes of the Forum.',
           'Improvement in the quality of students pursuing the courses and increase in their employment potential.',
         ],
         representatives: [
-          {'role': 'Coordinator', 'name': 'Mrs. Sowmya M S', 'dept': 'E&IE (Assistant Professor)'},
+          {'role': 'Faculty Advisor', 'name': 'Dr. Geetha M.', 'dept': 'ECE'},
+          {'role': 'Student Convener', 'name': 'ISF Committee', 'dept': 'ECE'},
         ],
         pdfResources: [
           {'title': 'IETE Forum Brochure & Activities (PDF)', 'url': 'assets/pdf/ieee_brochure.pdf'},
@@ -494,52 +1031,54 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         id: 'iste',
         name: 'ISTE',
         code: 'Indian Society for Technical Education',
-        department: 'All Engineering Departments',
-        description: '• The ISTE chapter at JSSATEB provides quality training programs to faculty and students to update their technical knowledge, pedagogical skills, and professional ethics.',
+        department: 'Electronics & Instrumentation Engineering',
+        description: '• JSSATEB has Indian Society for Technical Education (ISTE) Forum and student members in Department of Electronics & Instrumentation Engineering coordinated by Mrs. Sowmya M S.\n\n'
+            '• The ISTE is the leading National Professional non-profit making Society for the Technical Education System in our country with the motto of Career Development of Teachers and Personality Development of Students and overall development of the Technical Education System.\n\n'
+            '• It has active membership of more than 128,500 technical teachers, 535,000 student members, more than 2,740 institutional members, 1,414 faculty chapters and 1,505 students chapters at National level and 19 Sections at State Level.',
         objectives: [
-          'Provide guidance for professional development and career progression of engineering students.',
-          'Promote outcome-based education (OBE) and effective teaching-learning methodologies.',
+          'This Forum provides guidance and training to students to develop better learning skills and personality to exhibit technical skill, presentation skill, communication skill in organising various events for students in the technical field.',
+          'Providing quality training programmes to teachers and administrators of technical institutions to update their knowledge and skills in their fields of activity.',
+          'To assist and contribute in the production and development of top-quality professional engineers and technicians needed by the industry and other organisations.',
+          'Providing guidance and training to students to develop better learning skills and personality.',
         ],
-        activities: [
-          'Faculty development programs (FDPs) and student technical symposiums.',
-          'Aptitude training, mock interviews, and personality development bootcamps.',
-        ],
+        activities: [],
         benefits: [
-          'Access to ISTE national journals and educational newsletters.',
-          'Subsidized registration for national technical conventions and seminars.',
+          'The students will be eligible to participate in Chapter, Section and National Level Conferences, Workshops and other activities of the students academic interest.',
+          'The students get an exposure into the Technical area by having opportunities to meet the experts.',
+          'Developing knowledge which aids in making students think out of the box.',
         ],
         representatives: [
-          {'role': 'Chapter Chairman', 'name': 'Dr. B. Suresh', 'dept': 'ME'},
-          {'role': 'Coordinator', 'name': 'Prof. Raghavendra Murthy', 'dept': 'ISE'},
+          {'role': 'Coordinator', 'name': 'Mrs. Sowmya M S', 'dept': 'E&IE (Assistant Professor)'},
         ],
-        pdfResources: [
-          {'title': 'ISTE Chapter Overview (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
-        ],
+        pdfResources: [],
       ),
       ProfessionalBodyInfo(
         id: 'fpsi',
         name: 'FPSI',
         code: 'Fluid Power Society of India',
         department: 'Mechanical & Automation Engineering',
-        description: '• The Fluid Power Society of India (FPSI) chapter promotes pneumatics, hydraulics, and fluid power automation technologies among mechanical and automation engineering students.',
+        description: '• The Fluid Power (Oil hydraulics and Pneumatics) Industry has evolved comprehensively over the last century and has generated intensive research, efficient production systems and integrated applications.\n\n'
+            '• The fluid power industry has three large segments: mobile hydraulics, industrial hydraulics and pneumatics. Historically, the mobile hydraulic segment has been the largest, accounting for about 50% of total fluid power sales.\n\n'
+            '• The industrial hydraulic and pneumatic segments are nearly the same size, each with about 25% of total fluid power sales.',
         objectives: [
-          'Promote fluid power automation education and industrial pneumatics.',
-          'Encourage hydraulic circuit design and mechatronic integration.',
+          'To create awareness on developing skills in the area of Fluid Power.',
+          'To recognize Industry – Academia link as a unifying activity.',
+          'To disseminate the tremendous potential that the fluid power industry has, to the young engineers.',
         ],
-        activities: [
-          'Pneumatic automation training sessions and electro-hydraulic lab training.',
-          'Industrial automation exhibitions and expert technical lectures.',
-        ],
+        activities: [],
         benefits: [
-          'FPSI student chapter benefits and specialized training certifications.',
-          'Exposure to industrial automation leaders and fluid power manufacturers.',
+          'Students are made aware of the potential job opportunities in Fluid Power area.',
+          'Students can do their internship programme in fluid power companies.',
+          'It facilitates industrial visit to FPSI member institutes.',
+          'Students can work on live projects in the industries.',
+          'Faculty can be trained on fluid power area.',
+          'Faculty and students can participate in Fluid Power expos, conferences and conclaves with reduced registration fee.',
         ],
         representatives: [
-          {'role': 'Faculty Advisor', 'name': 'Dr. Suresh Kumar', 'dept': 'Mechanical'},
-          {'role': 'Student Lead', 'name': 'FPSI Chapter Team', 'dept': 'Mechanical'},
+          {'role': 'Faculty Coordinator', 'name': 'Dr. Gowreesh S S', 'dept': 'ME (Associate Professor)'},
         ],
         pdfResources: [
-          {'title': 'FPSI Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'FPSI Chapter Overview & Events (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -547,48 +1086,52 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'ISOI',
         code: 'Instrument Society of India',
         department: 'Electronics & Instrumentation Engineering',
-        description: '• The Instrument Society of India (ISOI) chapter advances instrumentation and control engineering through specialized workshops, sensor interfacing, and hardware design.',
+        description: '• JSSATEB has Instrument Society of India (ISOI) Forum and student members in Department of Electronics & Instrumentation Engineering coordinated by Mrs. Sowmya M. S., Asst. Professor., Dept. of E&IE.\n\n'
+            '• The Society of Instrumentation professionals was established in the year 1970, with headquarters at Indian Institute of Science, Bangalore. Today it has six chapters at Delhi, Chennai, Hyderabad, Dehradun, Pune and cochin.\n\n'
+            '• It strives to act as a link between academic institutions and the instrumentation industry, by organizing several programs, short-term courses, symposia and topical reviews.',
         objectives: [
-          'Promote instrumentation and sensor technology education.',
-          'Encourage embedded measurement systems and industrial automation projects.',
+          'To provide a forum for pooling the knowledge and experience of individuals, participants from scientific institutions and industrial organizations interested in promoting development of instruments and instrumentation systems.',
+          'To act as an exchange bureau for dissemination of technical information by way of periodic and special publications.',
+          'To organize liaison between interested entrepreneurs with technical problems in their instrumentation activities and the experts who offer to act as consultants.',
+          'To engage in such activities as shall contribute towards promoting instrumentation activities.',
         ],
-        activities: [
-          'Sensor interfacing workshops and microcontroller programming bootcamps.',
-          'Instrumentation design contests and project exhibitions.',
-        ],
+        activities: [],
         benefits: [
-          'ISOI journal access and technical publication opportunities.',
-          'Networking with instrumentation R&D specialists.',
+          'The students will be eligible to participate in Chapter, Section and National Level Conferences, Workshops and other activities of the students’ academic interest etc.',
+          'Free journal copies throughout lifetime.',
+          'One registration fee free for attending Int./national conference/ symposium organized by ISOI for one of the faculty/staff.',
+          '25% concession in registration fee on short term courses/workshops organized by ISOI for faculty/staff.',
+          'The students get a good exposure in the Technical area.',
         ],
         representatives: [
-          {'role': 'Faculty Advisor', 'name': 'Dr. Mamatha S.', 'dept': 'EIE'},
-          {'role': 'Student Chair', 'name': 'ISOI Chapter Lead', 'dept': 'EIE'},
+          {'role': 'Coordinator', 'name': 'Mrs. Sowmya M S', 'dept': 'E&IE (Asst. Professor)'},
         ],
-        pdfResources: [
-          {'title': 'ISOI Chapter Report (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
-        ],
+        pdfResources: [],
       ),
       ProfessionalBodyInfo(
         id: 'iiie',
         name: 'IIIE',
         code: 'Indian Institution of Industrial Engineering',
         department: 'Industrial Engineering & Management',
-        description: '• The IIIE chapter focuses on industrial engineering, operations research, supply chain optimization, plant layout design, and ergonomics.',
+        description: '• JSSATE has a membership with Indian Institution of Industrial Engineering (IIIE).\n\n'
+            '• It is a non-profit organization and registered society for propagating the profession of Industrial Engineering in India, founded in 1957 and registered as a Public Trust under the Bombay Public Trust Act, 1950 with headquarters at Navi Mumbai.\n\n'
+            '• IIIE is a member organization of Engineering Council of India and has instituted awards for outstanding contributions to industrial engineering.',
         objectives: [
-          'Advance industrial engineering practices and productivity management.',
-          'Promote operations management research and industrial efficiency.',
+          'Provide an opportunity for professionals in pursuing professional development or connecting with like-minded Engineering professionals.',
+          'Platform for enhancing leadership & communication skill of staff & students.',
+          'Organizing events which helps in improving their industrial engineering skills.',
         ],
-        activities: [
-          'Supply chain optimization seminars and work study workshops.',
-          'Lean manufacturing and Six Sigma green belt awareness sessions.',
-        ],
+        activities: [],
         benefits: [
-          'IIIE student membership and professional magazine subscription.',
-          'Operations management certification avenues.',
+          'The Society provides platform for students and Faculty in the innovative development of Industrial Engineering and its operations.',
+          'Industrial Engineering and technology updates through Conferences, Seminars, Tutorials & workshop.',
+          'A Forum for Paper Presentations, Quiz, Competitions and Exhibitions.',
         ],
         representatives: [
-          {'role': 'Faculty Advisor', 'name': 'Dr. T. S. Nanjundeswaraswamy', 'dept': 'IEM'},
-          {'role': 'Student President', 'name': 'IIIE Chapter Lead', 'dept': 'IEM'},
+          {'role': 'Advisor', 'name': 'Dr Swamy D R', 'dept': 'IEM (Professor)'},
+          {'role': 'Department Coordinator', 'name': 'Dr W Yerriswamy', 'dept': 'IEM (Associate Professor)'},
+          {'role': 'Department Coordinator', 'name': 'Mrs. Vanishree Beloo', 'dept': 'IEM (Assistant Professor)'},
+          {'role': 'Student Representative', 'name': 'Mr. Jagadish M', 'dept': 'IEM (3rd Year)'},
         ],
         pdfResources: [
           {'title': 'IIIE Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
@@ -599,23 +1142,24 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'ACCE',
         code: 'Association of Consulting Civil Engineers (India)',
         department: 'Civil Engineering',
-        description: '• The ACCE student chapter connects civil engineering students with professional structural consultants, geotechnical engineers, and construction project managers.',
+        description: '• Association of Consulting Civil Engineers (India) was formed and registered under society act in 1985 by a group of consulting Civil Engineers from Bangalore.\n\n'
+            '• Initially called Association of Consulting Structural engineers, it was renamed in 1987 as Association of Consulting Civil Engineers (India).\n\n'
+            '• ACCE (I) headquartered at Bangalore, has pan India presence with 5000+ members associated with 22 centres.',
         objectives: [
-          'Promote structural consulting best practices and innovative design.',
-          'Encourage quality construction management and ethical engineering.',
+          'To encourage and foster the ideals of the profession and hold conferences/meetings/seminars for dissemination of knowledge among Civil Engineers and society.',
+          'To promote friendship, establish rules for professional and ethical conduct, and develop social awareness and responsibility among members.',
+          'To bring latest technological advancements in the world to members and prepare them to carry out futuristic designs with quality assurance.',
+          'To facilitate access to technical papers, books and computer software.',
+          'To arrange lectures by distinguished Engineers/Professionals from India and abroad and conduct study tours of projects.',
+          'To act as spokesman for Consultants to deal with Government, Corporations and other agencies regarding policy matters.',
+          'To identify areas in which Consultants can contribute to the betterment of the country like Rural Housing, Urban Development, Infrastructure, and Economic & Safe Design.',
         ],
-        activities: [
-          'Structural design seminars and software training (ETABS & STAAD.Pro).',
-          'Site visits to high-rise construction projects and bridges.',
-        ],
+        activities: [],
         benefits: [
-          'ACCE student mentorship and professional interaction.',
-          'Networking with senior practicing structural consultants.',
+          'Provides opportunity to discover hidden talent in students and facilitate a platform to exhibit technical, presentation, and communication skills in organizing events.',
+          'Provides opportunity for students to interact with industry and academic experts, and fetch internships and placements in reputed industries.',
         ],
-        representatives: [
-          {'role': 'Faculty Advisor', 'name': 'Dr. H. B. Nagaraj', 'dept': 'Civil'},
-          {'role': 'Student Coordinator', 'name': 'ACCE Chapter Lead', 'dept': 'Civil'},
-        ],
+        representatives: [],
         pdfResources: [
           {'title': 'ACCE Chapter Report (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
         ],
@@ -625,23 +1169,22 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'ICI',
         code: 'Indian Concrete Institute',
         department: 'Civil Engineering',
-        description: '• The Indian Concrete Institute (ICI) student chapter promotes the advancement of concrete technology, construction materials testing, and durable structural engineering practices.',
+        description: '• Indian Concrete Institute, Bangalore center Karnataka chapter is one of the leading professional bodies in India, catering to the professional needs of individuals and organizations involved in Concrete.\n\n'
+            '• Being a non-profit Organization, it is dedicated to the cause of Disseminating Knowledge on Concrete, to Promote Concrete Technology and Construction and to address the Research Needs of Concrete.',
         objectives: [
-          'Disseminate knowledge regarding advanced concrete mix design and structural testing.',
-          'Promote sustainable, green, and eco-friendly construction techniques.',
+          'To promote growth of concrete construction and its sub-specializations.',
+          'To disseminate information and to arrange to train personnel for the needs of changing concepts in the technology.',
+          'To identify R & D problems of practical relevance to concrete construction technology.',
+          'To institute and distribute awards for outstanding achievements in concrete construction technology.',
+          'To arrange periodical seminars and exhibitions on the subject.',
+          'To arrange annual lecture series on selected topics of relevance to concrete constructions.',
         ],
-        activities: [
-          'Non-destructive testing (NDT) workshops and material testing demonstrations.',
-          'Technical paper competitions on green concrete and earthquake-resistant structures.',
-        ],
+        activities: [],
         benefits: [
-          'ICI student membership and professional journal subscription.',
-          'Industrial exposure to RMC plants, testing labs, and construction sites.',
+          'Provides opportunity to discover the hidden talent in the students and to facilitate a platform to exhibit technical, presentation, and communication skill in organising various events for students in the technical field.',
+          'Provides an opportunity for students to interact with industry and academic experts also to fetch internship and placement in reputed industries.',
         ],
-        representatives: [
-          {'role': 'Faculty Advisor', 'name': 'Dr. Jagadish S.', 'dept': 'Civil'},
-          {'role': 'Student Coordinator', 'name': 'ICI Chapter Lead', 'dept': 'Civil'},
-        ],
+        representatives: [],
         pdfResources: [
           {'title': 'ICI Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
         ],
@@ -651,22 +1194,25 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         name: 'QCFI',
         code: 'Quality Circle Forum of India',
         department: 'Industrial Engineering & Management',
-        description: '• The QCFI chapter promotes quality circles, total quality management (TQM), 5S workplace organization, Kaizen, and continuous organizational improvement.',
+        description: '• IEM Department has membership with “Quality Circle Forum of India”.\n\n'
+            '• This forum came into existence in April 1982, as a non-profit, non-political, national professional body with the purpose of creating an environment for active involvement and participation of employees in every area of human endeavour.\n\n'
+            '• QCFI enlarges its scope to develop total quality people and to improve quality of life through the concepts and philosophy of quality with QC as an essential and integral total part.',
         objectives: [
-          'Instill quality consciousness, problem-solving tools, and TQM principles.',
-          'Promote 5S house-keeping, Kaizen, and waste reduction methodologies.',
+          'To provide an opportunity for professionals in pursuing professional development and quality awareness.',
+          'To create a platform for enhancing leadership & communication skill of staff & students.',
+          'To organize events which helps in improving their industrial engineering skills.',
         ],
-        activities: [
-          'Quality circle case study presentations and student conventions.',
-          '5S workplace audit and lean manufacturing management workshops.',
-        ],
+        activities: [],
         benefits: [
-          'QCFI student certification programs and national convention exposure.',
-          'Industrial quality management training and credentials.',
+          'The Society provides platform for students and Faculty in the innovative development of Industrial Engineering systems and Quality management practices in real world scenario.',
+          'Quality Engineering principles and technological updates through Conferences, Seminars, Tutorials & workshop.',
+          'A Forum for Paper Presentations, Quiz, Competitions and Exhibitions related to Quality aspects.',
         ],
         representatives: [
-          {'role': 'Faculty Advisor', 'name': 'Prof. Veeresh C. S.', 'dept': 'IEM'},
-          {'role': 'Student Lead', 'name': 'QCFI Chapter Team', 'dept': 'IEM'},
+          {'role': 'Advisor', 'name': 'Dr Swamy D R', 'dept': 'IEM (Professor)'},
+          {'role': 'Department Coordinator', 'name': 'Dr M VijayKumar', 'dept': 'IEM (Associate Professor)'},
+          {'role': 'Department Coordinator', 'name': 'Mrs. Vanishree Beloo', 'dept': 'IEM (Assistant Professor)'},
+          {'role': 'Student Representative', 'name': 'Ms. Priyanka H', 'dept': 'IEM (2nd Year)'},
         ],
         pdfResources: [
           {'title': 'QCFI Chapter Overview (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
@@ -674,10 +1220,10 @@ class ProfessionalBodiesScreen extends StatelessWidget {
       ),
       ProfessionalBodyInfo(
         id: 'bai',
-        name: 'Builders\' Association of India (BAI)',
-        code: 'Builders\' Association of India Student Chapter',
+        name: 'BAI',
+        code: 'Builders Association of India',
         department: 'Civil Engineering',
-        description: '• The Builders\' Association of India (BAI) student chapter represents construction contractors and civil engineering builders, fostering excellence in real estate and infrastructure development.',
+        description: '• The Builders Association of India (BAI) student chapter represents construction contractors and civil engineering builders, fostering excellence in real estate and infrastructure development.',
         objectives: [
           'Promote ethical construction contracting and project estimation standards.',
           'Encourage modern construction equipment operation and safety management.',
