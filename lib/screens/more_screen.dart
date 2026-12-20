@@ -9,6 +9,9 @@ import 'ariia_screen.dart';
 import 'rti_screen.dart';
 import 'grievance_support_screen.dart';
 import 'alumni_screen.dart';
+import 'media_coverage_screen.dart';
+import 'career_opportunity_screen.dart';
+import 'atal_fdp_screen.dart';
 
 class MoreScreen extends StatelessWidget {
   const MoreScreen({super.key});
@@ -58,6 +61,13 @@ class MoreScreen extends StatelessWidget {
       _openPdfAsset(context, 'AICTE SPICES Sanction Letter', 'Sanctioned-Letter-from-AICTE.pdf');
       return;
     }
+    if (title == 'ATAL FDP CSE') {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (context) => const AtalFdpScreen()),
+      );
+      return;
+    }
     if (title == 'JSSATEB-BLOG') {
       _launchExternalUrl(context, 'https://jssatebengaluru.blogspot.com/');
       return;
@@ -87,6 +97,20 @@ class MoreScreen extends StatelessWidget {
       Navigator.push(
         context,
         MaterialPageRoute(builder: (context) => const GrievanceSupportScreen()),
+      );
+      return;
+    }
+    if (title == 'Media Coverage') {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (context) => const MediaCoverageScreen()),
+      );
+      return;
+    }
+    if (title == 'Career Opportunity') {
+      Navigator.push(
+        context,
+        MaterialPageRoute(builder: (context) => const CareerOpportunityScreen()),
       );
       return;
     }
@@ -163,34 +187,50 @@ class MoreScreen extends StatelessWidget {
       ),
     ];
 
-    return JSSGeometricBackground(
-      child: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          const Text(
-            'Campus Services & Portals',
-            style: TextStyle(
-              fontSize: 22,
-              fontWeight: FontWeight.w900,
-              color: JSSColors.primaryMaroon,
-              letterSpacing: 0.5,
-            ),
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: JSSColors.surfaceWhite,
+        elevation: 1,
+        titleSpacing: 0,
+        title: const Text(
+          'Campus Services & Portals',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            color: JSSColors.primaryMaroon,
+            fontSize: 16,
           ),
-          const SizedBox(height: 4),
-          const Text(
-            'Explore academic initiatives, alumni, grievances, career opportunities, and campus media.',
-            style: TextStyle(
-              color: JSSColors.textMuted,
-              fontSize: 12.5,
-              fontWeight: FontWeight.w500,
+        ),
+        iconTheme: const IconThemeData(color: JSSColors.primaryMaroon),
+      ),
+      body: JSSGeometricBackground(
+        child: ListView(
+          padding: const EdgeInsets.all(16),
+          children: [
+            const Text(
+              'Campus Services & Portals',
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.w900,
+                color: JSSColors.primaryMaroon,
+                letterSpacing: 0.5,
+              ),
             ),
-          ),
-          const SizedBox(height: 16),
+            const SizedBox(height: 4),
+            const Text(
+              'Explore academic initiatives, alumni, grievances, career opportunities, and campus media.',
+              style: TextStyle(
+                color: JSSColors.textMuted,
+                fontSize: 12.5,
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+            const SizedBox(height: 16),
 
-          ...sections.map((item) => _buildSectionCard(context, item)),
+            ...sections.map((item) => _buildSectionCard(context, item)),
 
-          const SizedBox(height: 30),
-        ],
+            const SizedBox(height: 30),
+          ],
+        ),
       ),
     );
   }
@@ -238,13 +278,21 @@ class MoreScreen extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
-                        item.title,
-                        style: const TextStyle(
-                          fontSize: 14.5,
-                          fontWeight: FontWeight.w800,
-                          color: JSSColors.primaryMaroon,
-                        ),
+                      Row(
+                        children: [
+                          Expanded(
+                            child: Text(
+                              item.title,
+                              style: const TextStyle(
+                                fontSize: 14.5,
+                                fontWeight: FontWeight.w800,
+                                color: JSSColors.primaryMaroon,
+                              ),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                            ),
+                          ),
+                        ],
                       ),
                       const SizedBox(height: 2),
                       Text(

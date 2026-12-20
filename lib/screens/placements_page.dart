@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
+import 'pdf_viewer_page.dart';
 
 class PlacementStaff {
   final String name;
@@ -104,6 +105,18 @@ class _PlacementsPageState extends State<PlacementsPage> {
         );
       }
     }
+  }
+
+  void _openPdf(BuildContext context, String title, String pdfUrl) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (context) => PdfViewerPage(
+          title: title,
+          pdfUrl: pdfUrl,
+        ),
+      ),
+    );
   }
 
   final List<PlacementItem> _items = const [
@@ -232,11 +245,6 @@ class _PlacementsPageState extends State<PlacementsPage> {
           url: 'https://jssateb.ac.in/assets/2021-2022.pdf',
           type: 'pdf',
         ),
-        PlacementLink(
-          title: 'Official JSSATEB Placement Portal',
-          url: 'https://jssateb.ac.in/placement',
-          type: 'portal',
-        ),
       ],
     ),
 
@@ -285,13 +293,7 @@ class _PlacementsPageState extends State<PlacementsPage> {
         ),
       ],
       staffDirectory: [],
-      links: [
-        PlacementLink(
-          title: 'Official JSSATEB Training Information Page',
-          url: 'https://jssateb.ac.in/pview/training',
-          type: 'portal',
-        ),
-      ],
+      links: [],
     ),
 
     // 3. INTERNSHIPS
@@ -341,11 +343,6 @@ class _PlacementsPageState extends State<PlacementsPage> {
           title: 'Internship Statistics 2020-21 (PDF)',
           url: 'https://jssateb.ac.in/assets/Internship-2020-21.pdf',
           type: 'pdf',
-        ),
-        PlacementLink(
-          title: 'Official JSSATEB Internship Page',
-          url: 'https://jssateb.ac.in/pview/internship',
-          type: 'portal',
         ),
       ],
     ),
@@ -409,18 +406,7 @@ class _PlacementsPageState extends State<PlacementsPage> {
         ),
       ],
       staffDirectory: [],
-      links: [
-        PlacementLink(
-          title: 'JSSTICE Official Website Portal',
-          url: 'https://www.jsstice.in/',
-          type: 'portal',
-        ),
-        PlacementLink(
-          title: 'Official JSSATEB Competitive Exams Support Page',
-          url: 'https://jssateb.ac.in/pview/ce',
-          type: 'portal',
-        ),
-      ],
+      links: [],
     ),
   ];
 
@@ -465,7 +451,7 @@ class _PlacementsPageState extends State<PlacementsPage> {
               ),
             ),
             Text(
-              'JSSATE Bengaluru • Official Placement Cell Data',
+              'JSSATE Bengaluru • Training & Placement Cell',
               style: TextStyle(
                 fontSize: 11,
                 color: JSSColors.textMuted,
@@ -580,7 +566,7 @@ class _PlacementsPageState extends State<PlacementsPage> {
                     ),
                     SizedBox(height: 2),
                     Text(
-                      'Official website placement records & statistics',
+                      'Corporate Placements, Training & Career Guidance',
                       style: TextStyle(
                         fontSize: 12,
                         color: JSSColors.textMuted,
@@ -594,7 +580,7 @@ class _PlacementsPageState extends State<PlacementsPage> {
           ),
           const SizedBox(height: 14),
           const Text(
-            'Centralized placement hub extracted directly from jssateb.ac.in—covering placement statistics, 300-system proctored labs, advisory board members, student testimonials, year-wise training programmes (2016-17 to 2023-24), internship reports, competitive exams support, and JSSTICE civil services institute details.',
+            'Centralized placement hub covering corporate placement drives, 300-system proctored labs, advisory board members, student testimonials, year-wise training programmes (2016-17 to 2023-24), internship reports, competitive exams support, and JSSTICE civil services institute details.',
             style: TextStyle(
               fontSize: 13,
               fontWeight: FontWeight.w500,
@@ -911,7 +897,13 @@ class _PlacementsPageState extends State<PlacementsPage> {
               ...item.links.map((link) => Padding(
                     padding: const EdgeInsets.only(bottom: 8),
                     child: InkWell(
-                      onTap: () => _launchURL(context, link.url),
+                      onTap: () {
+                        if (link.type == 'pdf' || link.url.contains('.pdf')) {
+                          _openPdf(context, link.title, link.url);
+                        } else {
+                          _launchURL(context, link.url);
+                        }
+                      },
                       borderRadius: BorderRadius.circular(8),
                       child: Container(
                         padding: const EdgeInsets.all(12),
@@ -994,7 +986,11 @@ class _PlacementsPageState extends State<PlacementsPage> {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            const Icon(Icons.open_in_new, size: 16, color: JSSColors.primaryMaroon),
+                            Icon(
+                              link.type == 'pdf' ? Icons.remove_red_eye : Icons.open_in_new,
+                              size: 16,
+                              color: JSSColors.primaryMaroon,
+                            ),
                           ],
                         ),
                       ),
@@ -1125,7 +1121,13 @@ class _PlacementsPageState extends State<PlacementsPage> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               InkWell(
-                                onTap: () => _launchURL(context, urlStr),
+                                onTap: () {
+                                  if (urlStr.contains('.pdf')) {
+                                    _openPdf(context, entry.key, urlStr);
+                                  } else {
+                                    _launchURL(context, urlStr);
+                                  }
+                                },
                                 child: Text(
                                   clickLine,
                                   style: const TextStyle(
