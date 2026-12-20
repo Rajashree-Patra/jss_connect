@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'theme/jss_theme.dart';
 import 'screens/home_screen.dart';
 import 'screens/admissions_screen.dart';
+import 'screens/academics_screen.dart';
 import 'screens/updates_screen.dart';
 import 'screens/about_contact_screen.dart';
 import 'widgets/jss_drawer.dart';
@@ -39,6 +40,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
   late final List<Widget> _screens = [
     HomeScreen(onNavigateTab: _onItemTapped),
     const AdmissionsScreen(),
+    const AcademicsScreen(),
     const UpdatesScreen(),
     const AboutContactScreen(),
   ];
@@ -74,13 +76,21 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
                       border: Border.all(color: JSSColors.goldenAccent, width: 1.5),
                     ),
                     clipBehavior: Clip.antiAlias,
-                    child: ClipOval(
-                      child: Image.asset(
-                        'assets/images/custom_icon.png',
+                    child: Image.asset(
+                      'assets/images/logo.png',
+                      fit: BoxFit.cover,
+                      errorBuilder: (context, error, stackTrace) => Image.asset(
+                        'assets/images/logo.jpeg',
                         fit: BoxFit.cover,
-                        errorBuilder: (context, error, stackTrace) => Image.asset(
-                          'assets/images/logo.png',
-                          fit: BoxFit.cover,
+                        errorBuilder: (context, error2, stackTrace2) => const Center(
+                          child: Text(
+                            'JSS',
+                            style: TextStyle(
+                              color: JSSColors.primaryMaroon,
+                              fontWeight: FontWeight.bold,
+                              fontSize: 11,
+                            ),
+                          ),
                         ),
                       ),
                     ),
@@ -143,6 +153,11 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
             label: 'Admissions',
           ),
           NavigationDestination(
+            icon: Icon(Icons.school_outlined),
+            selectedIcon: Icon(Icons.school),
+            label: 'Academics',
+          ),
+          NavigationDestination(
             icon: Icon(Icons.campaign_outlined),
             selectedIcon: Icon(Icons.campaign),
             label: 'Updates',
@@ -162,8 +177,10 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
       case 1:
         return 'Admissions 2026-27';
       case 2:
-        return 'Circulars & Updates';
+        return 'Academics & Departments';
       case 3:
+        return 'Circulars & Updates';
+      case 4:
         return 'About Us';
       default:
         return 'JSS Connect';
