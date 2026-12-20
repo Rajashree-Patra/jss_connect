@@ -443,33 +443,35 @@ class _JSSAccordionSectionState extends State<JSSAccordionSection> {
     return Container(
       margin: const EdgeInsets.only(bottom: 12),
       decoration: BoxDecoration(
-        color: JSSColors.primaryMaroon,
-        borderRadius: BorderRadius.circular(14),
+        color: Colors.white.withValues(alpha: 0.96),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(
-          color: JSSColors.goldenAccent,
-          width: 1.5,
+          color: JSSColors.goldenAccent.withValues(alpha: 0.65),
         ),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withValues(alpha: 0.12),
-            blurRadius: 6,
+            color: Colors.black.withValues(alpha: 0.06),
+            blurRadius: 8,
             offset: const Offset(0, 3),
           ),
         ],
       ),
-      clipBehavior: Clip.antiAlias,
-      child: Column(
-        children: [
-          Material(
-            color: Colors.transparent,
-            child: InkWell(
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(11),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            InkWell(
               onTap: () {
                 setState(() {
                   _isExpanded = !_isExpanded;
                 });
               },
-              child: Padding(
+              child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 15),
+                decoration: const BoxDecoration(
+                  color: JSSColors.primaryMaroon,
+                ),
                 child: Row(
                   children: [
                     Expanded(
@@ -477,13 +479,12 @@ class _JSSAccordionSectionState extends State<JSSAccordionSection> {
                         widget.title,
                         style: const TextStyle(
                           color: Colors.white,
-                          fontWeight: FontWeight.w900,
-                          fontSize: 13,
-                          letterSpacing: 0.5,
+                          fontSize: 13.5,
+                          fontWeight: FontWeight.bold,
+                          letterSpacing: 0.4,
                         ),
                       ),
                     ),
-                    const SizedBox(width: 8),
                     Icon(
                       _isExpanded ? Icons.remove_rounded : Icons.add_rounded,
                       color: JSSColors.goldenAccent,
@@ -493,35 +494,30 @@ class _JSSAccordionSectionState extends State<JSSAccordionSection> {
                 ),
               ),
             ),
-          ),
-          AnimatedCrossFade(
-            firstChild: const SizedBox(width: double.infinity),
-            secondChild: Container(
-              width: double.infinity,
-              padding: const EdgeInsets.all(16),
-              decoration: const BoxDecoration(
+            AnimatedCrossFade(
+              firstChild: const SizedBox.shrink(),
+              secondChild: Container(
+                width: double.infinity,
+                padding: const EdgeInsets.all(16),
                 color: Colors.white,
-                border: Border(
-                  top: BorderSide(color: JSSColors.goldenAccent, width: 1.5),
-                ),
-              ),
-              child: widget.child ??
-                  Text(
-                    'Content for ${widget.title} will be displayed here.',
-                    style: const TextStyle(
-                      color: JSSColors.textDark,
-                      fontSize: 13,
-                      height: 1.5,
-                      fontWeight: FontWeight.w500,
+                child: widget.child ??
+                    Text(
+                      'Content for ${widget.title} will be displayed here.',
+                      style: const TextStyle(
+                        color: JSSColors.textDark,
+                        fontSize: 13,
+                        height: 1.5,
+                        fontWeight: FontWeight.w500,
+                      ),
                     ),
-                  ),
+              ),
+              crossFadeState: _isExpanded
+                  ? CrossFadeState.showSecond
+                  : CrossFadeState.showFirst,
+              duration: const Duration(milliseconds: 220),
             ),
-            crossFadeState: _isExpanded
-                ? CrossFadeState.showSecond
-                : CrossFadeState.showFirst,
-            duration: const Duration(milliseconds: 250),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
