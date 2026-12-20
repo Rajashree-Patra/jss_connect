@@ -22,19 +22,22 @@ class CalendarOfEventsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final calendars = [
       {
-        'title': 'Calendar of Events - VI SEM 2025-26',
-        'subtitle': 'VTU Academic Schedule for 6th Semester B.E. students',
-        'pdf': 'assets/pdf/COE-VI-SEM-2025-26.pdf',
+        'title': 'Calendar of Events - VI SEM 2025-26 (PDF)',
+        'subtitle': 'https://jssateb.ac.in/assets/JSSATEB_COE_VI_EVEN_2025-26.pdf',
+        'desc': 'VTU Academic Schedule for 6th Semester B.E. students',
+        'pdf': 'https://jssateb.ac.in/assets/JSSATEB_COE_VI_EVEN_2025-26.pdf',
       },
       {
-        'title': 'Calendar of Events - II & IV SEM 2025-26',
-        'subtitle': 'VTU Academic Schedule for 2nd & 4th Semester B.E. students',
-        'pdf': 'assets/pdf/COE-II-IV-SEM-2025-26.pdf',
+        'title': 'Calendar of Events - II & IV SEM 2025-26 (PDF)',
+        'subtitle': 'https://jssateb.ac.in/assets/REVISED_%20JSSATEB_COE_II_IV_EVEN_2025-26%20(1).pdf',
+        'desc': 'VTU Academic Schedule for 2nd & 4th Semester B.E. students',
+        'pdf': 'https://jssateb.ac.in/assets/REVISED_%20JSSATEB_COE_II_IV_EVEN_2025-26%20(1).pdf',
       },
       {
-        'title': 'COE-PG-IV-SEM-2025-26 - M.Tech-DS',
-        'subtitle': 'Postgraduate Master of Technology in Data Science Calendar',
-        'pdf': 'assets/pdf/COE-PG-IV-SEM-2025-26-M.Tech-DS.pdf',
+        'title': 'COE-PG-IV-SEM-2025-26 - M.Tech-DS (PDF)',
+        'subtitle': 'https://jssateb.ac.in/assets/JSSATEB_Calendar_of_Events_PG_IV%20SEM%20_2025-26%20-%20M.%20Tech%20DS%20Only.pdf',
+        'desc': 'Postgraduate Master of Technology in Data Science Calendar',
+        'pdf': 'https://jssateb.ac.in/assets/JSSATEB_Calendar_of_Events_PG_IV%20SEM%20_2025-26%20-%20M.%20Tech%20DS%20Only.pdf',
       },
     ];
 
@@ -58,9 +61,9 @@ class CalendarOfEventsScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           children: [
             const Text(
-              'Calendar of Events',
+              'Calendar of Events & Official Documents (Tap to Open In-App)',
               style: TextStyle(
-                fontSize: 22,
+                fontSize: 18,
                 fontWeight: FontWeight.w900,
                 color: JSSColors.primaryMaroon,
                 letterSpacing: 0.5,
@@ -68,21 +71,24 @@ class CalendarOfEventsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             const Text(
-              'Select a semester or program schedule to view and read the official PDF calendar.',
+              'Select a semester or program schedule to view and read the official PDF calendar right inside the app.',
               style: TextStyle(color: JSSColors.textMuted, fontSize: 12.5, fontWeight: FontWeight.w500),
             ),
             const SizedBox(height: 20),
             ...calendars.map((cal) => Container(
-                  margin: const EdgeInsets.only(bottom: 14),
+                  margin: const EdgeInsets.only(bottom: 12),
                   decoration: BoxDecoration(
-                    color: Colors.white.withValues(alpha: 0.95),
-                    borderRadius: BorderRadius.circular(16),
-                    border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+                    color: const Color(0xFFFFF5F5),
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(
+                      color: JSSColors.primaryMaroon.withValues(alpha: 0.4),
+                      width: 1.2,
+                    ),
                     boxShadow: [
                       BoxShadow(
-                        color: Colors.black.withValues(alpha: 0.05),
-                        blurRadius: 8,
-                        offset: const Offset(0, 3),
+                        color: Colors.black.withValues(alpha: 0.04),
+                        blurRadius: 6,
+                        offset: const Offset(0, 2),
                       ),
                     ],
                   ),
@@ -90,40 +96,75 @@ class CalendarOfEventsScreen extends StatelessWidget {
                     color: Colors.transparent,
                     child: InkWell(
                       onTap: () => _openPdf(context, cal['title']!, cal['pdf']!),
-                      borderRadius: BorderRadius.circular(16),
+                      borderRadius: BorderRadius.circular(12),
                       child: Padding(
-                        padding: const EdgeInsets.all(16),
+                        padding: const EdgeInsets.all(14),
                         child: Row(
                           children: [
                             Container(
-                              width: 44,
-                              height: 44,
+                              padding: const EdgeInsets.all(8),
                               decoration: BoxDecoration(
-                                color: Colors.redAccent.withValues(alpha: 0.1),
-                                borderRadius: BorderRadius.circular(10),
-                                border: Border.all(color: Colors.redAccent.withValues(alpha: 0.3)),
+                                color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                                shape: BoxShape.circle,
                               ),
-                              child: const Icon(Icons.picture_as_pdf, color: Colors.redAccent, size: 24),
+                              child: const Icon(
+                                Icons.picture_as_pdf,
+                                size: 20,
+                                color: JSSColors.primaryMaroon,
+                              ),
                             ),
-                            const SizedBox(width: 14),
+                            const SizedBox(width: 12),
                             Expanded(
                               child: Column(
                                 crossAxisAlignment: CrossAxisAlignment.start,
                                 children: [
-                                  Text(
-                                    cal['title']!,
-                                    style: const TextStyle(
-                                      fontSize: 15,
-                                      fontWeight: FontWeight.w900,
-                                      color: JSSColors.primaryMaroon,
-                                    ),
+                                  Row(
+                                    children: [
+                                      Expanded(
+                                        child: Text(
+                                          cal['title']!,
+                                          style: const TextStyle(
+                                            fontSize: 14,
+                                            fontWeight: FontWeight.w900,
+                                            color: JSSColors.primaryMaroon,
+                                          ),
+                                        ),
+                                      ),
+                                      Container(
+                                        margin: const EdgeInsets.only(left: 6),
+                                        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                        decoration: BoxDecoration(
+                                          color: JSSColors.primaryMaroon,
+                                          borderRadius: BorderRadius.circular(4),
+                                        ),
+                                        child: const Text(
+                                          'PDF',
+                                          style: TextStyle(
+                                            fontSize: 9,
+                                            fontWeight: FontWeight.bold,
+                                            color: Colors.white,
+                                          ),
+                                        ),
+                                      ),
+                                    ],
                                   ),
-                                  const SizedBox(height: 4),
+                                  const SizedBox(height: 2),
                                   Text(
                                     cal['subtitle']!,
                                     style: const TextStyle(
+                                      fontSize: 10,
+                                      color: JSSColors.textMuted,
+                                      fontWeight: FontWeight.w600,
+                                    ),
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                  ),
+                                  const SizedBox(height: 2),
+                                  Text(
+                                    cal['desc']!,
+                                    style: const TextStyle(
+                                      fontSize: 11.5,
                                       color: JSSColors.textDark,
-                                      fontSize: 12,
                                       fontWeight: FontWeight.w500,
                                     ),
                                   ),
@@ -131,7 +172,11 @@ class CalendarOfEventsScreen extends StatelessWidget {
                               ),
                             ),
                             const SizedBox(width: 8),
-                            const Icon(Icons.remove_red_eye, color: JSSColors.goldenAccent, size: 20),
+                            const Icon(
+                              Icons.visibility,
+                              size: 18,
+                              color: JSSColors.primaryMaroon,
+                            ),
                           ],
                         ),
                       ),
