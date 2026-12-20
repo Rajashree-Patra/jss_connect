@@ -100,16 +100,16 @@ class _CivilEngineeringDepartmentScreenState extends State<CivilEngineeringDepar
     final isExpanded = _expandedSubSections.contains(title);
 
     return Container(
-      margin: const EdgeInsets.only(bottom: 12),
+      margin: const EdgeInsets.only(bottom: 8),
       decoration: BoxDecoration(
         color: Colors.white.withValues(alpha: 0.95),
-        borderRadius: BorderRadius.circular(16),
+        borderRadius: BorderRadius.circular(14),
         border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withValues(alpha: 0.05),
-            blurRadius: 8,
-            offset: const Offset(0, 3),
+            color: Colors.black.withValues(alpha: 0.04),
+            blurRadius: 6,
+            offset: const Offset(0, 2),
           ),
         ],
       ),
@@ -127,28 +127,28 @@ class _CivilEngineeringDepartmentScreenState extends State<CivilEngineeringDepar
             });
           },
           child: Padding(
-            padding: const EdgeInsets.all(16),
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Row(
                   children: [
                     Container(
-                      width: 42,
-                      height: 42,
+                      width: 36,
+                      height: 36,
                       decoration: BoxDecoration(
                         color: JSSColors.primaryMaroon.withValues(alpha: 0.12),
-                        borderRadius: BorderRadius.circular(12),
+                        borderRadius: BorderRadius.circular(10),
                         border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
                       ),
-                      child: Icon(icon, color: JSSColors.primaryMaroon, size: 22),
+                      child: Icon(icon, color: JSSColors.primaryMaroon, size: 18),
                     ),
-                    const SizedBox(width: 14),
+                    const SizedBox(width: 12),
                     Expanded(
                       child: Text(
                         title,
                         style: const TextStyle(
-                          fontSize: 14.5,
+                          fontSize: 13.5,
                           fontWeight: FontWeight.w900,
                           color: JSSColors.primaryMaroon,
                         ),
@@ -156,7 +156,7 @@ class _CivilEngineeringDepartmentScreenState extends State<CivilEngineeringDepar
                     ),
                     const SizedBox(width: 8),
                     Container(
-                      padding: const EdgeInsets.all(6),
+                      padding: const EdgeInsets.all(4),
                       decoration: BoxDecoration(
                         color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
                         shape: BoxShape.circle,
@@ -164,15 +164,15 @@ class _CivilEngineeringDepartmentScreenState extends State<CivilEngineeringDepar
                       child: Icon(
                         isExpanded ? Icons.keyboard_arrow_up_rounded : Icons.keyboard_arrow_down_rounded,
                         color: JSSColors.primaryMaroon,
-                        size: 20,
+                        size: 18,
                       ),
                     ),
                   ],
                 ),
                 if (isExpanded) ...[
-                  const SizedBox(height: 14),
-                  const Divider(color: JSSColors.goldenAccent, height: 1),
                   const SizedBox(height: 12),
+                  const Divider(color: JSSColors.goldenAccent, height: 1),
+                  const SizedBox(height: 10),
                   content,
                 ],
               ],

@@ -5,6 +5,7 @@ import 'calendar_of_events_screen.dart';
 import 'professional_bodies_screen.dart';
 import 'jss_collaborations_screen.dart';
 import 'civil_engineering_department_screen.dart';
+import 'physics_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -170,6 +171,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const CivilEngineeringDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'Physics Department') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const PhysicsDepartmentScreen(),
                                         ),
                                       );
                                     } else {
