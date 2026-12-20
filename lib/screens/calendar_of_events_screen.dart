@@ -61,7 +61,7 @@ class CalendarOfEventsScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           children: [
             const Text(
-              'Calendar of Events & Official Documents (Tap to Open In-App)',
+              'Calendar of Events & Official Documents',
               style: TextStyle(
                 fontSize: 18,
                 fontWeight: FontWeight.w900,
@@ -71,7 +71,7 @@ class CalendarOfEventsScreen extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             const Text(
-              'Select a semester or program schedule to view and read the official PDF calendar right inside the app.',
+              'Select a semester or program schedule to view and read the official PDF calendar.',
               style: TextStyle(color: JSSColors.textMuted, fontSize: 12.5, fontWeight: FontWeight.w500),
             ),
             const SizedBox(height: 20),
