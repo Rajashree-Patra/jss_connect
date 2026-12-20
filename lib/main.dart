@@ -3,7 +3,7 @@ import 'theme/jss_theme.dart';
 import 'screens/home_screen.dart';
 import 'screens/admissions_screen.dart';
 import 'screens/updates_screen.dart';
-import 'screens/about_contact_screen.dart';
+import 'screens/about_us_screen.dart';
 import 'widgets/jss_drawer.dart';
 import 'widgets/jss_contact_modal.dart';
 import 'widgets/jss_search_helper.dart';
@@ -40,7 +40,7 @@ class _MainContainerScreenState extends State<MainContainerScreen> {
     HomeScreen(onNavigateTab: _onItemTapped),
     const AdmissionsScreen(),
     const UpdatesScreen(),
-    const AboutContactScreen(),
+    const AboutUsScreen(),
   ];
 
   void _onItemTapped(int index) {

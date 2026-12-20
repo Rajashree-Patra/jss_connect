@@ -1,0 +1,276 @@
+import 'package:flutter/material.dart';
+import '../theme/jss_theme.dart';
+import '../widgets/jss_geometric_background.dart';
+import 'about_jssmvp_screen.dart';
+import 'about_jssateb_screen.dart';
+import 'vision_mission_screen.dart';
+import 'messages_screen.dart';
+
+class AboutUsOption {
+  final String title;
+  final String subtitle;
+  final IconData icon;
+  final bool hasDropdown;
+  final List<String>? subOptions;
+
+  const AboutUsOption({
+    required this.title,
+    required this.subtitle,
+    required this.icon,
+    this.hasDropdown = false,
+    this.subOptions,
+  });
+}
+
+class AboutUsScreen extends StatelessWidget {
+  const AboutUsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final options = const [
+      AboutUsOption(
+        title: 'About JSSMVP',
+        subtitle: 'JSS Mahavidyapeetha Trust & History',
+        icon: Icons.account_balance_rounded,
+      ),
+      AboutUsOption(
+        title: 'About JSSATEB',
+        subtitle: 'Campus History, Growth & Legacy since 1997',
+        icon: Icons.school_rounded,
+      ),
+      AboutUsOption(
+        title: 'Vision and Mission, Quality Policy',
+        subtitle: 'Core Values, Educational Objectives & Policy',
+        icon: Icons.flag_rounded,
+      ),
+      AboutUsOption(
+        title: 'Messages',
+        subtitle: 'Messages from His Holiness & Institutional Leaders',
+        icon: Icons.forum_rounded,
+        hasDropdown: true,
+      ),
+      AboutUsOption(
+        title: 'Governance',
+        subtitle: 'Governing Council & Decision-Making Bodies',
+        icon: Icons.account_tree_rounded,
+        hasDropdown: true,
+      ),
+      AboutUsOption(
+        title: 'Administration',
+        subtitle: 'Leadership, Principal & Administrative Office',
+        icon: Icons.admin_panel_settings_rounded,
+        hasDropdown: true,
+      ),
+      AboutUsOption(
+        title: 'CICC DETAILS',
+        subtitle: 'College Internal Complaints Committee Details',
+        icon: Icons.groups_rounded,
+        hasDropdown: true,
+      ),
+      AboutUsOption(
+        title: 'AICTE EOA',
+        subtitle: 'Extension of Approval Letters & Approvals',
+        icon: Icons.approval_rounded,
+        hasDropdown: true,
+      ),
+      AboutUsOption(
+        title: 'AUDIT REPORTS',
+        subtitle: 'Financial, Academic & Institutional Audit Reports',
+        icon: Icons.assessment_rounded,
+        hasDropdown: true,
+      ),
+      AboutUsOption(
+        title: 'VTU University Affiliation',
+        subtitle: 'VTU Affiliation Letters & Statutory Orders',
+        icon: Icons.workspace_premium_rounded,
+        hasDropdown: true,
+      ),
+      AboutUsOption(
+        title: 'Accreditation and Ranking',
+        subtitle: 'NAAC A+, NBA Accredited Branches & NIRF',
+        icon: Icons.stars_rounded,
+      ),
+      AboutUsOption(
+        title: 'Moodle',
+        subtitle: 'Learning Management System & E-Resources',
+        icon: Icons.computer_rounded,
+      ),
+      AboutUsOption(
+        title: 'JSSATEB Green Initiatives',
+        subtitle: 'Sustainability, Eco-Campus & Solar Power',
+        icon: Icons.eco_rounded,
+      ),
+      AboutUsOption(
+        title: 'College Automation System',
+        subtitle: 'Student ERP, Attendance & Academic Portal',
+        icon: Icons.smart_toy_rounded,
+      ),
+      AboutUsOption(
+        title: 'Employee Benefits',
+        subtitle: 'Faculty Welfare, Provident Fund & Benefits',
+        icon: Icons.badge_rounded,
+      ),
+      AboutUsOption(
+        title: 'Reports and Downloads',
+        subtitle: 'Annual Reports, Handbooks & Document Downloads',
+        icon: Icons.folder_zip_rounded,
+      ),
+    ];
+
+    return JSSGeometricBackground(
+      child: ListView(
+        padding: const EdgeInsets.all(16),
+        children: [
+          const Text(
+            'About Us',
+            style: TextStyle(
+              fontSize: 22,
+              fontWeight: FontWeight.w900,
+              color: JSSColors.primaryMaroon,
+              letterSpacing: 0.5,
+            ),
+          ),
+          const SizedBox(height: 4),
+          const Text(
+            'Select an option below to explore institutional details, governance, and administration.',
+            style: TextStyle(
+              color: JSSColors.textMuted,
+              fontSize: 12.5,
+              fontWeight: FontWeight.w500,
+            ),
+          ),
+          const SizedBox(height: 16),
+
+          ...options.map((option) => _buildOptionCard(context, option)),
+
+          const SizedBox(height: 30),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildOptionCard(BuildContext context, AboutUsOption option) {
+    return Container(
+      margin: const EdgeInsets.only(bottom: 10),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: () {
+            if (option.title == 'About JSSMVP') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const AboutJssmvpScreen(),
+                ),
+              );
+            } else if (option.title == 'About JSSATEB') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const AboutJssatebScreen(),
+                ),
+              );
+            } else if (option.title == 'Vision and Mission, Quality Policy') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const VisionMissionScreen(),
+                ),
+              );
+            } else if (option.title == 'Messages') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const MessagesScreen(),
+                ),
+              );
+            } else {
+              ScaffoldMessenger.of(context).showSnackBar(
+                SnackBar(
+                  content: Text('${option.title} selected'),
+                  behavior: SnackBarBehavior.floating,
+                  duration: const Duration(seconds: 1),
+                ),
+              );
+            }
+          },
+          borderRadius: BorderRadius.circular(12),
+          child: Container(
+            padding: const EdgeInsets.all(14),
+            decoration: BoxDecoration(
+              color: Colors.white.withValues(alpha: 0.95),
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(
+                color: JSSColors.goldenAccent.withValues(alpha: 0.5),
+              ),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.black.withValues(alpha: 0.04),
+                  blurRadius: 6,
+                  offset: const Offset(0, 2),
+                ),
+              ],
+            ),
+            child: Row(
+              children: [
+                Container(
+                  width: 42,
+                  height: 42,
+                  decoration: BoxDecoration(
+                    color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                    borderRadius: BorderRadius.circular(10),
+                    border: Border.all(
+                      color: JSSColors.goldenAccent.withValues(alpha: 0.4),
+                    ),
+                  ),
+                  child: Icon(
+                    option.icon,
+                    color: JSSColors.primaryMaroon,
+                    size: 22,
+                  ),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        option.title,
+                        style: const TextStyle(
+                          fontSize: 14.5,
+                          fontWeight: FontWeight.w800,
+                          color: JSSColors.primaryMaroon,
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        option.subtitle,
+                        style: const TextStyle(
+                          color: JSSColors.textMuted,
+                          fontSize: 11.5,
+                          fontWeight: FontWeight.w500,
+                        ),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Icon(
+                  option.hasDropdown
+                      ? Icons.arrow_drop_down_rounded
+                      : Icons.arrow_forward_ios_rounded,
+                  color: JSSColors.goldenAccent,
+                  size: option.hasDropdown ? 26 : 16,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
