@@ -4,6 +4,7 @@ import '../widgets/jss_geometric_background.dart';
 import 'about_jssmvp_screen.dart';
 import 'about_jssateb_screen.dart';
 import 'vision_mission_screen.dart';
+import 'gallery_screen.dart';
 import 'messages_screen.dart';
 
 class AboutUsOption {
@@ -42,6 +43,11 @@ class AboutUsScreen extends StatelessWidget {
         title: 'Vision and Mission, Quality Policy',
         subtitle: 'Core Values, Educational Objectives & Policy',
         icon: Icons.flag_rounded,
+      ),
+      AboutUsOption(
+        title: 'Gallery',
+        subtitle: 'Campus Photos, Events, Infrastructure & Highlights',
+        icon: Icons.photo_library_rounded,
       ),
       AboutUsOption(
         title: 'Messages',
@@ -175,6 +181,13 @@ class AboutUsScreen extends StatelessWidget {
                 context,
                 MaterialPageRoute(
                   builder: (context) => const VisionMissionScreen(),
+                ),
+              );
+            } else if (option.title == 'Gallery') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const GalleryScreen(),
                 ),
               );
             } else if (option.title == 'Messages') {
