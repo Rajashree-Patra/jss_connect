@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
 import 'about_jssmvp_screen.dart';
@@ -7,9 +6,6 @@ import 'about_jssateb_screen.dart';
 import 'vision_mission_screen.dart';
 import 'gallery_screen.dart';
 import 'messages_screen.dart';
-import 'employee_benefits_screen.dart';
-import 'college_automation_screen.dart';
-import 'administration_screen.dart';
 
 class AboutUsOption {
   final String title;
@@ -29,26 +25,6 @@ class AboutUsOption {
 
 class AboutUsScreen extends StatelessWidget {
   const AboutUsScreen({super.key});
-
-  Future<void> _launchMoodleUrl(BuildContext context) async {
-    final uri = Uri.parse('http://103.174.70.234/moodle/');
-    try {
-      if (await canLaunchUrl(uri)) {
-        await launchUrl(uri, mode: LaunchMode.externalApplication);
-      } else {
-        await launchUrl(uri, mode: LaunchMode.platformDefault);
-      }
-    } catch (e) {
-      if (context.mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(
-            content: Text('Unable to open Moodle portal'),
-            behavior: SnackBarBehavior.floating,
-          ),
-        );
-      }
-    }
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -221,22 +197,6 @@ class AboutUsScreen extends StatelessWidget {
                   builder: (context) => const MessagesScreen(),
                 ),
               );
-            } else if (option.title == 'Employee Benefits') {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const EmployeeBenefitsScreen(),
-                ),
-              );
-            } else if (option.title == 'College Automation System') {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const CollegeAutomationScreen(),
-                ),
-              );
-            } else if (option.title == 'Moodle') {
-              _launchMoodleUrl(context);
             } else {
               ScaffoldMessenger.of(context).showSnackBar(
                 SnackBar(
@@ -312,10 +272,12 @@ class AboutUsScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(width: 8),
-                const Icon(
-                  Icons.arrow_forward_ios_rounded,
+                Icon(
+                  option.hasDropdown
+                      ? Icons.arrow_drop_down_rounded
+                      : Icons.arrow_forward_ios_rounded,
                   color: JSSColors.goldenAccent,
-                  size: 16,
+                  size: option.hasDropdown ? 26 : 16,
                 ),
               ],
             ),
