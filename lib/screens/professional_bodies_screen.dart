@@ -234,18 +234,102 @@ class ProfessionalBodiesScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 8),
                         ...body.pdfResources.map((pdf) => Container(
-                              margin: const EdgeInsets.only(bottom: 8),
-                              child: ElevatedButton.icon(
-                                onPressed: () => _openPdf(context, pdf['title']!, pdf['url']!),
-                                style: ElevatedButton.styleFrom(
-                                  backgroundColor: JSSColors.primaryMaroon,
-                                  foregroundColor: Colors.white,
-                                  alignment: Alignment.centerLeft,
-                                  padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-                                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+                              margin: const EdgeInsets.only(bottom: 10),
+                              decoration: BoxDecoration(
+                                color: const Color(0xFFFFF5F5),
+                                borderRadius: BorderRadius.circular(12),
+                                border: Border.all(
+                                  color: JSSColors.primaryMaroon.withValues(alpha: 0.4),
+                                  width: 1.2,
                                 ),
-                                icon: const Icon(Icons.picture_as_pdf, color: Colors.redAccent, size: 20),
-                                label: Text(pdf['title']!, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 13)),
+                                boxShadow: [
+                                  BoxShadow(
+                                    color: Colors.black.withValues(alpha: 0.04),
+                                    blurRadius: 6,
+                                    offset: const Offset(0, 2),
+                                  ),
+                                ],
+                              ),
+                              child: Material(
+                                color: Colors.transparent,
+                                child: InkWell(
+                                  onTap: () => _openPdf(context, pdf['title']!, pdf['url']!),
+                                  borderRadius: BorderRadius.circular(12),
+                                  child: Padding(
+                                    padding: const EdgeInsets.all(14),
+                                    child: Row(
+                                      children: [
+                                        Container(
+                                          padding: const EdgeInsets.all(8),
+                                          decoration: BoxDecoration(
+                                            color: JSSColors.primaryMaroon.withValues(alpha: 0.1),
+                                            shape: BoxShape.circle,
+                                          ),
+                                          child: const Icon(
+                                            Icons.picture_as_pdf,
+                                            size: 20,
+                                            color: JSSColors.primaryMaroon,
+                                          ),
+                                        ),
+                                        const SizedBox(width: 12),
+                                        Expanded(
+                                          child: Column(
+                                            crossAxisAlignment: CrossAxisAlignment.start,
+                                            children: [
+                                              Row(
+                                                children: [
+                                                  Expanded(
+                                                    child: Text(
+                                                      pdf['title']!,
+                                                      style: const TextStyle(
+                                                        fontSize: 13.5,
+                                                        fontWeight: FontWeight.w900,
+                                                        color: JSSColors.primaryMaroon,
+                                                      ),
+                                                    ),
+                                                  ),
+                                                  Container(
+                                                    margin: const EdgeInsets.only(left: 6),
+                                                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+                                                    decoration: BoxDecoration(
+                                                      color: JSSColors.primaryMaroon,
+                                                      borderRadius: BorderRadius.circular(4),
+                                                    ),
+                                                    child: const Text(
+                                                      'PDF',
+                                                      style: TextStyle(
+                                                        fontSize: 9,
+                                                        fontWeight: FontWeight.bold,
+                                                        color: Colors.white,
+                                                      ),
+                                                    ),
+                                                  ),
+                                                ],
+                                              ),
+                                              const SizedBox(height: 4),
+                                              Text(
+                                                pdf['url']!,
+                                                style: const TextStyle(
+                                                  fontSize: 10.5,
+                                                  color: JSSColors.textMuted,
+                                                  fontWeight: FontWeight.w600,
+                                                ),
+                                                maxLines: 1,
+                                                overflow: TextOverflow.ellipsis,
+                                              ),
+                                            ],
+                                          ),
+                                        ),
+                                        const SizedBox(width: 8),
+                                        const Icon(
+                                          Icons.visibility,
+                                          size: 18,
+                                          color: JSSColors.primaryMaroon,
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                ),
                               ),
                             )),
                       ],
@@ -996,14 +1080,14 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         benefits: [
           'Network with global technology professionals and researchers.',
           'Access prestigious IEEE publications and digital libraries.',
-          'Establish a professional portfolio highlighting technical accomplishments.',
+          'Establish a professional profile highlighting technical accomplishments.',
         ],
         representatives: [
           {'role': 'Branch Counselor', 'name': 'Dr. K. N. Sunil', 'dept': 'ECE'},
           {'role': 'Student Chair', 'name': 'IEEE Executive Committee', 'dept': 'ECE'},
         ],
         pdfResources: [
-          {'title': 'IEEE Events Conducted & Annual Report (PDF)', 'url': 'assets/pdf/ieee_events_report.pdf'},
+          {'title': 'IEEE Activities & Details Report (PDF)', 'url': 'https://jssateb.ac.in/assets/JSSATEB-ECE%20DEPARTMENT%20_IEEE%20Details_Activities.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1033,7 +1117,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Student-Representative', 'name': 'Ms. Greeta Pearl', 'dept': 'CSE (3rd Year)'},
         ],
         pdfResources: [
-          {'title': 'CSI Events Conducted (PDF)', 'url': 'assets/pdf/csi_events_report.pdf'},
+          {'title': 'CSI Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/CSI.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1052,7 +1136,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         benefits: [
           'Compete in prestigious national events like BAJA SAEINDIA and SUPRA SAEINDIA.',
           'Participate in the Skill India Program and A World in Motion (AWIM).',
-          'Gain hands-on exposure through ManoveGAM, TIFAN, and Aero Design challenges.',
+          'Gain hands-on exposure through Manovegam, TIFAN, and Aero Design challenges.',
         ],
         representatives: [
           {'role': 'Faculty Coordinator', 'name': 'Dr. Devappa', 'dept': 'ME'},
@@ -1060,7 +1144,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Faculty Coordinator', 'name': 'Mr. Prabhushankar M R', 'dept': 'IEM'},
         ],
         pdfResources: [
-          {'title': 'SAE Activities & Report (PDF)', 'url': 'assets/pdf/sae_report.pdf'},
+          {'title': 'SAE Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/SAEActivites.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1086,7 +1170,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Coordinator', 'name': 'Mr. Srikantamurty', 'dept': 'ME (Assistant Professor)'},
         ],
         pdfResources: [
-          {'title': 'IIF Chapter Overview & Events (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'IIF Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/IIFActivites.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1113,7 +1197,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Student Convener', 'name': 'ISF Committee', 'dept': 'ECE'},
         ],
         pdfResources: [
-          {'title': 'IETE Forum Brochure & Activities (PDF)', 'url': 'assets/pdf/ieee_brochure.pdf'},
+          {'title': 'IETE Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/JSSATEB-ECE%20DEPARTMENT%20_IETE%20Details_activities.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1161,7 +1245,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Faculty Coordinator', 'name': 'Dr. Gowreesh S S', 'dept': 'ME (Associate Professor)'},
         ],
         pdfResources: [
-          {'title': 'FPSI Chapter Overview & Events (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'FPSI Activities Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/FPSI_Activites.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1212,7 +1296,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Student Representative', 'name': 'Mr. Jagadish M', 'dept': 'IEM (3rd Year)'},
         ],
         pdfResources: [
-          {'title': 'IIIE Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'IIIE IEM Professional Societies Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/IIIE_IEM_Professionalsocieties.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1235,7 +1319,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         ],
         representatives: [],
         pdfResources: [
-          {'title': 'ACCE Chapter Report (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'ACCE Civil Chapter Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/ACCE-Civil.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1257,7 +1341,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         ],
         representatives: [],
         pdfResources: [
-          {'title': 'ICI Chapter Brochure (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'ICI Chapter Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/ICI.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1284,7 +1368,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
           {'role': 'Student Representative', 'name': 'Ms. Priyanka H', 'dept': 'IEM (2nd Year)'},
         ],
         pdfResources: [
-          {'title': 'QCFI Chapter Overview (PDF)', 'url': 'assets/pdf/professional_bodies_report.pdf'},
+          {'title': 'QCFI Chapter Report (PDF)', 'url': 'https://jssateb.ac.in/assets/images/pdf/QCFI.pdf'},
         ],
       ),
       ProfessionalBodyInfo(
@@ -1293,7 +1377,7 @@ class ProfessionalBodiesScreen extends StatelessWidget {
         code: 'Builders Association of India',
         department: 'Civil Engineering',
         description: '• The sole all-India apex representative body of civil engineering construction companies (founded in 1941).\n\n'
-            '• Grown to 15,000+ direct members across 148+ centres and over 1,00,000 indirect members via regional affiliates.',
+            '• Features 15,000+ direct members across 148+ centres and over 1,00,000 indirect members.',
         objectives: [
           'Promote unity, brotherhood, and healthy cooperation among construction contractors.',
           'Ensure efficient project completion without time or cost overruns through client-contractor liaison.',
