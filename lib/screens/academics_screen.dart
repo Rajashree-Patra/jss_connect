@@ -11,6 +11,7 @@ import 'computer_science_department_screen.dart';
 import 'artificial_intelligence_department_screen.dart';
 import 'electronics_communication_department_screen.dart';
 import 'electronics_instrumentation_department_screen.dart';
+import 'chemistry_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -190,6 +191,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const MathematicsDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'Chemistry Department') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const ChemistryDepartmentScreen(),
                                         ),
                                       );
                                     } else if (dept['name'] == 'Computer Science & Engineering (AI & ML)') {
