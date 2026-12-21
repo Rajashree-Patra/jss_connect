@@ -7,6 +7,7 @@ import 'jss_collaborations_screen.dart';
 import 'civil_engineering_department_screen.dart';
 import 'physics_department_screen.dart';
 import 'mathematics_department_screen.dart';
+import 'computer_science_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -186,6 +187,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const MathematicsDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'Computer Science & Engineering' || dept['name'] == 'Computer Science and Engineering') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const ComputerScienceDepartmentScreen(),
                                         ),
                                       );
                                     } else {
