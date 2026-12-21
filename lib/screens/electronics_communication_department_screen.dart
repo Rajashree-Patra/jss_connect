@@ -92,6 +92,74 @@ class _ElectronicsCommunicationDepartmentScreenState extends State<ElectronicsCo
     );
   }
 
+  Widget _buildRobustGalleryImage(String basePath) {
+    return Image.asset(
+      '$basePath.png',
+      fit: BoxFit.cover,
+      errorBuilder: (context, error, stackTrace) => Image.asset(
+        '$basePath.jpg',
+        fit: BoxFit.cover,
+        errorBuilder: (context, err1, st1) => Image.asset(
+          '$basePath.jpeg',
+          fit: BoxFit.cover,
+          errorBuilder: (context, err2, st2) => Container(
+            color: JSSColors.primaryMaroon.withValues(alpha: 0.08),
+            child: const Center(
+              child: Icon(Icons.image_rounded, size: 32, color: JSSColors.primaryMaroon),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildGalleryItem(BuildContext context, String basePath, String caption) {
+    return Container(
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.5)),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withValues(alpha: 0.04),
+            blurRadius: 4,
+            offset: const Offset(0, 2),
+          ),
+        ],
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: () => _openImageViewer(context, '$basePath.png', caption),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Expanded(
+                child: _buildRobustGalleryImage(basePath),
+              ),
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 6),
+                color: JSSColors.primaryMaroon,
+                child: Text(
+                  caption,
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 10.5,
+                    fontWeight: FontWeight.bold,
+                  ),
+                  textAlign: TextAlign.center,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
   Widget _buildSectionCard({
     required String title,
     required IconData icon,
@@ -1014,7 +1082,156 @@ class _ElectronicsCommunicationDepartmentScreenState extends State<ElectronicsCo
             _buildSectionCard(
               title: 'INFRASTRUCTURE FACILITY',
               icon: Icons.home_work_rounded,
-              content: _buildTextContent('Well-equipped laboratories including VLSI Lab with Cadence EDA tools, Digital Signal Processing Lab, Microcontroller Lab, Communication Networks Lab, and Departmental Library with 350+ books and IEEE access.'),
+              content: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  _buildTextContent(
+                    'Excellent infrastructure with the state-of-the-art equipment and laboratory facilities.\n'
+                    'Spacious classrooms and well-stocked library.\n'
+                    'Research and Project Lab, IoT Lab (Internet of Things).',
+                  ),
+                  const SizedBox(height: 12),
+                  const Text('Details of Lab facilities:', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13)),
+                  const SizedBox(height: 6),
+                  Table(
+                    border: TableBorder.all(color: JSSColors.goldenAccent.withValues(alpha: 0.4), width: 1),
+                    columnWidths: const {
+                      0: FlexColumnWidth(1.2),
+                      1: FlexColumnWidth(2),
+                    },
+                    children: [
+                      const TableRow(
+                        decoration: BoxDecoration(color: JSSColors.primaryMaroon),
+                        children: [
+                          Padding(padding: EdgeInsets.all(8), child: Text('Name of the Laboratory', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 11))),
+                          Padding(padding: EdgeInsets.all(8), child: Text('Name of the Important Equipment', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 11))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Basic Electrical Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('AE dimmer stat single-phase closed type model 4D-1P, AE dimmer stat three phases closed type model, Wattmeter(upf) for single phase 5A 300v, Wattmeter(upf) for three phase 5A 600V, Rheostat 150ohm, 2A, 3p resistive load-5A (per phase) / 5steps suitable for star and delta connection 5A, Digital Meggar Kit, Demonstration of a cut-out section of the electrical machine (DC machine and synchronous machine), DC regulated power supply.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Digital system Design Lab/Microcontroller', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Digital IC Trainer Kits and Digital IC Testers.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Microprocessor Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Computer: 25 nos., Interfaces for conducting the experiments like (Matrix keyboard interfacing, Seven segment interface, Logical controller interface, Stepper motor interface, ADC and DAC interface, LDR, Relay and Buzzer interface.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Analog Electronics lab/ LIC Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Function Generator (1Mhz, 3Mhz, 20Mhz), Aplab Regulated Bench Dual O/P DC Power supply Model-LD3202, Auto compute LCR meter Model:4910, Dual Trace oscilloscope Model:085020P, 1MHz Sine/Square Generator, Multi waveform Signal Generator Model:MSG2M, Colour Digital Storage Oscilloscope with FFT Model: DSO-025C2, AF Oscillator (Signal Generator 2 MHz) Model: Po-8 Pecific.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Digital Signal Processing/ Embedded Control Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Computer: 25 Nos., MATLAB Version 7.1, SIMULINK Tool Box (Signal / Image Processing, DSP Block sets, Symbolic math, Control System, Filter Design, Communication, Matlab compiler), TMS 320C 6713DSK with CCS, CCS TMS 320 C6000 Full Version (software), DSO Model: DSO-025C2 25Mhz 250Ms/s, Signal generator 2Mhz Model: MSG2M, ALS-SDA-ARMCTXM3-06 ARM CORTEX M3 1768 Evaluation board with USB and power adaptor.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('HDL Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('XILINX ISE 9.2 i s/w, Computer: 20 Nos., US-FND-EXP-PC-Xilinx Foundation Express Software, SIMS-CPLD-DB-CPLD Demonstration / Evaluation Board, SIMS-FPGA-DB-FPGA Demonstration/ Evaluation Board, US-FND-STD-PC (additional license) of XILINX Foundation Express, Simulator, SIMS Microcontroller Development Board, \'C\' Complier with Target Board, Universal FPGA Kit with 400k FPGA prom and interface kits (DC motor, Stepper motor, External Light control with relay Interface, Seven segment display).', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('VLSI/Computer Network Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Cadence university UG/PG Bundle (20Users), Network simulator-2 (open source), Computer: 25 Nos.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Advanced Communication Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('DSO Color 50 Mhz, 050C5, 25 Mhz, Make: Falcon, DSO 60MHz 2 Channel Model-TDS-1002, 1022B, 210, Make: Tektronik, Power supply: Regulated DC Power supply model-2, Make: ESA, DC Power Supplies LD3202 DUAL, Single DC Regulated Power Supplies 0-32V/2A Model L-3201, Make: Aplab, Function Generator: 20 MHz, 20Vpp, 20db, F.G. Model-2219U, Make: Aplab 1 MHz, 20Vpp, Function Generator 5030-4, Make: Scientific, 3MHz Function Generator (Model 2009), Make: Aplab, OFC Kit: Falcon -Advanced Fibre Optic Communication Trainer Link-B Cable, connecting wire, jig Make Falcon, Microstrips: Ring Resonator (2), Power Divider (2), Direction Coupler (2), Branch line Coupler (2), Loads (4), Detector (2), Connector (3), Microwave signal source (2) Computer: 04 Nos.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('PG/ R&D Lab', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('Computer: 20 Nos. Universal VLSI Board CPLD & FPGA XC2S200 Adaptor module ADP 208-F2S200 with FPGAXC95108C84 US-ISE-FND-6.31(Software), Universal CPLD/FPGA Trainer Board interface 64 Bits I/P 64 Bits O/P stepper motor interface 6 kg.cms LCD Display Interface ADC with Temperature Sensor DC Motor Interface External light control with relay Interface, Chip max Pattern Generator cum logic Analyser DSP Starter kit (DSK) TMS320C6748 with code composer studio.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  const Text('Additional Lab Facility:', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13)),
+                  const SizedBox(height: 6),
+                  Table(
+                    border: TableBorder.all(color: JSSColors.goldenAccent.withValues(alpha: 0.4), width: 1),
+                    columnWidths: const {
+                      0: FlexColumnWidth(1.2),
+                      1: FlexColumnWidth(2),
+                    },
+                    children: [
+                      const TableRow(
+                        decoration: BoxDecoration(color: JSSColors.primaryMaroon),
+                        children: [
+                          Padding(padding: EdgeInsets.all(8), child: Text('Name of the Laboratory', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 11))),
+                          Padding(padding: EdgeInsets.all(8), child: Text('Name of the Important Equipment', style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, fontSize: 11))),
+                        ],
+                      ),
+                      TableRow(
+                        decoration: const BoxDecoration(color: Colors.white),
+                        children: [
+                          const Padding(padding: EdgeInsets.all(8), child: Text('TEXAS INSTRUMENTS INNOVATION LAB', style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: JSSColors.primaryMaroon))),
+                          const Padding(padding: EdgeInsets.all(8), child: Text('CC3100BOOST, Simple link wifi module CC3220, Grove starter kit, TM4C129E crypto connected IOT gateway launch pad, TI DLP Light crafter with beagle bone black, RSLK basic, Tiva C series EK TM4C12, Sensor hub booster pack for Tiva C, CC110L RF booster packs, Boostxl-caapkeu pad, 2G SIM800c Board, 4G SIM7600 Board and Educational Booster pack MKII.', style: TextStyle(fontSize: 11, fontWeight: FontWeight.w500, color: JSSColors.textDark, height: 1.3))),
+                        ],
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  const Text('Class Room:', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13)),
+                  const SizedBox(height: 4),
+                  _buildTextContent('Department has spacious class rooms with adequate seating capacity. Each class room is provided with Computer system, LCD Projector with screen facility for Audio/ Visual purpose. In addition Green glass board and Podium are provided in each class rooms.'),
+                  const SizedBox(height: 14),
+                  const Text('Department Library:', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 13)),
+                  const SizedBox(height: 4),
+                  _buildTextContent('The department has well maintained library with more than 1130 books. The previous year’s project reports and synopsis are also made available in the department library. Laboratory Manuals, Journals / Magazines, e – journals access, hand outs, conference proceedings are made available in the Department Library. Library is kept open from 9:00 AM to 4:45 PM on all working days (Mon-Fri), and 9:00 AM to 1:00 PM on (Saturday).'),
+                  const SizedBox(height: 16),
+                  const Text('Photo Gallery:', style: TextStyle(color: JSSColors.primaryMaroon, fontWeight: FontWeight.w900, fontSize: 14)),
+                  const SizedBox(height: 10),
+                  GridView.count(
+                    crossAxisCount: 2,
+                    shrinkWrap: true,
+                    physics: const NeverScrollableScrollPhysics(),
+                    crossAxisSpacing: 10,
+                    mainAxisSpacing: 10,
+                    childAspectRatio: 1.4,
+                    children: [
+                      _buildGalleryItem(context, 'assets/images/ece_basic_electrical_lab', 'Basic Electrical Lab'),
+                      _buildGalleryItem(context, 'assets/images/ece_digital_system_lab', 'Digital System Design Lab'),
+                      _buildGalleryItem(context, 'assets/images/ece_microprocessor_lab', 'Microprocessor Lab'),
+                      _buildGalleryItem(context, 'assets/images/ece_dsp_lab', 'Digital Signal Processing Lab'),
+                      _buildGalleryItem(context, 'assets/images/ece_hdl_lab', 'HDL Lab'),
+                      _buildGalleryItem(context, 'assets/images/ece_vlsi_lab', 'VLSI Lab'),
+                      _buildGalleryItem(context, 'assets/images/ece_adv_comm_lab', 'Advanced Communication Lab'),
+                      _buildGalleryItem(context, 'assets/images/ece_classroom', 'Class Room'),
+                      _buildGalleryItem(context, 'assets/images/ece_library', 'Library'),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  _buildPdfCard('Additional Facility', 'https://jssateb.ac.in/assets/ECE-Additional-Facility.pdf'),
+                ],
+              ),
             ),
 
             // 6. TEACHING FACULTY
