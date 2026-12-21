@@ -13,6 +13,7 @@ import 'electronics_communication_department_screen.dart';
 import 'electronics_instrumentation_department_screen.dart';
 import 'chemistry_department_screen.dart';
 import 'humanities_department_screen.dart';
+import 'information_science_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -227,6 +228,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const ElectronicsInstrumentationDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'Information Science and Engineering') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const InformationScienceDepartmentScreen(),
                                         ),
                                       );
                                     } else if (dept['name'] == 'Computer Science & Engineering' || dept['name'] == 'Computer Science and Engineering') {
