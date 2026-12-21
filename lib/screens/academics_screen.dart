@@ -12,6 +12,7 @@ import 'artificial_intelligence_department_screen.dart';
 import 'electronics_communication_department_screen.dart';
 import 'electronics_instrumentation_department_screen.dart';
 import 'chemistry_department_screen.dart';
+import 'humanities_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -39,7 +40,7 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
     {'name': 'Physics Department', 'icon': Icons.science_rounded, 'type': 'Basic Sciences'},
     {'name': 'Chemistry Department', 'icon': Icons.biotech_rounded, 'type': 'Basic Sciences'},
     {'name': 'Mathematics Department', 'icon': Icons.calculate_rounded, 'type': 'Basic Sciences'},
-    {'name': 'B.Sc(Honours)', 'icon': Icons.school_rounded, 'type': 'Undergraduate B.Sc'},
+    {'name': 'Department Of Humanities', 'icon': Icons.menu_book_rounded, 'type': 'Basic Sciences'},
   ];
 
   @override
@@ -198,6 +199,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const ChemistryDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'Department Of Humanities') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const HumanitiesDepartmentScreen(),
                                         ),
                                       );
                                     } else if (dept['name'] == 'Computer Science & Engineering (AI & ML)') {
