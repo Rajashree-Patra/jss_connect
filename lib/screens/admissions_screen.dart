@@ -6,6 +6,7 @@ import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
 import 'information_science_department_screen.dart';
 import 'electronics_communication_department_screen.dart';
+import 'mca_department_screen.dart';
 
 class AdmissionsScreen extends StatelessWidget {
   const AdmissionsScreen({super.key});
@@ -386,6 +387,14 @@ class AdmissionsScreen extends StatelessWidget {
                       duration: '2 Years (4 Semesters)',
                       intake: '60 Seats',
                       specializations: 'Full-Stack Software Development, Cloud Computing, Database Administration, Web Technologies',
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const McaDepartmentScreen(),
+                          ),
+                        );
+                      },
                     ),
                     const SizedBox(height: 22),
                     const Text(
