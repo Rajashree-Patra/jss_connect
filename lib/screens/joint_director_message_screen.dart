@@ -75,8 +75,9 @@ class JointDirectorMessageScreen extends StatelessWidget {
                   clipBehavior: Clip.antiAlias,
                   child: Image.asset(
                     'assets/images/jointdirector.png',
-                    fit: BoxFit.contain,
-                    height: 260,
+                    fit: BoxFit.cover,
+                    height: 220,
+                    width: 220,
                     errorBuilder: (context, error, stackTrace) {
                       return Container(
                         height: 220,

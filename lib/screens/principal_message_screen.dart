@@ -130,9 +130,10 @@ class PrincipalMessageScreen extends StatelessWidget {
                   ),
                   clipBehavior: Clip.antiAlias,
                   child: Image.asset(
-                    'assets/images/PRINCIPAL.png',
-                    fit: BoxFit.contain,
-                    height: 260,
+                    'assets/images/PRINCIPAL.jpg',
+                    fit: BoxFit.cover,
+                    height: 220,
+                    width: 220,
                     errorBuilder: (context, error, stackTrace) {
                       return Container(
                         height: 220,

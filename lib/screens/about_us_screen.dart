@@ -10,6 +10,16 @@ import 'messages_screen.dart';
 import 'employee_benefits_screen.dart';
 import 'college_automation_screen.dart';
 import 'administration_screen.dart';
+import 'vtu_affiliation_screen.dart';
+import 'audit_reports_screen.dart';
+import 'aicte_eoa_screen.dart';
+import 'reports_downloads_screen.dart';
+import 'green_initiatives_screen.dart';
+import 'accreditation_ranking_screen.dart';
+import 'cicc_details_screen.dart';
+import 'governance_screen.dart';
+import 'nirf_screen.dart';
+import 'naac_page.dart';
 
 class AboutUsOption {
   final String title;
@@ -43,6 +53,26 @@ class AboutUsScreen extends StatelessWidget {
         ScaffoldMessenger.of(context).showSnackBar(
           const SnackBar(
             content: Text('Unable to open Moodle portal'),
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      }
+    }
+  }
+
+  Future<void> _launchIrinsUrl(BuildContext context) async {
+    final uri = Uri.parse('https://jssateb.irins.org/');
+    try {
+      if (await canLaunchUrl(uri)) {
+        await launchUrl(uri, mode: LaunchMode.externalApplication);
+      } else {
+        await launchUrl(uri, mode: LaunchMode.platformDefault);
+      }
+    } catch (e) {
+      if (context.mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('Unable to open IRINS portal'),
             behavior: SnackBarBehavior.floating,
           ),
         );
@@ -145,6 +175,21 @@ class AboutUsScreen extends StatelessWidget {
         subtitle: 'Annual Reports, Handbooks & Document Downloads',
         icon: Icons.folder_zip_rounded,
       ),
+      AboutUsOption(
+        title: 'NIRF',
+        subtitle: 'National Institutional Ranking Framework Submissions & Data',
+        icon: Icons.assessment_rounded,
+      ),
+      AboutUsOption(
+        title: 'NAAC',
+        subtitle: 'NAAC A+ Accreditation, SSR Reports & IQAC Quality Cell',
+        icon: Icons.stars_rounded,
+      ),
+      AboutUsOption(
+        title: 'IRINS',
+        subtitle: 'Indian Research Information Network System & Faculty Profiles',
+        icon: Icons.biotech_rounded,
+      ),
     ];
 
     return JSSGeometricBackground(
@@ -235,6 +280,85 @@ class AboutUsScreen extends StatelessWidget {
                   builder: (context) => const CollegeAutomationScreen(),
                 ),
               );
+            } else if (option.title == 'VTU University Affiliation') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const VtuAffiliationScreen(),
+                ),
+              );
+            } else if (option.title == 'AICTE EOA') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const AicteEoaScreen(),
+                ),
+              );
+            } else if (option.title == 'AUDIT REPORTS') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const AuditReportsScreen(),
+                ),
+              );
+            } else if (option.title == 'Reports and Downloads') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const ReportsDownloadsScreen(),
+                ),
+              );
+            } else if (option.title == 'JSSATEB Green Initiatives') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const GreenInitiativesScreen(),
+                ),
+              );
+            } else if (option.title == 'Administration') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const AdministrationScreen(),
+                ),
+              );
+            } else if (option.title == 'Accreditation and Ranking') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const AccreditationRankingScreen(),
+                ),
+              );
+            } else if (option.title == 'CICC DETAILS') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const CiccDetailsScreen(),
+                ),
+              );
+            } else if (option.title == 'Governance') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const GovernanceScreen(),
+                ),
+              );
+            } else if (option.title == 'NIRF') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const NirfScreen(),
+                ),
+              );
+            } else if (option.title == 'NAAC') {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => const NaacPage(),
+                ),
+              );
+            } else if (option.title == 'IRINS') {
+              _launchIrinsUrl(context);
             } else if (option.title == 'Moodle') {
               _launchMoodleUrl(context);
             } else {
