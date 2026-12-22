@@ -79,7 +79,6 @@ class AboutUsScreen extends StatelessWidget {
       }
     }
   }
-
   @override
   Widget build(BuildContext context) {
     final options = const [
@@ -436,10 +435,12 @@ class AboutUsScreen extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(width: 8),
-                const Icon(
-                  Icons.arrow_forward_ios_rounded,
+                Icon(
+                  option.hasDropdown
+                      ? Icons.arrow_drop_down_rounded
+                      : Icons.arrow_forward_ios_rounded,
                   color: JSSColors.goldenAccent,
-                  size: 16,
+                  size: option.hasDropdown ? 26 : 16,
                 ),
               ],
             ),
