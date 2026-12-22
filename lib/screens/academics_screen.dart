@@ -268,6 +268,20 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                           builder: (context) => const ComputerScienceDepartmentScreen(),
                                         ),
                                       );
+                                    } else if (dept['name'] == 'M.Tech in DS' || dept['name'] == 'Data Science') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const InformationScienceDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'VLSI Design' || dept['name'] == 'Department of VLSI Design') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const ElectronicsCommunicationDepartmentScreen(),
+                                        ),
+                                      );
                                     } else {
                                       ScaffoldMessenger.of(context).showSnackBar(
                                         SnackBar(

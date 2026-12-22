@@ -4,6 +4,8 @@ import 'package:flutter/services.dart';
 import 'package:open_filex/open_filex.dart';
 import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
+import 'information_science_department_screen.dart';
+import 'electronics_communication_department_screen.dart';
 
 class AdmissionsScreen extends StatelessWidget {
   const AdmissionsScreen({super.key});
@@ -225,6 +227,264 @@ class AdmissionsScreen extends StatelessWidget {
                 ],
               ),
               const Icon(Icons.download, color: JSSColors.goldenAccent, size: 18),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  void _showPostgraduateDetails(BuildContext context) {
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (context) => Container(
+        height: MediaQuery.of(context).size.height * 0.90,
+        padding: const EdgeInsets.all(24),
+        decoration: BoxDecoration(
+          color: JSSColors.primaryMaroon,
+          borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
+          border: Border.all(color: JSSColors.goldenAccent, width: 1.5),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+                  decoration: BoxDecoration(
+                    color: JSSColors.goldenAccent,
+                    borderRadius: BorderRadius.circular(4),
+                  ),
+                  child: const Text(
+                    'POSTGRADUATE PROGRAMMES',
+                    style: TextStyle(
+                      color: JSSColors.primaryMaroon,
+                      fontSize: 11,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: 1.2,
+                    ),
+                  ),
+                ),
+                IconButton(
+                  onPressed: () => Navigator.pop(context),
+                  icon: const Icon(Icons.close, color: Colors.white, size: 24),
+                ),
+              ],
+            ),
+            const SizedBox(height: 12),
+            const Text(
+              'Post Graduate (PG) Programmes',
+              style: TextStyle(
+                color: JSSColors.goldenAccent,
+                fontSize: 22,
+                fontWeight: FontWeight.w900,
+              ),
+            ),
+            const SizedBox(height: 16),
+            Expanded(
+              child: SingleChildScrollView(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                      padding: const EdgeInsets.all(18),
+                      decoration: BoxDecoration(
+                        color: Colors.black.withValues(alpha: 0.25),
+                        borderRadius: BorderRadius.circular(12),
+                        border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
+                      ),
+                      child: const Text(
+                        'JSS Academy of Technical Education, Bengaluru offers premier Postgraduate (PG) degree programs affiliated to Visvesvaraya Technological University (VTU), Belagavi and approved by AICTE, New Delhi.',
+                        style: TextStyle(color: Colors.white, fontSize: 14, height: 1.5, fontWeight: FontWeight.w500),
+                      ),
+                    ),
+                    const SizedBox(height: 22),
+                    const Text(
+                      'Programmes & Sanctioned Intake',
+                      style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 16),
+                    ),
+                    const SizedBox(height: 12),
+                    Table(
+                      border: TableBorder.all(color: JSSColors.goldenAccent.withValues(alpha: 0.6)),
+                      columnWidths: const {
+                        0: FixedColumnWidth(48),
+                        1: FlexColumnWidth(5),
+                        2: FlexColumnWidth(2),
+                      },
+                      children: const [
+                        TableRow(
+                          decoration: BoxDecoration(color: Color(0x44C99619)),
+                          children: [
+                            Padding(padding: EdgeInsets.all(10.0), child: Text('Sl.No', style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.bold, fontSize: 12))),
+                            Padding(padding: EdgeInsets.all(10.0), child: Text('Name of the Programme', style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.bold, fontSize: 12))),
+                            Padding(padding: EdgeInsets.all(10.0), child: Text('Intake', style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.bold, fontSize: 12))),
+                          ],
+                        ),
+                        TableRow(children: [Padding(padding: EdgeInsets.all(8.0), child: Text('1', style: TextStyle(color: Colors.white70, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('MBA - Master of Business Administration', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('120', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12)))]),
+                        TableRow(children: [Padding(padding: EdgeInsets.all(8.0), child: Text('2', style: TextStyle(color: Colors.white70, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('Department of VLSI Design (M.Tech. VLSI Design & Embedded Systems)', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('18', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12)))]),
+                        TableRow(children: [Padding(padding: EdgeInsets.all(8.0), child: Text('3', style: TextStyle(color: Colors.white70, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('Data Science (M.Tech. Data Science)', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('18', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12)))]),
+                        TableRow(children: [Padding(padding: EdgeInsets.all(8.0), child: Text('4', style: TextStyle(color: Colors.white70, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('MCA - Master of Computer Applications', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12))), Padding(padding: EdgeInsets.all(8.0), child: Text('60', style: TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 12)))]),
+                      ],
+                    ),
+                    const SizedBox(height: 22),
+                    const Text(
+                      'Postgraduate Options & Disciplines',
+                      style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 16),
+                    ),
+                    const SizedBox(height: 12),
+                    _buildPgOptionCard(
+                      title: '1. MBA (Master of Business Administration)',
+                      abbreviation: 'MBA: Master of Business Administration',
+                      description: 'Equips future corporate leaders and entrepreneurs with strategic management, financial analysis, marketing intelligence, and operational leadership capabilities.',
+                      duration: '2 Years (4 Semesters)',
+                      intake: '120 Seats',
+                      specializations: 'Finance, Marketing, Human Resources, Digital Marketing & Analytics',
+                    ),
+                    const SizedBox(height: 12),
+                    _buildPgOptionCard(
+                      title: '2. Department of VLSI Design',
+                      abbreviation: 'M.Tech. in VLSI Design & Embedded Systems (Department of VLSI Design)',
+                      description: 'Specialized postgraduate degree focusing on advanced semiconductor circuit design, system-on-chip (SoC) architectures, FPGA synthesis, and embedded hardware security.',
+                      duration: '2 Years (4 Semesters)',
+                      intake: '18 Seats',
+                      specializations: 'Low Power VLSI Design, Hardware Security, Embedded Systems & System-on-Chip (SoC)',
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const ElectronicsCommunicationDepartmentScreen(),
+                          ),
+                        );
+                      },
+                    ),
+                    const SizedBox(height: 12),
+                    _buildPgOptionCard(
+                      title: '3. Data Science',
+                      abbreviation: 'M.Tech. in Data Science',
+                      description: 'Cutting-edge program covering big data engineering, predictive modeling, artificial intelligence algorithms, statistical data analysis, and deep learning neural networks.',
+                      duration: '2 Years (4 Semesters)',
+                      intake: '18 Seats',
+                      specializations: 'Big Data Analytics, Machine Learning, Artificial Intelligence, Statistical Modeling',
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const InformationScienceDepartmentScreen(),
+                          ),
+                        );
+                      },
+                    ),
+                    const SizedBox(height: 12),
+                    _buildPgOptionCard(
+                      title: '4. MCA (Master of Computer Applications)',
+                      abbreviation: 'MCA: Master of Computer Applications',
+                      description: 'Comprehensive IT degree preparing software engineers in modern computing, web technologies, database management, cloud computing, and full-stack software development.',
+                      duration: '2 Years (4 Semesters)',
+                      intake: '60 Seats',
+                      specializations: 'Full-Stack Software Development, Cloud Computing, Database Administration, Web Technologies',
+                    ),
+                    const SizedBox(height: 22),
+                    const Text(
+                      'Eligibility & Admission Process',
+                      style: TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 16),
+                    ),
+                    const SizedBox(height: 10),
+                    const Text(
+                      '• Admission through PGCET (Karnataka Examinations Authority - KEA) & Management Quota.\n'
+                      '• MBA (Master of Business Administration): Passed Bachelor’s Degree of minimum 3 years duration with at least 50% marks (45% for SC/ST/Category-1 Karnataka candidates).\n'
+                      '• MCA (Master of Computer Applications): Passed BCA / Bachelor Degree in Computer Science Engineering or equivalent Degree, OR passed B.Sc / B.Com / B.A with Mathematics at 10+2 Level or at Graduation Level with at least 50% marks (45% for Karnataka SC/ST/Cat-1).\n'
+                      '• M.Tech (Department of VLSI Design / Data Science): Passed B.E. / B.Tech in relevant discipline with minimum 50% aggregate marks (45% for SC/ST/Cat-1 Karnataka candidates) and valid PGCET / GATE score.',
+                      style: TextStyle(color: Colors.white70, fontSize: 13.5, height: 1.5),
+                    ),
+                    const SizedBox(height: 30),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _buildPgOptionCard({
+    required String title,
+    required String abbreviation,
+    required String description,
+    required String duration,
+    required String intake,
+    required String specializations,
+    VoidCallback? onTap,
+  }) {
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(12),
+        child: Container(
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(
+            color: Colors.black.withValues(alpha: 0.25),
+            borderRadius: BorderRadius.circular(12),
+            border: Border.all(color: JSSColors.goldenAccent.withValues(alpha: 0.4)),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Expanded(
+                    child: Text(
+                      title,
+                      style: const TextStyle(color: JSSColors.goldenAccent, fontWeight: FontWeight.w900, fontSize: 15),
+                    ),
+                  ),
+                  if (onTap != null)
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: const [
+                        Text(
+                          'View Screen',
+                          style: TextStyle(color: JSSColors.goldenAccent, fontSize: 11, fontWeight: FontWeight.w700),
+                        ),
+                        SizedBox(width: 4),
+                        Icon(Icons.arrow_forward_ios_rounded, color: JSSColors.goldenAccent, size: 12),
+                      ],
+                    ),
+                ],
+              ),
+              const SizedBox(height: 4),
+              Text(
+                abbreviation,
+                style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w700, fontSize: 13, fontStyle: FontStyle.italic),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                description,
+                style: const TextStyle(color: Colors.white70, fontSize: 13, height: 1.4),
+              ),
+              const SizedBox(height: 10),
+              Row(
+                children: [
+                  const Icon(Icons.timer_outlined, color: JSSColors.goldenAccent, size: 16),
+                  const SizedBox(width: 6),
+                  Text(duration, style: const TextStyle(color: Colors.white, fontSize: 12.5, fontWeight: FontWeight.w600)),
+                  const SizedBox(width: 16),
+                  const Icon(Icons.people_alt_outlined, color: JSSColors.goldenAccent, size: 16),
+                  const SizedBox(width: 6),
+                  Text(intake, style: const TextStyle(color: Colors.white, fontSize: 12.5, fontWeight: FontWeight.w600)),
+                ],
+              ),
+              const SizedBox(height: 8),
+              Text(
+                'Specializations / Focus: $specializations',
+                style: const TextStyle(color: Colors.white70, fontSize: 12, height: 1.35),
+              ),
             ],
           ),
         ),
@@ -608,13 +868,14 @@ class AdmissionsScreen extends StatelessWidget {
           ),
           const SizedBox(height: 14),
 
-          // 2. PG
+          // 2. PG (Clickable to show official Postgraduate details: MBA, Department of VLSI Design, Data Science, MCA)
           _buildProgramCard(
-            title: 'Postgraduate (MBA & MCA)',
-            subtitle: 'Master of Business Administration and Master of Computer Applications.',
+            title: 'Postgraduate Programs',
+            subtitle: 'MBA, Department of VLSI Design, Data Science & MCA. Tap to view full details →',
             icon: Icons.business_center_outlined,
-            intake: '60 - 120 seats',
+            intake: '18 - 120 seats',
             duration: '2 Years',
+            onTap: () => _showPostgraduateDetails(context),
           ),
           const SizedBox(height: 14),
 
