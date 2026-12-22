@@ -17,6 +17,7 @@ import 'information_science_department_screen.dart';
 import 'mechanical_engineering_department_screen.dart';
 import 'robotics_automation_department_screen.dart';
 import 'bca_department_screen.dart';
+import 'mca_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -259,6 +260,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const BcaDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'Master of Computer Applications (MCA)' || dept['name'] == 'Master of Computer Applications' || dept['name'] == 'MCA') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const McaDepartmentScreen(),
                                         ),
                                       );
                                     } else if (dept['name'] == 'Computer Science & Engineering' || dept['name'] == 'Computer Science and Engineering') {
