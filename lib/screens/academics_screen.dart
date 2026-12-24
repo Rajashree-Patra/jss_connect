@@ -18,6 +18,7 @@ import 'mechanical_engineering_department_screen.dart';
 import 'robotics_automation_department_screen.dart';
 import 'bca_department_screen.dart';
 import 'mca_department_screen.dart';
+import 'mba_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -267,6 +268,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const McaDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'Master of Business and Administration (MBA)' || dept['name'] == 'Master of Business and Administration' || dept['name'] == 'MBA') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const MbaDepartmentScreen(),
                                         ),
                                       );
                                     } else if (dept['name'] == 'Computer Science & Engineering' || dept['name'] == 'Computer Science and Engineering') {
