@@ -9,7 +9,9 @@ import 'electronics_communication_department_screen.dart';
 import 'mca_department_screen.dart';
 
 class AdmissionsScreen extends StatelessWidget {
-  const AdmissionsScreen({super.key});
+  final ScrollController? scrollController;
+
+  const AdmissionsScreen({super.key, this.scrollController});
 
   Future<void> _openPdfAsset(BuildContext context, String label, String fileName) async {
     try {
@@ -848,6 +850,7 @@ class AdmissionsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return JSSGeometricBackground(
       child: ListView(
+        controller: scrollController,
         padding: const EdgeInsets.all(16),
         children: [
           const Text(

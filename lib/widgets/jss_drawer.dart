@@ -60,6 +60,13 @@ class JSSDrawer extends StatelessWidget {
                     ],
                   ),
                 ),
+                IconButton(
+                  onPressed: () => Navigator.pop(context),
+                  icon: const Icon(Icons.menu_open_rounded, color: JSSColors.goldenAccent, size: 24),
+                  tooltip: 'Close Menu',
+                  constraints: const BoxConstraints(minWidth: 36, minHeight: 36),
+                  padding: EdgeInsets.zero,
+                ),
               ],
             ),
             const SizedBox(height: 12),
@@ -99,27 +106,67 @@ class JSSDrawer extends StatelessWidget {
     );
   }
 
-  Widget _buildAcademicsDrawerItem(BuildContext context) {
+  Widget _buildDrawerItem(
+    BuildContext context,
+    IconData outlinedIcon,
+    IconData filledIcon,
+    String title,
+    int tabIndex,
+  ) {
+    final isSelected = selectedIndex == tabIndex;
     return Container(
       margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
-        color: Colors.transparent,
+        color: isSelected ? JSSColors.goldenAccent.withValues(alpha: 0.2) : Colors.transparent,
         borderRadius: BorderRadius.circular(8),
       ),
       child: ListTile(
         dense: true,
         visualDensity: const VisualDensity(vertical: -2),
         contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
-        leading: const Icon(
-          Icons.school_outlined,
-          color: Colors.white70,
+        leading: Icon(
+          isSelected ? filledIcon : outlinedIcon,
+          color: isSelected ? JSSColors.goldenAccent : Colors.white70,
           size: 20,
         ),
-        title: const Text(
-          'Academics',
+        title: Text(
+          title,
           style: TextStyle(
-            color: Colors.white70,
-            fontWeight: FontWeight.w500,
+            color: isSelected ? JSSColors.goldenAccent : Colors.white70,
+            fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
+            fontSize: 13.5,
+          ),
+        ),
+        onTap: () {
+          onSelectTab(tabIndex);
+          Navigator.pop(context);
+        },
+      ),
+    );
+  }
+
+  Widget _buildAcademicsDrawerItem(BuildContext context) {
+    final isSelected = selectedIndex == 2;
+    return Container(
+      margin: const EdgeInsets.only(bottom: 3),
+      decoration: BoxDecoration(
+        color: isSelected ? JSSColors.goldenAccent.withValues(alpha: 0.2) : Colors.transparent,
+        borderRadius: BorderRadius.circular(8),
+      ),
+      child: ListTile(
+        dense: true,
+        visualDensity: const VisualDensity(vertical: -2),
+        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
+        leading: Icon(
+          isSelected ? Icons.school : Icons.school_outlined,
+          color: isSelected ? JSSColors.goldenAccent : Colors.white70,
+          size: 20,
+        ),
+        title: Text(
+          'Academics & Departments',
+          style: TextStyle(
+            color: isSelected ? JSSColors.goldenAccent : Colors.white70,
+            fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
             fontSize: 13.5,
           ),
         ),
@@ -153,7 +200,7 @@ class JSSDrawer extends StatelessWidget {
           size: 20,
         ),
         title: const Text(
-          'Facilities',
+          'Facilities & Infrastructure',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
@@ -227,7 +274,7 @@ class JSSDrawer extends StatelessWidget {
           size: 20,
         ),
         title: const Text(
-          'Research',
+          'Research & Development',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
@@ -264,7 +311,7 @@ class JSSDrawer extends StatelessWidget {
           size: 20,
         ),
         title: const Text(
-          'NAAC',
+          'NAAC Accreditation',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
@@ -296,12 +343,12 @@ class JSSDrawer extends StatelessWidget {
         visualDensity: const VisualDensity(vertical: -2),
         contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
-          Icons.work_outline,
+          Icons.business_center_outlined,
           color: Colors.white70,
           size: 20,
         ),
         title: const Text(
-          'Training & Placements',
+          'Placements & Training',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
@@ -333,12 +380,12 @@ class JSSDrawer extends StatelessWidget {
         visualDensity: const VisualDensity(vertical: -2),
         contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
-          Icons.link_outlined,
+          Icons.link_rounded,
           color: Colors.white70,
           size: 20,
         ),
         title: const Text(
-          'External Links',
+          'External Portals & Links',
           style: TextStyle(
             color: Colors.white70,
             fontWeight: FontWeight.w500,
@@ -363,22 +410,22 @@ class JSSDrawer extends StatelessWidget {
       margin: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: Colors.transparent,
-        borderRadius: BorderRadius.circular(8),
+        borderRadius: BorderRadius.circular(10),
       ),
       child: ListTile(
         dense: true,
         visualDensity: const VisualDensity(vertical: -2),
         contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
         leading: const Icon(
-          Icons.widgets_outlined,
-          color: Colors.white70,
+          Icons.grid_view_rounded,
+          color: JSSColors.goldenAccent,
           size: 20,
         ),
         title: const Text(
-          'More',
+          'More Menu / All Portals',
           style: TextStyle(
-            color: Colors.white70,
-            fontWeight: FontWeight.w500,
+            color: JSSColors.goldenAccent,
+            fontWeight: FontWeight.bold,
             fontSize: 13.5,
           ),
         ),
@@ -390,39 +437,6 @@ class JSSDrawer extends StatelessWidget {
               builder: (context) => const MoreScreen(),
             ),
           );
-        },
-      ),
-    );
-  }
-
-  Widget _buildDrawerItem(BuildContext context, IconData icon, IconData selectedIcon, String label, int index) {
-    final isSelected = selectedIndex == index;
-    return Container(
-      margin: const EdgeInsets.only(bottom: 3),
-      decoration: BoxDecoration(
-        color: isSelected ? JSSColors.goldenAccent.withValues(alpha: 0.25) : Colors.transparent,
-        borderRadius: BorderRadius.circular(8),
-      ),
-      child: ListTile(
-        dense: true,
-        visualDensity: const VisualDensity(vertical: -2),
-        contentPadding: const EdgeInsets.symmetric(horizontal: 10, vertical: 0),
-        leading: Icon(
-          isSelected ? selectedIcon : icon,
-          color: isSelected ? JSSColors.goldenAccent : Colors.white70,
-          size: 20,
-        ),
-        title: Text(
-          label,
-          style: TextStyle(
-            color: isSelected ? Colors.white : Colors.white70,
-            fontWeight: isSelected ? FontWeight.bold : FontWeight.w500,
-            fontSize: 13.5,
-          ),
-        ),
-        onTap: () {
-          Navigator.pop(context);
-          onSelectTab(index);
         },
       ),
     );

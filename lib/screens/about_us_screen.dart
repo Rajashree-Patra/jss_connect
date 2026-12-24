@@ -38,7 +38,9 @@ class AboutUsOption {
 }
 
 class AboutUsScreen extends StatelessWidget {
-  const AboutUsScreen({super.key});
+  final ScrollController? scrollController;
+
+  const AboutUsScreen({super.key, this.scrollController});
 
   Future<void> _launchMoodleUrl(BuildContext context) async {
     final uri = Uri.parse('http://103.174.70.234/moodle/');
@@ -193,6 +195,7 @@ class AboutUsScreen extends StatelessWidget {
 
     return JSSGeometricBackground(
       child: ListView(
+        controller: scrollController,
         padding: const EdgeInsets.all(16),
         children: [
           const Text(

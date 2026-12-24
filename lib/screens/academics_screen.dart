@@ -22,7 +22,9 @@ import 'mba_department_screen.dart';
 import 'mtech_data_science_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
-  const AcademicsScreen({super.key});
+  final ScrollController? scrollController;
+
+  const AcademicsScreen({super.key, this.scrollController});
 
   @override
   State<AcademicsScreen> createState() => _AcademicsScreenState();
@@ -54,6 +56,7 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
   Widget build(BuildContext context) {
     return JSSGeometricBackground(
       child: ListView(
+        controller: widget.scrollController,
         padding: const EdgeInsets.all(16),
         children: [
           const Text(

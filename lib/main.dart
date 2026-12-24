@@ -36,19 +36,52 @@ class MainContainerScreen extends StatefulWidget {
 
 class _MainContainerScreenState extends State<MainContainerScreen> {
   int selectedIndex = 0;
+  final ScrollController _homeScrollController = ScrollController();
+  final ScrollController _admissionsScrollController = ScrollController();
+  final ScrollController _academicsScrollController = ScrollController();
+  final ScrollController _updatesScrollController = ScrollController();
+  final ScrollController _aboutUsScrollController = ScrollController();
 
   late final List<Widget> _screens = [
-    HomeScreen(onNavigateTab: _onItemTapped),
-    const AdmissionsScreen(),
-    const AcademicsScreen(),
-    const UpdatesScreen(),
-    const AboutUsScreen(),
+    HomeScreen(onNavigateTab: _onItemTapped, scrollController: _homeScrollController),
+    AdmissionsScreen(scrollController: _admissionsScrollController),
+    AcademicsScreen(scrollController: _academicsScrollController),
+    UpdatesScreen(scrollController: _updatesScrollController),
+    AboutUsScreen(scrollController: _aboutUsScrollController),
   ];
 
   void _onItemTapped(int index) {
-    setState(() {
-      selectedIndex = index;
-    });
+    if (index == selectedIndex) {
+      ScrollController? activeController;
+      switch (index) {
+        case 0:
+          activeController = _homeScrollController;
+          break;
+        case 1:
+          activeController = _admissionsScrollController;
+          break;
+        case 2:
+          activeController = _academicsScrollController;
+          break;
+        case 3:
+          activeController = _updatesScrollController;
+          break;
+        case 4:
+          activeController = _aboutUsScrollController;
+          break;
+      }
+      if (activeController != null && activeController.hasClients) {
+        activeController.animateTo(
+          0,
+          duration: const Duration(milliseconds: 400),
+          curve: Curves.easeInOut,
+        );
+      }
+    } else {
+      setState(() {
+        selectedIndex = index;
+      });
+    }
   }
 
   @override

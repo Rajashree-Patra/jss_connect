@@ -21,6 +21,7 @@ import '../screens/calendar_of_events_screen.dart';
 import '../screens/professional_bodies_screen.dart';
 import '../screens/jss_collaborations_screen.dart';
 import '../screens/dean_research_screen.dart';
+import '../screens/student_support_page.dart';
 
 class SearchItem {
   final String title;
@@ -77,12 +78,21 @@ class _SearchDialogContentState extends State<_SearchDialogContent> {
         },
       ),
       SearchItem(
+        title: 'Academics & Departments',
+        category: 'Academics',
+        icon: Icons.school_outlined,
+        onTap: () {
+          Navigator.pop(context);
+          widget.onNavigateTab(2);
+        },
+      ),
+      SearchItem(
         title: 'Circulars & Updates / VTU Events',
         category: 'Updates',
         icon: Icons.notifications_active_rounded,
         onTap: () {
           Navigator.pop(context);
-          widget.onNavigateTab(2);
+          widget.onNavigateTab(3);
         },
       ),
       SearchItem(
@@ -91,7 +101,7 @@ class _SearchDialogContentState extends State<_SearchDialogContent> {
         icon: Icons.contact_support_rounded,
         onTap: () {
           Navigator.pop(context);
-          widget.onNavigateTab(3);
+          widget.onNavigateTab(4);
           showJssContactModal(context);
         },
       ),
@@ -264,6 +274,15 @@ class _SearchDialogContentState extends State<_SearchDialogContent> {
         onTap: () {
           Navigator.pop(context);
           Navigator.push(context, MaterialPageRoute(builder: (_) => const JssCollaborationsScreen()));
+        },
+      ),
+      SearchItem(
+        title: 'Student Support & Welfare',
+        category: 'Support',
+        icon: Icons.support_agent_rounded,
+        onTap: () {
+          Navigator.pop(context);
+          Navigator.push(context, MaterialPageRoute(builder: (_) => const StudentSupportPage()));
         },
       ),
       SearchItem(

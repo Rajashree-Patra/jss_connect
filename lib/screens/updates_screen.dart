@@ -3,12 +3,15 @@ import '../theme/jss_theme.dart';
 import '../widgets/jss_geometric_background.dart';
 
 class UpdatesScreen extends StatelessWidget {
-  const UpdatesScreen({super.key});
+  final ScrollController? scrollController;
+
+  const UpdatesScreen({super.key, this.scrollController});
 
   @override
   Widget build(BuildContext context) {
     return JSSGeometricBackground(
       child: ListView(
+        controller: scrollController,
         padding: const EdgeInsets.all(16),
         children: [
           const Text(

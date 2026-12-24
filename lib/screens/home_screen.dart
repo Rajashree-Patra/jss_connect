@@ -8,11 +8,17 @@ import '../widgets/jss_editorial_badges_row.dart';
 import '../models/announcement_model.dart';
 import 'facilities_page.dart';
 import 'placements_page.dart';
+import 'student_support_page.dart';
 
 class HomeScreen extends StatelessWidget {
   final Function(int) onNavigateTab;
+  final ScrollController? scrollController;
 
-  const HomeScreen({super.key, required this.onNavigateTab});
+  const HomeScreen({
+    super.key,
+    required this.onNavigateTab,
+    this.scrollController,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -130,6 +136,7 @@ class HomeScreen extends StatelessWidget {
 
     return JSSGeometricBackground(
       child: SingleChildScrollView(
+        controller: scrollController,
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -364,10 +371,17 @@ class HomeScreen extends StatelessWidget {
                       Expanded(
                         child: _buildEditorialLink(
                           context,
-                          Icons.campaign_outlined,
-                          'Circulars & Notices',
-                          'VTU & Examination',
-                          () => onNavigateTab(2),
+                          Icons.support_agent_rounded,
+                          'Student Support',
+                          'Dean & Welfare Cells',
+                          () {
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                builder: (context) => const StudentSupportPage(),
+                              ),
+                            );
+                          },
                         ),
                       ),
                     ],
@@ -398,7 +412,7 @@ class HomeScreen extends StatelessWidget {
                           Icons.business_outlined,
                           'About Us',
                           'Vision, Mission & Map',
-                          () => onNavigateTab(3),
+                          () => onNavigateTab(4),
                         ),
                       ),
                     ],
@@ -717,7 +731,7 @@ class HomeScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Icon(Icons.explore, color: JSSColors.primaryMaroon, size: 26),
+            Icon(icon, color: JSSColors.primaryMaroon, size: 26),
             const SizedBox(height: 10),
             Text(
               title,
