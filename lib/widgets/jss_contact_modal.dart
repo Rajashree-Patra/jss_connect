@@ -78,7 +78,6 @@ void showJssContactModal(BuildContext context) {
                     // Address Card
                     _buildPortalCard(
                       iconWidget: const Icon(Icons.location_on_rounded, color: JSSColors.primaryMaroon, size: 24),
-                      category: 'Address',
                       title: 'JSS Academy of Technical Education',
                       subtitle: 'JSSATE-B Campus,\nDr. Vishnuvardhan Road,\nUttarahalli - Kengeri Main Road,\nSrinivaspura-Post, Bengaluru – 560 060,\nKarnataka, India',
                     ),
@@ -90,14 +89,12 @@ void showJssContactModal(BuildContext context) {
                     // Email Cards
                     _buildPortalCard(
                       iconWidget: const Icon(Icons.email_rounded, color: JSSColors.primaryMaroon, size: 24),
-                      category: 'Principal Office',
                       title: 'principal@jssateb.ac.in',
                       subtitle: 'Official correspondence with the Principal & Administration',
                     ),
                     const SizedBox(height: 10),
                     _buildPortalCard(
                       iconWidget: const Icon(Icons.alternate_email_rounded, color: JSSColors.primaryMaroon, size: 24),
-                      category: 'General Enquiries',
                       title: 'info@jssateb.ac.in',
                       subtitle: 'General academic, admission & campus information',
                     ),
@@ -109,7 +106,6 @@ void showJssContactModal(BuildContext context) {
                     // Phone Card
                     _buildPortalCard(
                       iconWidget: const Icon(Icons.phone_rounded, color: JSSColors.primaryMaroon, size: 24),
-                      category: 'Helpline Numbers',
                       title: 'Ph: 080-28612565 / 28611702',
                       subtitle: 'Fax: 080-28612706 / 28612646\nMOB: 6364771945 / 9916253458 / 9900928583',
                     ),
@@ -127,7 +123,6 @@ void showJssContactModal(BuildContext context) {
                       borderRadius: BorderRadius.circular(14),
                       child: _buildPortalCard(
                         iconWidget: const FaIcon(FontAwesomeIcons.whatsapp, color: Color(0xFF25D366), size: 22),
-                        category: 'Instant Chat',
                         title: 'WhatsApp Us',
                         subtitle: 'Connect with JSSATEB support desk on WhatsApp',
                       ),
@@ -310,7 +305,7 @@ Widget _buildCategoryHeader(String title) {
   );
 }
 
-Widget _buildPortalCard({required Widget iconWidget, required String category, required String title, required String subtitle}) {
+Widget _buildPortalCard({required Widget iconWidget, required String title, required String subtitle}) {
   return Container(
     padding: const EdgeInsets.all(16),
     decoration: BoxDecoration(
@@ -342,26 +337,6 @@ Widget _buildPortalCard({required Widget iconWidget, required String category, r
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(
-                children: [
-                  Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                    decoration: BoxDecoration(
-                      color: JSSColors.goldenAccent.withValues(alpha: 0.2),
-                      borderRadius: BorderRadius.circular(4),
-                    ),
-                    child: Text(
-                      category,
-                      style: const TextStyle(
-                        color: JSSColors.primaryMaroon,
-                        fontSize: 9.5,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 5),
               Text(
                 title,
                 style: const TextStyle(
