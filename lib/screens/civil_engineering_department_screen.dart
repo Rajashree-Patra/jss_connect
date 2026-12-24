@@ -723,7 +723,7 @@ class _CivilEngineeringDepartmentScreenState extends State<CivilEngineeringDepar
             const SizedBox(height: 20),
 
             const Text(
-              'Department Sub-Sections & Details',
+              'Department Details',
               style: TextStyle(
                 fontSize: 17,
                 fontWeight: FontWeight.w900,

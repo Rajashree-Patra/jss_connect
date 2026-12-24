@@ -118,22 +118,7 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Container(
-                                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                                  decoration: BoxDecoration(
-                                    color: JSSColors.goldenAccent.withValues(alpha: 0.25),
-                                    borderRadius: BorderRadius.circular(4),
-                                  ),
-                                  child: const Text(
-                                    'Departments',
-                                    style: TextStyle(
-                                      color: JSSColors.primaryMaroon,
-                                      fontSize: 10,
-                                      fontWeight: FontWeight.bold,
-                                    ),
-                                  ),
-                                ),
-                                const SizedBox(height: 5),
+
                                 const Text(
                                   'Departments & Programs',
                                   style: TextStyle(
@@ -419,22 +404,7 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Container(
-                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                              decoration: BoxDecoration(
-                                color: JSSColors.goldenAccent.withValues(alpha: 0.2),
-                                borderRadius: BorderRadius.circular(4),
-                              ),
-                              child: const Text(
-                                'Calendar of Events',
-                                style: TextStyle(
-                                  color: JSSColors.primaryMaroon,
-                                  fontSize: 10,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                            ),
-                            const SizedBox(height: 5),
+
                             const Text(
                               'Calendar of Events',
                               style: TextStyle(
@@ -510,22 +480,7 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Container(
-                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                              decoration: BoxDecoration(
-                                color: JSSColors.goldenAccent.withValues(alpha: 0.2),
-                                borderRadius: BorderRadius.circular(4),
-                              ),
-                              child: const Text(
-                                'Professional Bodies',
-                                style: TextStyle(
-                                  color: JSSColors.primaryMaroon,
-                                  fontSize: 10,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                            ),
-                            const SizedBox(height: 5),
+
                             const Text(
                               'Professional Bodies',
                               style: TextStyle(
@@ -601,22 +556,7 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Container(
-                              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                              decoration: BoxDecoration(
-                                color: JSSColors.goldenAccent.withValues(alpha: 0.2),
-                                borderRadius: BorderRadius.circular(4),
-                              ),
-                              child: const Text(
-                                'JSS Collaborations',
-                                style: TextStyle(
-                                  color: JSSColors.primaryMaroon,
-                                  fontSize: 10,
-                                  fontWeight: FontWeight.bold,
-                                ),
-                              ),
-                            ),
-                            const SizedBox(height: 5),
+
                             const Text(
                               'JSS Collaborations and MOU\'S',
                               style: TextStyle(

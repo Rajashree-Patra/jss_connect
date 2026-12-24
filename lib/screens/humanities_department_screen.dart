@@ -545,7 +545,7 @@ class _HumanitiesDepartmentScreenState extends State<HumanitiesDepartmentScreen>
             const SizedBox(height: 16),
 
             const Text(
-              'Department Sub-Sections & Details',
+              'Department Details',
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.w900,
