@@ -7,6 +7,7 @@ import '../widgets/jss_geometric_background.dart';
 import 'information_science_department_screen.dart';
 import 'electronics_communication_department_screen.dart';
 import 'mca_department_screen.dart';
+import 'mba_department_screen.dart';
 
 class AdmissionsScreen extends StatelessWidget {
   final ScrollController? scrollController;
@@ -346,6 +347,14 @@ class AdmissionsScreen extends StatelessWidget {
                       duration: '2 Years (4 Semesters)',
                       intake: '120 Seats',
                       specializations: 'Finance, Marketing, Human Resources, Digital Marketing & Analytics',
+                      onTap: () {
+                        Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) => const MbaDepartmentScreen(),
+                          ),
+                        );
+                      },
                     ),
                     const SizedBox(height: 12),
                     _buildPgOptionCard(
