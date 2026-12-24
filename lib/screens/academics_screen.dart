@@ -19,6 +19,7 @@ import 'robotics_automation_department_screen.dart';
 import 'bca_department_screen.dart';
 import 'mca_department_screen.dart';
 import 'mba_department_screen.dart';
+import 'mtech_data_science_department_screen.dart';
 
 class AcademicsScreen extends StatefulWidget {
   const AcademicsScreen({super.key});
@@ -268,6 +269,13 @@ class _AcademicsScreenState extends State<AcademicsScreen> {
                                         context,
                                         MaterialPageRoute(
                                           builder: (context) => const McaDepartmentScreen(),
+                                        ),
+                                      );
+                                    } else if (dept['name'] == 'M.Tech in DS' || dept['name'] == 'M.Tech in Data Science') {
+                                      Navigator.push(
+                                        context,
+                                        MaterialPageRoute(
+                                          builder: (context) => const MtechDataScienceDepartmentScreen(),
                                         ),
                                       );
                                     } else if (dept['name'] == 'Master of Business and Administration (MBA)' || dept['name'] == 'Master of Business and Administration' || dept['name'] == 'MBA') {
